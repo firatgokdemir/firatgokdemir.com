@@ -1,0 +1,907 @@
+{
+  "collection": "estampie",
+  "date": "2026-12-12",
+  "review_status": "provisional",
+  "works": [
+    {
+      "id": "la-prime-estampie-royal",
+      "title": "La Prime Estampie Royal",
+      "order": 1,
+      "collection": "estampie",
+      "scope": "Korunmuş Y/Z ve iki ölçülük son ipuçlarının tamamı; tarihsel eserin başı ve sonları kayıp.",
+      "kind": "Korunmuş parça",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-prime-estampie-royal/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-prime-estampie-royal/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-prime-estampie-royal/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-prime-estampie-royal/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-prime-estampie-royal/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-prime-estampie-royal/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-prime-estampie-royal/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/1af98c6a-68a2-45c1-8df2-8e61cbf2fb2b",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/aa4e86da-7103-4d42-a1b6-c5ea66a3eecf",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "d39aeddbbf0c1b5abeb542d2ebddc45f03ec9f8c2127cba0bc304939e94737f3",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 14, 15",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n24/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          14,
+          15
+        ],
+        "id": "la-prime-estampie-royal",
+        "collection": "estampie",
+        "title": "La Prime Estampie Royal",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-seconde-estampie-royal",
+      "title": "La Seconde Estampie Royal",
+      "order": 2,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-seconde-estampie-royal/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-seconde-estampie-royal/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-seconde-estampie-royal/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-seconde-estampie-royal/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-seconde-estampie-royal/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-seconde-estampie-royal/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-seconde-estampie-royal/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/871863a2-a17b-402b-a02e-ac4059e3e30b",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/82056dba-1a62-4913-86c1-00b250e36040",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "a16700bc3f866341bfe14c5c13738b125fd6bea4b7af72ea0c09ec6ebf75b74d",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 15, 16, 17",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n25/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          15,
+          16,
+          17
+        ],
+        "id": "la-seconde-estampie-royal",
+        "collection": "estampie",
+        "title": "La Seconde Estampie Royal",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-tierche-estampie-roial",
+      "title": "La Tierche Estampie Roial",
+      "order": 3,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-tierche-estampie-roial/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-tierche-estampie-roial/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-tierche-estampie-roial/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-tierche-estampie-roial/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-tierche-estampie-roial/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-tierche-estampie-roial/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-tierche-estampie-roial/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/21f5baad-7c90-43a4-9edb-f048a8343d26",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/979f436e-4f49-45de-82eb-19d60053eb0c",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "8de13adcd70adf03d8f8534eb4d7f0bffea0e991b9dbeeb200e35b47bfabba51",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 17, 18, 19",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n27/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          17,
+          18,
+          19
+        ],
+        "id": "la-tierche-estampie-roial",
+        "collection": "estampie",
+        "title": "La Tierche Estampie Roial",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-quarte-estampie-royal",
+      "title": "La Quarte Estampie Royal",
+      "order": 4,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-quarte-estampie-royal/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-quarte-estampie-royal/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-quarte-estampie-royal/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-quarte-estampie-royal/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-quarte-estampie-royal/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-quarte-estampie-royal/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-quarte-estampie-royal/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/ef79d60c-f4df-46de-945b-287d54a92f5e",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/3c340c12-bba1-48a5-ac8d-2315d7e264e7",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "86971358fcbecb16f56b88df7b4051f44111ba80da2a162de4b94c2e026893de",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 19, 20",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n29/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          19,
+          20
+        ],
+        "id": "la-quarte-estampie-royal",
+        "collection": "estampie",
+        "title": "La Quarte Estampie Royal",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-quinte-estampie-real",
+      "title": "La Quinte Estampie Real",
+      "order": 5,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-quinte-estampie-real/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-quinte-estampie-real/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-quinte-estampie-real/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-quinte-estampie-real/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-quinte-estampie-real/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-quinte-estampie-real/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-quinte-estampie-real/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/f023a8cb-1f45-4949-818f-f27dc7c8b80a",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/fb54516d-47c8-463e-b81d-25879444a5bb",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "722dbde188446067f4ab673f4b480a2b9974505f959a2ae1333ae129506157f5",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 21",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n31/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          21
+        ],
+        "id": "la-quinte-estampie-real",
+        "collection": "estampie",
+        "title": "La Quinte Estampie Real",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-sexte-estampie-real",
+      "title": "La Sexte Estampie Real",
+      "order": 6,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-sexte-estampie-real/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-sexte-estampie-real/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-sexte-estampie-real/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-sexte-estampie-real/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-sexte-estampie-real/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-sexte-estampie-real/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-sexte-estampie-real/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/176d44b3-3e81-4eee-8985-9615e487ced9",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/398c3b68-58b9-4c30-ab0e-cf492be2a989",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "1cce20c8e13cd59971cbb2f226b58934bab2f3f05a0b76ee4a422ccc1e4de198",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 21, 22",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n31/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          21,
+          22
+        ],
+        "id": "la-sexte-estampie-real",
+        "collection": "estampie",
+        "title": "La Sexte Estampie Real",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-septime-estampie-real",
+      "title": "La Septime Estampie Real",
+      "order": 7,
+      "collection": "estampie",
+      "scope": "I–IV puncta, bütün gövdeler ve her gövdeye açık/kapalı son; Aubry okumasının tamamı. Önceki dört ölçülük yüklemenin yerine geçmez.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-septime-estampie-real/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-septime-estampie-real/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-septime-estampie-real/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-septime-estampie-real/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-septime-estampie-real/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-septime-estampie-real/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-septime-estampie-real/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/3c5180f1-5c3a-4d27-895d-e0cc9133dc06",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/e4c94c00-c0cd-442a-bb8a-840864d54390",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "a72318998ae4b8b78a2770d740cb65b8f1de5aae06b6b280763e7da7d53eb4a2",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 22, 23",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n32/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          22,
+          23
+        ],
+        "id": "la-septime-estampie-real",
+        "collection": "estampie",
+        "title": "La Septime Estampie Real",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-uitime-estampie-real",
+      "title": "La Uitime Estampie Real",
+      "order": 8,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/la-uitime-estampie-real/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/la-uitime-estampie-real/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/la-uitime-estampie-real/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/la-uitime-estampie-real/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/la-uitime-estampie-real/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/la-uitime-estampie-real/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/la-uitime-estampie-real/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/a96394a1-3a2e-45cf-b8ad-5afc11293926",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/ec2b67bc-6e00-4bc2-a7eb-28f1b40e069f",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "b03daf375ad40bb83c753a1d60f34d2234a67bf439ee0552eb877f5de8d33e07",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 23, 24",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n33/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          23,
+          24
+        ],
+        "id": "la-uitime-estampie-real",
+        "collection": "estampie",
+        "title": "La Uitime Estampie Real",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "danse",
+      "title": "Danse",
+      "order": 9,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/danse/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/danse/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/danse/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/danse/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/danse/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/danse/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/danse/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/c33ba18e-a812-4480-955f-e745c9350175",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/814c9371-fd81-46cd-9c5a-bc121063d8f9",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "07bd09278a8aa071c96ce3a592e385cc5bd51398204eb187c0aa47df8d276b42",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 14",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n24/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          14
+        ],
+        "id": "danse",
+        "collection": "estampie",
+        "title": "Danse",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "dansse-real",
+      "title": "Dansse Real",
+      "order": 10,
+      "collection": "estampie",
+      "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+      "kind": "Tam edisyon çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Nota rehberi",
+          "path": "estampie/works/dansse-real/guide.mp3"
+        },
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "estampie/works/dansse-real/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "estampie/works/dansse-real/melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "estampie/works/dansse-real/score.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "estampie/works/dansse-real/ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "estampie/works/dansse-real/score.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "estampie/works/dansse-real/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/81c22964-0f40-43a9-846b-74bd697a706f",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/14af84c4-1a5a-4af6-81e4-be8af74350b8",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "96573148a39c5c6030d0555cb1de4445300bebab3f90c4dc94aff22c2fcde19b",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · BnF français 844",
+            "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+            "kind": "facsimile"
+          },
+          {
+            "label": "Kaynak edisyon · Aubry 1907, s. 24",
+            "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n34/mode/1up",
+            "kind": "edition"
+          },
+          {
+            "label": "DIAMM · yazma kaydı",
+            "url": "https://www.diamm.ac.uk/sources/890/",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "edition_printed_pages": [
+          24
+        ],
+        "id": "dansse-real",
+        "collection": "estampie",
+        "title": "Dansse Real",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "bonus": []
+}

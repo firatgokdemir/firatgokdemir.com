@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-12",
+  "candidate_count": 52,
+  "groups": [
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-prime-estampie-royal",
+      "title": "La Prime Estampie Royal",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/1af98c6a-68a2-45c1-8df2-8e61cbf2fb2b",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/aa4e86da-7103-4d42-a1b6-c5ea66a3eecf",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-seconde-estampie-royal",
+      "title": "La Seconde Estampie Royal",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/871863a2-a17b-402b-a02e-ac4059e3e30b",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/82056dba-1a62-4913-86c1-00b250e36040",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-tierche-estampie-roial",
+      "title": "La Tierche Estampie Roial",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/21f5baad-7c90-43a4-9edb-f048a8343d26",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/979f436e-4f49-45de-82eb-19d60053eb0c",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-quarte-estampie-royal",
+      "title": "La Quarte Estampie Royal",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/ef79d60c-f4df-46de-945b-287d54a92f5e",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/3c340c12-bba1-48a5-ac8d-2315d7e264e7",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-quinte-estampie-real",
+      "title": "La Quinte Estampie Real",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/f023a8cb-1f45-4949-818f-f27dc7c8b80a",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/fb54516d-47c8-463e-b81d-25879444a5bb",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-sexte-estampie-real",
+      "title": "La Sexte Estampie Real",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/176d44b3-3e81-4eee-8985-9615e487ced9",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/398c3b68-58b9-4c30-ab0e-cf492be2a989",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-septime-estampie-real",
+      "title": "La Septime Estampie Real",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/3c5180f1-5c3a-4d27-895d-e0cc9133dc06",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/e4c94c00-c0cd-442a-bb8a-840864d54390",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "la-uitime-estampie-real",
+      "title": "La Uitime Estampie Real",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/a96394a1-3a2e-45cf-b8ad-5afc11293926",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/ec2b67bc-6e00-4bc2-a7eb-28f1b40e069f",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "danse",
+      "title": "Danse",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/c33ba18e-a812-4480-955f-e745c9350175",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/814c9371-fd81-46cd-9c5a-bc121063d8f9",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "estampie",
+      "album": "ESTAMPIE",
+      "id": "dansse-real",
+      "title": "Dansse Real",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/81c22964-0f40-43a9-846b-74bd697a706f",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/14af84c4-1a5a-4af6-81e4-be8af74350b8",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "trecento",
+      "album": "TRECENTO",
+      "id": "saltarello-ii",
+      "title": "Saltarello II",
+      "kind": "work",
+      "note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/e5d84ebf-59ce-4626-a6ae-85d06dbe4039",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/7c6245d4-049c-497e-9d2e-6aa1f57cab24",
+          "label": "Eski Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "viriditas",
+      "album": "VIRIDITAS",
+      "id": "o-quam-mirabilis",
+      "title": "O quam mirabilis est",
+      "kind": "work",
+      "note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/874e1f85-d1e4-4a55-8c17-d06d31a49cab",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/53700ba4-507a-426c-88f0-8843509a20aa",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "viriditas",
+      "album": "VIRIDITAS",
+      "id": "o-cruor-sanguinis",
+      "title": "O cruor sanguinis",
+      "kind": "work",
+      "note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/6cb76292-86ee-4111-8587-eccbbaf09c74",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "viriditas",
+      "album": "VIRIDITAS",
+      "id": "alleluia-o-virga-mediatrix",
+      "title": "Alleluia! O virga mediatrix",
+      "kind": "work",
+      "note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/94c2cf44-a2b2-4199-8e66-b4009b867781",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/517f8f1d-ccd2-4433-afbf-7323d348fad8",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-007",
+      "title": "Santa Maria amar",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/cb036683-d308-4017-ab94-71d250704164",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/80476759-7b16-4f1d-9493-f3e3534d303e",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-023",
+      "title": "Como Deus fez vyno d'agua",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/44187427-954b-444b-97a4-062d966777a5",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/cd31bef4-c723-42e5-9092-1d2bcd02a207",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-024",
+      "title": "Madre de Deus, non pod' errar",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/45c3feaf-37c6-4fe0-b46b-01b447f276bb",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/e457a375-33cb-45af-a4c0-340e017498bd",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-026",
+      "title": "Non é gran cousa",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/6bf3af5a-d2df-4d0d-ae56-010fd538ec4d",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/2df72ccd-d9a7-46db-a6d3-800bd2b1a398",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-029",
+      "title": "Nas mentes sempre teer",
+      "kind": "work",
+      "note": "MIDI kaynaklı çalgılı adaydan vokal cover; özgün ezgi sadakati doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/6dda4d42-bafc-40e6-983b-d3121e4d58c8",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/413a04a0-1e2d-432f-8a9d-5cc34a47f0cd",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-032",
+      "title": "Quen loar podia",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/740edbf4-2c19-4633-a18e-8c5bf2d9243c",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/0e8969fb-669b-4856-a5f8-9a04db0bc283",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-035",
+      "title": "O que a Santa Maria",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/9a5a6100-0113-45b2-8aa7-8c5e2e940295",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/a4e000b5-b6db-4c49-b364-2f7da6d65cdc",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-043",
+      "title": "Porque é Santa Maria",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/29284248-de79-4c7e-9bf7-e83bb5ec914c",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/ec4a9779-e3da-4bd6-8e0a-a791064f5cd3",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-047",
+      "title": "Virgen Santa Maria",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/620bf87f-8872-4050-a5fd-ae2a20cdc856",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/efabe2f7-b029-4ae3-9034-da7fbdc141fa",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-050",
+      "title": "Non deve null' ome",
+      "kind": "work",
+      "note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/b20ada49-740a-413d-94ed-497c5c739c20",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/98bb1133-28f4-43ea-b75a-999e2db540f7",
+          "label": "Suno adayı 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "csm-042",
+      "title": "A Virgen mui groriosa",
+      "kind": "bonus",
+      "note": "Bonus · Tarihsel metne yeni ezgili yorum; telaffuz incelemesi açık.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+          "label": "Aday 1"
+        },
+        {
+          "url": "https://suno.com/song/160a3bcd-7937-47e2-88c0-e324a3eb6ea4",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    {
+      "collection": "rosa",
+      "album": "ROSA",
+      "id": "instrumental-seeds",
+      "title": "CSM 29 · Çalgılı çalışma",
+      "kind": "instrumental_seed",
+      "note": "Kaynak MIDI ile üretilen çalgılı başlangıç adayları; ezgi sadakati doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/4d468f6b-961b-4342-8034-30c4be13138c",
+          "label": "Çalgılı aday 1"
+        },
+        {
+          "url": "https://suno.com/song/d8e38b5c-861b-43ba-a67a-570796247df7",
+          "label": "Çalgılı aday 2"
+        }
+      ]
+    }
+  ],
+  "playlist": {
+    "id": "b420d906-b8a1-4a45-a020-b447205fdf26",
+    "name": "Vox Antiqua · Ortak Koleksiyon",
+    "playlist_url": "https://suno.com/playlist/b420d906-b8a1-4a45-a020-b447205fdf26",
+    "visibility": "private",
+    "verified_count": 52
+  }
+}

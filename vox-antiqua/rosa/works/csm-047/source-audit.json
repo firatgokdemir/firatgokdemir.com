@@ -1,0 +1,45 @@
+{
+  "csm_number": 47,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "G Mixolydian",
+  "source_chunk_pitch_counts": [
+    20,
+    24,
+    22,
+    22,
+    20,
+    22
+  ],
+  "initial_pitch_fixture": [
+    "A4",
+    "C5",
+    "C5",
+    "C5",
+    "B4",
+    "C5",
+    "D5",
+    "C5",
+    "B4",
+    "B4",
+    "A4",
+    "B4"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/134small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob057small.gif",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob058small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=47",
+  "oxford_refrain": "Virgen Santa Maria/ guarda-nos se te praz/ da gran sabedoria/ que eno demo jaz.",
+  "manuscript_locations": "T47 ,  E47 ,  To61",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

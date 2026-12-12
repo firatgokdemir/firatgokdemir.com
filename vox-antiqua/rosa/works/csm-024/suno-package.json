@@ -1,0 +1,39 @@
+{
+  "title": "Madre de Deus, non pod' errar",
+  "lyrics": "Madre de Deus, non pod' errar quen en ti á fiança.\n\nNon pod' errar nen falecer quen loar te sab' e temer. Dest' un miragre retraer quero, que foi en França.\n\nMadre de Deus, non pod' errar quen en ti á fiança.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A clear Iberian court storyteller, gentle vielle and plucked citole, restrained modal phrasing and a resolved cadence. Compose a new modal melody for this historical text. This is a new musical setting, not a reconstruction of the medieval melody. Sing only the supplied medieval Galician-Portuguese words in the written refrain/first-stanza order. Clear diction, patient phrase arcs, no invented additional lyrics.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "45c3feaf-37c6-4fe0-b46b-01b447f276bb",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/45c3feaf-37c6-4fe0-b46b-01b447f276bb",
+      "duration_seconds": 119.56,
+      "created_at": "2026-12-12T10:11:33Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "e457a375-33cb-45af-a4c0-340e017498bd",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/e457a375-33cb-45af-a4c0-340e017498bd",
+      "duration_seconds": 119.56,
+      "created_at": "2026-12-12T10:11:33Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

@@ -1,0 +1,50 @@
+/* Vox Antiqua project card; existing portfolio styles remain unchanged. */
+#projects .vox-antiqua-project {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(200px, 300px) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 4vw, 64px);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    color: var(--paper);
+    text-decoration: none;
+    transition: border-color 180ms ease;
+}
+
+#projects .vox-antiqua-project:hover,
+#projects .vox-antiqua-project:focus-visible {
+    border-color: var(--acid);
+}
+
+#projects .vox-antiqua-project > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.vox-antiqua-project-copy { padding: 28px 32px 28px 0; }
+.vox-antiqua-project-copy .eyebrow { margin: 0 0 16px; font-size: .875rem; }
+.vox-antiqua-project-copy h3 {
+    margin: 0 0 16px;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 3.6vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -.03em;
+}
+.vox-antiqua-project-copy h3 span { display: block; font-size: .64em; margin-top: .3em; }
+.vox-antiqua-project-copy > p:not(.eyebrow) { max-width: 55ch; margin: 0 0 18px; color: var(--paper-muted); font-size: 1rem; }
+.vox-antiqua-project-count { display: block; color: var(--paper-muted); font-size: .875rem; }
+.vox-antiqua-project-action { display: inline-block; margin-top: 20px; font-size: 1rem; text-decoration: underline; text-underline-offset: 6px; }
+
+@media (max-width: 560px) {
+    /* Existing decorative contours should not create horizontal phone scrolling. */
+    .hero-visual { overflow: hidden; }
+    #projects .vox-antiqua-project { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .vox-antiqua-project-copy { padding: 24px; }
+    .vox-antiqua-project-copy h3 { font-size: 2.3rem; }
+}

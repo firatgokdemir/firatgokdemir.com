@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-FULL",
+    "CERV-FACSIMILE-INDEX"
+  ],
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "Ali Corbin ABC okumasından tarihsel ana ezginin elle yeniden kodlandığı geçici çalışma referansı. Modern ölçüleme ve kaynak tempoları korunur; A4=440 Hz ve örneksiz sentetik tını editoryaldir. Yazmayla nota nota bağımsız kritik kontrol tamamlanmadı. Çok sesli eşlik ve kanon girişleri eklenmedi.",
+  "work_id": "cuncti-simus",
+  "title": "Cuncti simus concanentes",
+  "meter": [
+    3,
+    4
+  ],
+  "quarter_bpm": 200,
+  "sections": {
+    "refrain": [
+      "Bb4:2 Bb4:1",
+      "A4:2 A4:1",
+      "G4:1 F4:1 G4:1",
+      "A4:2 G4:1",
+      "D4:1 F4:2",
+      "G4:1 A4:1 F4:1",
+      "G4:3"
+    ],
+    "verse_phrase": [
+      "G4:2 G4:1",
+      "Bb4:2 Bb4:1",
+      "C5:1 D5:2",
+      "D5:2 C5:1",
+      "C5:2 Bb4:1",
+      "A4:1 G4:2",
+      "F4:1 A4:2",
+      "G4:1 R:2"
+    ]
+  },
+  "form": [
+    "refrain",
+    "verse_phrase",
+    "verse_phrase",
+    "refrain"
+  ],
+  "upload_form": [
+    "refrain",
+    "verse_phrase",
+    "verse_phrase",
+    "refrain"
+  ],
+  "reference_scope": "Ana ezgi, açılış nakaratı ve ilk kıtanın müzik çevrimi; tüm kıtalar değil.",
+  "comparison_tune_number": 6
+}

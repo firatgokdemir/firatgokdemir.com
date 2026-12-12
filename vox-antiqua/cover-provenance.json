@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-12",
+  "theme": "lorenzetti-dark-vivid",
+  "kind": "AI-generated project illustrations; not historical documents or works by Ambrogio Lorenzetti",
+  "covers": {
+    "mortem": {
+      "description_tr": "Montserrat'ın karanlık dağlarında hacılar ve iskelet müzisyenler; canlı kırmızı ve lacivert giysiler.",
+      "crop": false,
+      "sha256": "53221195c40575739ed87ef2748c1fb2970c9d6efb47fda77ecb1a19b5ddf62e",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3642749
+    },
+    "estampie": {
+      "description_tr": "Gece bir Fransız saray avlusunda dans edenler ve müzisyenler; kırmızı, lacivert ve yeşil kumaşlar.",
+      "crop": false,
+      "sha256": "71d8aa28420660d8930238f05afe37f17b432cdc2c153a29efebc4ecca4546e3",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3563885
+    },
+    "trecento": {
+      "description_tr": "Gece Siena'yı çağrıştıran bir şehir meydanında saltarello dansçıları ve çalgıcılar.",
+      "crop": false,
+      "sha256": "f54012aed9bb73d814913b0175f8df4d923a37b689dd0c3e69752380542ee81a",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3757368
+    },
+    "viriditas": {
+      "description_tr": "Ren manastırında Hildegard'ı çağrıştıran başrahibe, kadın şarkıcılar ve canlı yeşil hayat filizi.",
+      "crop": false,
+      "sha256": "a2a19b396d821de45c12fd5d702fc77f7b6023bf1eb9dd63681ec07e0ce31e8b",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3623598
+    },
+    "rosa": {
+      "description_tr": "Kastilya sarayının kemerleri altında arp, viyel ve lavta çalan müzisyenler ile kırmızı güller.",
+      "crop": false,
+      "sha256": "381c822f4f72971044abb1948ba8352db4f908ec0fa75d2e286a4c2be48f23cc",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3672008
+    }
+  }
+}

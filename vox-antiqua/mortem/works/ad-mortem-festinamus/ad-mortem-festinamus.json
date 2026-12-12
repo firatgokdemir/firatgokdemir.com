@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "work_id": "ad-mortem-festinamus",
+  "title": "Ad mortem festinamus",
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CERV-26V",
+    "CORBIN-ABC"
+  ],
+  "description": "Pilot: başlangıç nakaratı, ilk kıtanın iki cümlesi ve kapanışı, ardından yazmadaki Iterum ad mortem işaretinin açık nakarat dönüşü. Tüm kıtaların icrası değildir.",
+  "meter": [
+    6,
+    8
+  ],
+  "quarter_bpm": 120,
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "6/8 ölçü çizgileri, dörtlük=120 tempo, A4=440 Hz ve sentetik üflemeli rehber modern editoryal tercihlerdir. Mutlak tarihsel perde/tempo iddiası yoktur; kritik transkripsiyon incelemesi sürüyor.",
+  "sections": {
+    "refrain": [
+      "F4:1 G4:0.5 A4:1 F4:0.5",
+      "G4:1 G4:0.5 C4:1 D4:0.5",
+      "F4:1 D4:0.5 E4:1 C4:0.5",
+      "D4:1 E4:0.25 D4:0.25 C4:1 D4:0.5",
+      "F4:1 D4:0.5 E4:1 C4:0.5",
+      "D4:1 E4:0.25 D4:0.25 C4:1.5"
+    ],
+    "verse": [
+      "C5:1 A4:0.5 C5:1 E5:0.25 D5:0.25",
+      "C5:0.25 B4:0.25 A4:1 G4:1 F4:0.5",
+      "A4:1 F4:0.5 G4:1 E4:0.5",
+      "F4:1 A4:0.25 G4:0.25 F4:1.5"
+    ],
+    "verse_closing": [
+      "F4:1 G4:0.5 A4:1 F4:0.5",
+      "G4:1 G4:0.5 C4:1 D4:0.5",
+      "F4:1 D4:0.5 E4:1 C4:0.5",
+      "D4:1 E4:0.25 D4:0.25 C4:1 D4:0.5",
+      "F4:1 D4:0.5 E4:1 C4:0.5",
+      "D4:1 E4:0.25 D4:0.25 C4:1.5"
+    ]
+  },
+  "form": [
+    "refrain",
+    "verse",
+    "verse",
+    "verse_closing",
+    "refrain"
+  ],
+  "upload_form": [
+    "refrain"
+  ],
+  "lyrics": {
+    "status": "editorial_provisional",
+    "language": "la",
+    "source_ids": [
+      "CERV-26V",
+      "CORBIN-ABC",
+      "MELE-2020"
+    ],
+    "note": "İlk kıta ve nakaratın editoryal hecelemesi. Çok notalı heceler uzatma işaretleriyle gösterilir; kritik paleografik kontrol tamamlanmadı.",
+    "form_lines": [
+      [
+        {
+          "text": "Ad",
+          "syllabic": "single"
+        },
+        {
+          "text": "mor",
+          "syllabic": "begin"
+        },
+        {
+          "text": "tem",
+          "syllabic": "end"
+        },
+        {
+          "text": "fes",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ti",
+          "syllabic": "middle"
+        },
+        {
+          "text": "na",
+          "syllabic": "middle"
+        },
+        {
+          "text": "mus",
+          "syllabic": "end"
+        },
+        {
+          "text": "pec",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ca",
+          "syllabic": "middle"
+        },
+        {
+          "text": "re",
+          "syllabic": "end"
+        },
+        {
+          "text": "de",
+          "syllabic": "begin"
+        },
+        {
+          "text": "si",
+          "syllabic": "middle"
+        },
+        {
+          "text": "sta",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "mus",
+          "syllabic": "end"
+        },
+        {
+          "text": "pec",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ca",
+          "syllabic": "middle"
+        },
+        {
+          "text": "re",
+          "syllabic": "end"
+        },
+        {
+          "text": "de",
+          "syllabic": "begin"
+        },
+        {
+          "text": "si",
+          "syllabic": "middle"
+        },
+        {
+          "text": "sta",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "mus",
+          "syllabic": "end"
+        }
+      ],
+      [
+        {
+          "text": "Scri",
+          "syllabic": "begin"
+        },
+        {
+          "text": "be",
+          "syllabic": "middle"
+        },
+        {
+          "text": "re",
+          "syllabic": "end"
+        },
+        {
+          "text": "pro",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "po",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "su",
+          "syllabic": "middle"
+        },
+        {
+          "text": "i",
+          "syllabic": "end"
+        },
+        {
+          "text": "de",
+          "syllabic": "single"
+        },
+        {
+          "text": "con",
+          "syllabic": "begin"
+        },
+        {
+          "text": "temp",
+          "syllabic": "middle"
+        },
+        {
+          "text": "tu",
+          "syllabic": "end"
+        },
+        {
+          "text": "mun",
+          "syllabic": "begin"
+        },
+        {
+          "text": "da",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "no",
+          "syllabic": "end"
+        }
+      ],
+      [
+        {
+          "text": "ut",
+          "syllabic": "single"
+        },
+        {
+          "text": "de",
+          "syllabic": "begin"
+        },
+        {
+          "text": "gen",
+          "syllabic": "middle"
+        },
+        {
+          "text": "tes",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "se",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "cu",
+          "syllabic": "middle"
+        },
+        {
+          "text": "li",
+          "syllabic": "end"
+        },
+        {
+          "text": "non",
+          "syllabic": "single"
+        },
+        {
+          "text": "mul",
+          "syllabic": "begin"
+        },
+        {
+          "text": "cen",
+          "syllabic": "middle"
+        },
+        {
+          "text": "tur",
+          "syllabic": "end"
+        },
+        {
+          "text": "in",
+          "syllabic": "single"
+        },
+        {
+          "text": "va",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "no",
+          "syllabic": "end"
+        }
+      ],
+      [
+        {
+          "text": "Iam",
+          "syllabic": "single"
+        },
+        {
+          "text": "est",
+          "syllabic": "single"
+        },
+        {
+          "text": "ho",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ra",
+          "syllabic": "end"
+        },
+        {
+          "text": "sur",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ge",
+          "syllabic": "middle"
+        },
+        {
+          "text": "re",
+          "syllabic": "end"
+        },
+        {
+          "text": "a",
+          "syllabic": "single"
+        },
+        {
+          "text": "somp",
+          "syllabic": "begin"
+        },
+        {
+          "text": "no",
+          "syllabic": "end"
+        },
+        {
+          "text": "mor",
+          "syllabic": "begin"
+        },
+        {
+          "text": "tis",
+          "syllabic": "end"
+        },
+        {
+          "text": "pra",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "vo",
+          "syllabic": "end"
+        },
+        {
+          "text": "a",
+          "syllabic": "single"
+        },
+        {
+          "text": "somp",
+          "syllabic": "begin"
+        },
+        {
+          "text": "no",
+          "syllabic": "end"
+        },
+        {
+          "text": "mor",
+          "syllabic": "begin"
+        },
+        {
+          "text": "tis",
+          "syllabic": "end"
+        },
+        {
+          "text": "pra",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "vo",
+          "syllabic": "end"
+        }
+      ],
+      [
+        {
+          "text": "Ad",
+          "syllabic": "single"
+        },
+        {
+          "text": "mor",
+          "syllabic": "begin"
+        },
+        {
+          "text": "tem",
+          "syllabic": "end"
+        },
+        {
+          "text": "fes",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ti",
+          "syllabic": "middle"
+        },
+        {
+          "text": "na",
+          "syllabic": "middle"
+        },
+        {
+          "text": "mus",
+          "syllabic": "end"
+        },
+        {
+          "text": "pec",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ca",
+          "syllabic": "middle"
+        },
+        {
+          "text": "re",
+          "syllabic": "end"
+        },
+        {
+          "text": "de",
+          "syllabic": "begin"
+        },
+        {
+          "text": "si",
+          "syllabic": "middle"
+        },
+        {
+          "text": "sta",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "mus",
+          "syllabic": "end"
+        },
+        {
+          "text": "pec",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ca",
+          "syllabic": "middle"
+        },
+        {
+          "text": "re",
+          "syllabic": "end"
+        },
+        {
+          "text": "de",
+          "syllabic": "begin"
+        },
+        {
+          "text": "si",
+          "syllabic": "middle"
+        },
+        {
+          "text": "sta",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "mus",
+          "syllabic": "end"
+        }
+      ]
+    ]
+  },
+  "reference_scope": "Pilot: başlangıç nakaratı, ilk kıtanın iki cümlesi ve kapanışı, ardından yazmadaki Iterum ad mortem işaretinin açık nakarat dönüşü. Tüm kıtaların icrası değildir."
+}

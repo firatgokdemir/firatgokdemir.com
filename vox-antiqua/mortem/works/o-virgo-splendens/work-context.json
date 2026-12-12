@@ -1,0 +1,37 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "O Virgo splendens hic in monte celso,\nmiraculis serrato fulgentibus ubique,\nquem fideles conscendunt universi.\nEya pietatis oculo placato,\ncerne ligatos fune peccatorum,\nne infernorum ictibus graventur,\nsed cum beatis tua prece vocentur.",
+  "text_scope": "İlahinin yedi satırlık çalışma metni.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXIv",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_90.html",
+      "kind": "facsimile",
+      "locator": "XXIv"
+    },
+    {
+      "label": "Yazmayı aç · XXIIr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_12.html",
+      "kind": "facsimile",
+      "locator": "XXIIr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXIv, XXIIr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "o-virgo-splendens",
+  "collection": "mortem",
+  "title": "O virgo splendens",
+  "translation_tr": "Ey bu yüksek, her yanı mucizelerle parlayan sarp dağda ışıldayan Bakire,\nbütün imanlıların tırmandığı bu yerde,\nmerhametli ve yumuşak bir bakışla\n günahların ipiyle bağlanmış olanlara bak;\ncehennemin darbeleri altında ezilmesinler,\nduan sayesinde kutluların arasına çağrılsınlar.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "d6a8c013aa699eb3d1881e9552535172f12e45574445f1a68f7983f9a9050976"
+}

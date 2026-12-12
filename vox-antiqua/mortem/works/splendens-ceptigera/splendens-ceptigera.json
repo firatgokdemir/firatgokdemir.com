@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-FULL",
+    "CERV-FACSIMILE-INDEX"
+  ],
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "Ali Corbin ABC okumasından tarihsel ana ezginin elle yeniden kodlandığı geçici çalışma referansı. Modern ölçüleme ve kaynak tempoları korunur; A4=440 Hz ve örneksiz sentetik tını editoryaldir. Yazmayla nota nota bağımsız kritik kontrol tamamlanmadı. Çok sesli eşlik ve kanon girişleri eklenmedi.",
+  "work_id": "splendens-ceptigera",
+  "title": "Splendens ceptigera",
+  "meter": [
+    4,
+    4
+  ],
+  "quarter_bpm": 180,
+  "sections": {
+    "melody": [
+      "D4:1 E4:1 F4:2",
+      "D4:1 E4:1 C4:2",
+      "D4:1 E4:1 F4:2",
+      "A4:1 G4:1 F4:1 F4:1",
+      "A4:1 B4:1 C5:2",
+      "A4:1 G4:1 F4:2"
+    ]
+  },
+  "form": [
+    "melody",
+    "melody"
+  ],
+  "upload_form": [
+    "melody",
+    "melody"
+  ],
+  "reference_scope": "Kanonun ana ezgi çizgisi, iki metin kıtası için iki çevrim; kanon girişleri yok.",
+  "comparison_tune_number": 4
+}

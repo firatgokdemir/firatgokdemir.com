@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-12",
+  "collection": "VIRIDITAS / Almanya-Ren",
+  "creation_calls": 5,
+  "music_credits_spent": 30,
+  "download_credits_spent": 0,
+  "completed_candidates": 6,
+  "completed_works": 3,
+  "new_reference_acceptances": 4,
+  "new_reference_rejections": 5,
+  "lyrics_rejected_works": [
+    "caritas-abundat",
+    "o-rubor-sanguinis"
+  ],
+  "automatic_service_calls_on_rebuild": false,
+  "historical_fidelity_verified": false,
+  "human_review_complete": false,
+  "works": {
+    "o-virtus-sapientiae": {
+      "title": "O virtus Sapientiae",
+      "reference_status": "previous_reference_rejected",
+      "reference_audio_id": null,
+      "reference_error": null,
+      "generation_status": "reference_rejected",
+      "candidates": [],
+      "failed_generation_ids": []
+    },
+    "caritas-abundat": {
+      "title": "Caritas abundat",
+      "reference_status": "error",
+      "reference_audio_id": "a7c2771c-590f-47f9-bddd-a58e32bb6691",
+      "reference_error": "uploaded audio could not be accepted due to copyright restrictions",
+      "generation_status": "lyrics_rejected",
+      "candidates": [],
+      "failed_generation_ids": [
+        "18f4b468-d99d-42ef-a7a0-642c12b99a8d",
+        "5ba9cf28-6d94-4c61-b2bd-d0b4affbfe02"
+      ]
+    },
+    "o-frondens-virga": {
+      "title": "O frondens virga",
+      "reference_status": "error",
+      "reference_audio_id": "ded58fb7-c2ac-4665-8208-21fc8c1aa21e",
+      "reference_error": "uploaded audio could not be accepted due to copyright restrictions",
+      "generation_status": "reference_rejected",
+      "candidates": [],
+      "failed_generation_ids": []
+    },
+    "o-quam-mirabilis": {
+      "title": "O quam mirabilis est",
+      "reference_status": "complete",
+      "reference_audio_id": "fd7e273e-4738-4355-b5c4-97ab0dbc0058",
+      "reference_error": null,
+      "generation_status": "complete",
+      "candidates": [
+        {
+          "id": "874e1f85-d1e4-4a55-8c17-d06d31a49cab",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/874e1f85-d1e4-4a55-8c17-d06d31a49cab",
+          "title": "O quam mirabilis est · VIRIDITAS",
+          "duration_seconds": 150,
+          "created_at": "2026-12-12T09:29:01Z",
+          "label": "Aday 1",
+          "listening_note": "Otomatik dinleme: solo yüksek kadın sesi, arp, serbest ritim. Eşlik istenen tek sesli dokudan sapıyor.",
+          "historical_fidelity_verified": false,
+          "file_downloaded": false
+        },
+        {
+          "id": "53700ba4-507a-426c-88f0-8843509a20aa",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/53700ba4-507a-426c-88f0-8843509a20aa",
+          "title": "O quam mirabilis est · VIRIDITAS",
+          "duration_seconds": 149.56,
+          "created_at": "2026-12-12T09:29:01Z",
+          "label": "Aday 2",
+          "listening_note": "Otomatik dinleme: solo soprano benzeri ses, klavye eşliği, düzenli ritim. Eşlik ve ritim hedef üsluptan sapıyor.",
+          "historical_fidelity_verified": false,
+          "file_downloaded": false
+        }
+      ],
+      "failed_generation_ids": []
+    },
+    "o-aeterne-deus": {
+      "title": "O aeterne Deus",
+      "reference_status": "error",
+      "reference_audio_id": "5bf3c1b3-b492-4fc6-ab15-3c4530d61baf",
+      "reference_error": "uploaded audio could not be accepted due to copyright restrictions",
+      "generation_status": "reference_rejected",
+      "candidates": [],
+      "failed_generation_ids": []
+    },
+    "o-pastor-animarum": {
+      "title": "O pastor animarum",
+      "reference_status": "error",
+      "reference_audio_id": "afe6304d-f689-4e2f-b63d-0f4b4cd5303f",
+      "reference_error": "uploaded audio could not be accepted due to copyright restrictions",
+      "generation_status": "reference_rejected",
+      "candidates": [],
+      "failed_generation_ids": []
+    },
+    "o-cruor-sanguinis": {
+      "title": "O cruor sanguinis",
+      "reference_status": "complete",
+      "reference_audio_id": "6fddd8b5-f2a3-41a8-bc35-3132bf8c1ec8",
+      "reference_error": null,
+      "generation_status": "complete",
+      "candidates": [
+        {
+          "id": "a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+          "title": "O cruor sanguinis · VIRIDITAS",
+          "label": "Aday 1",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+          "duration_seconds": 74,
+          "created_at": "2026-12-12T09:36:00Z",
+          "listening_note": "Otomatik dinleme: solo kadın sesi, yaylı/çalgı eşliği, serbest ritim. Eşlik istenen a cappella dokudan sapıyor.",
+          "listening": {
+            "id": "eadbe6a5-f4b3-4639-bb6f-4c8e3bb4bed5",
+            "audio_id": "a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+            "status": "complete",
+            "created_at": "2026-12-12T09:37:25Z",
+            "answer": "A solo female voice sings in Latin over a string accompaniment. The rhythm is free, with no percussion apparent; the Latin appears coherent throughout, and the recording ends cleanly.\n\n```json\n{\"vocal_texture\":\"solo female voice\",\"accompaniment\":\"string instrument\",\"percussion_present\":false,\"rhythmic_character\":\"free rhythm\",\"sung_language\":\"Latin; appears coherent throughout\",\"ending\":\"clean\",\"limitations\":\"Percussion absence is not independently confirmed.\"}\n```"
+          },
+          "historical_fidelity_verified": false,
+          "file_downloaded": false
+        },
+        {
+          "id": "6cb76292-86ee-4111-8587-eccbbaf09c74",
+          "title": "O cruor sanguinis · VIRIDITAS",
+          "label": "Aday 2",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/6cb76292-86ee-4111-8587-eccbbaf09c74",
+          "duration_seconds": 73.88,
+          "created_at": "2026-12-12T09:36:00Z",
+          "listening_note": "Otomatik dinleme: solo kadın sesi, sentetik ped, serbest ritim. Ped eşliği istenen a cappella dokudan sapıyor.",
+          "listening": {
+            "id": "0307a181-d9a8-4d38-a103-d0204801a5b1",
+            "audio_id": "6cb76292-86ee-4111-8587-eccbbaf09c74",
+            "status": "complete",
+            "created_at": "2026-12-12T09:37:25Z",
+            "answer": "A solo, lightly operatic voice sings over a sustained, ethereal synth pad. No percussion is apparent; the rhythm is free rather than regularly pulsed. The language sounds like Latin, and the text appears coherent throughout. The ending fades out cleanly. Limitations: the language and textual coherence are apparent listening impressions, not a verified transcription.\n```json\n{\"vocal_texture\":\"solo female voice, lightly operatic\",\"accompaniment\":\"sustained ethereal synth pad\",\"percussion_present\":false,\"rhythmic_character\":\"free, without a regular pulse\",\"sung_language\":\"Latin; appears coherent throughout\",\"ending\":\"clean fade-out\",\"limitations\":\"Language and textual coherence are listening impressions, not a verified transcription.\"}\n```"
+          },
+          "historical_fidelity_verified": false,
+          "file_downloaded": false
+        }
+      ],
+      "failed_generation_ids": []
+    },
+    "o-virga-ac-diadema": {
+      "title": "O virga ac diadema",
+      "reference_status": "error",
+      "reference_audio_id": "a9d02544-5838-4ab7-b301-90dcb512f989",
+      "reference_error": "uploaded audio could not be accepted due to copyright restrictions",
+      "generation_status": "reference_rejected",
+      "candidates": [],
+      "failed_generation_ids": []
+    },
+    "o-rubor-sanguinis": {
+      "title": "O rubor sanguinis",
+      "reference_status": "complete",
+      "reference_audio_id": "588ec313-09db-4bb6-9a9d-92a1320d8686",
+      "reference_error": null,
+      "generation_status": "lyrics_rejected",
+      "candidates": [],
+      "failed_generation_ids": [
+        "358a6102-986c-435a-83d9-eae639dc4273",
+        "eb41177d-6e39-43b2-bfaf-a86c58f031ab"
+      ]
+    },
+    "alleluia-o-virga-mediatrix": {
+      "title": "Alleluia! O virga mediatrix",
+      "reference_status": "complete",
+      "reference_audio_id": "b794bd62-f6e7-417b-bbea-fa4eb89a8033",
+      "reference_error": null,
+      "generation_status": "complete",
+      "candidates": [
+        {
+          "id": "94c2cf44-a2b2-4199-8e66-b4009b867781",
+          "title": "Alleluia! O virga mediatrix · VIRIDITAS",
+          "label": "Aday 1",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/94c2cf44-a2b2-4199-8e66-b4009b867781",
+          "duration_seconds": 146.8,
+          "created_at": "2026-12-12T09:36:02Z",
+          "listening_note": "Otomatik dinleme: eşliksiz solo ses, serbest ritim. 146,8 saniye; ön dinleyiş için ilk öneri. Nota/metin sadakati ayrıca incelenmeli.",
+          "listening": {
+            "id": "0ec79d64-d955-4a7c-9295-d25a744aaeb7",
+            "audio_id": "94c2cf44-a2b2-4199-8e66-b4009b867781",
+            "status": "complete",
+            "created_at": "2026-12-12T09:37:26Z",
+            "answer": "The track features a solo voice, unaccompanied, with no percussion and a free rhythm. The sung language appears to be Latin, and the words sound coherent throughout. The ending is clean rather than abrupt.\n```json\n{\n  \"vocal_texture\": \"solo voice\",\n  \"accompaniment\": \"a cappella\",\n  \"percussion_present\": false,\n  \"rhythmic_character\": \"free\",\n  \"sung_language\": \"Latin; appears coherent throughout\",\n  \"ending\": \"clean\",\n  \"limitations\": null\n}\n```"
+          },
+          "historical_fidelity_verified": false,
+          "file_downloaded": false
+        },
+        {
+          "id": "517f8f1d-ccd2-4433-afbf-7323d348fad8",
+          "title": "Alleluia! O virga mediatrix · VIRIDITAS",
+          "label": "Aday 2",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/517f8f1d-ccd2-4433-afbf-7323d348fad8",
+          "duration_seconds": 67.16,
+          "created_at": "2026-12-12T09:36:02Z",
+          "listening_note": "Otomatik dinleme: eşliksiz solo kadın sesi, serbest ritim. 67,16 saniye; 144,25 saniyelik rehbere göre belirgin kısa, bütün form/metin doğrulanmadı.",
+          "listening": {
+            "id": "69a9a294-a3f7-4e5c-91c3-ae3ccd62b59e",
+            "audio_id": "517f8f1d-ccd2-4433-afbf-7323d348fad8",
+            "status": "complete",
+            "created_at": "2026-12-12T09:37:26Z",
+            "answer": "A solo female voice sings unaccompanied, with no percussion. The rhythm is free rather than regularly pulsed; the language appears to be Latin, and the text sounds coherent throughout. The voice sustains into a clean fade at the end.\n\n```json\n{\"vocal_texture\":\"solo female voice\",\"accompaniment\":\"a cappella; no instruments audible\",\"percussion_present\":false,\"rhythmic_character\":\"free, without a regular pulse\",\"sung_language\":\"Latin; text appears coherent throughout\",\"ending\":\"clean sustained fade-out\",\"limitations\":\"Based on listening only; no claim about score fidelity or historical authenticity.\"}\n```"
+          },
+          "historical_fidelity_verified": false,
+          "file_downloaded": false
+        }
+      ],
+      "failed_generation_ids": []
+    }
+  }
+}

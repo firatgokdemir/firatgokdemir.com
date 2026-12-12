@@ -1,0 +1,53 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Albüm koleksiyonu · Vox Antiqua</title><meta name="description" content="Kapsamı belirtilmiş ortaçağ müziği çalışma arşivi. Beş koleksiyon; Suno adayları, yerel sesler ve notalar."><meta name="theme-color" content="#15100f"><link rel="stylesheet" href="assets/style.css"></head><body><a class="skip" href="#main">İçeriğe geç</a><header class="shell header"><a class="brand" href="#albumler">✦ VOX ANTIQUA</a><nav class="nav" aria-label="Ana gezinme"><a href="#albumler">Tüm albümler</a></nav></header><main class="shell" id="main"><section id="albumler" data-home-page><div class="library-intro"><p class="eyebrow">VOX ANTIQUA · ALBÜM KOLEKSİYONU</p><h1 tabindex="-1">Beş albüm.<br>Beş ayrı dünya.</h1><p class="subtitle">Notadan sese, kaynağın izinde.</p><p>Bir albüm seç; kapağını, eserlerini ve Suno yorumlarını kendi sayfasında keşfet.</p><div class="library-totals"><span>5 albüm</span><span>50 ana eser + 1 bonus</span><span>52 Suno adayı</span></div></div><div class="album-shelf"><article class="album-door"><a class="album-door-link" data-album-link="estampie" href="estampie/index.html" aria-label="ESTAMPIE albümünü aç"><div class="album-art"><img data-cover-source="estampie" src="assets/estampie-lorenzetti.png" width="1254" height="1254" alt="Gece bir Fransız saray avlusunda dans edenler ve müzisyenler; kırmızı, lacivert ve yeşil kumaşlar."></div><div class="album-door-text"><p class="eyebrow">Fransa</p><h2>ESTAMPIE</h2><p class="album-door-meta">10 eser <span>·</span> 20 Suno adayı</p><span class="album-door-action">Albümü aç <span aria-hidden="true">↗</span></span></div></a></article><article class="album-door"><a class="album-door-link" data-album-link="trecento" href="trecento/index.html" aria-label="TRECENTO albümünü aç"><div class="album-art"><img data-cover-source="trecento" src="assets/trecento-lorenzetti.png" width="1254" height="1254" alt="Gece Siena&#x27;yı çağrıştıran bir şehir meydanında saltarello dansçıları ve çalgıcılar."></div><div class="album-door-text"><p class="eyebrow">İtalya</p><h2>TRECENTO</h2><p class="album-door-meta">10 eser <span>·</span> 2 Suno adayı</p><span class="album-door-action">Albümü aç <span aria-hidden="true">↗</span></span></div></a></article><article class="album-door"><a class="album-door-link" data-album-link="mortem" href="mortem/index.html" aria-label="MORTEM albümünü aç"><div class="album-art"><img data-cover-source="mortem" src="assets/mortem-lorenzetti.png" width="1254" height="1254" alt="Montserrat&#x27;ın karanlık dağlarında hacılar ve iskelet müzisyenler; canlı kırmızı ve lacivert giysiler."></div><div class="album-door-text"><p class="eyebrow">Montserrat</p><h2>MORTEM</h2><p class="album-door-meta">10 eser <span>·</span> 0 Suno adayı</p><span class="album-door-action">Albümü aç <span aria-hidden="true">↗</span></span></div></a></article><article class="album-door"><a class="album-door-link" data-album-link="viriditas" href="viriditas/index.html" aria-label="VIRIDITAS albümünü aç"><div class="album-art"><img data-cover-source="viriditas" src="assets/viriditas-lorenzetti.png" width="1254" height="1254" alt="Ren manastırında Hildegard&#x27;ı çağrıştıran başrahibe, kadın şarkıcılar ve canlı yeşil hayat filizi."></div><div class="album-door-text"><p class="eyebrow">Almanya / Ren</p><h2>VIRIDITAS</h2><p class="album-door-meta">10 eser <span>·</span> 6 Suno adayı</p><span class="album-door-action">Albümü aç <span aria-hidden="true">↗</span></span></div></a></article><article class="album-door"><a class="album-door-link" data-album-link="rosa" href="rosa/index.html" aria-label="ROSA albümünü aç"><div class="album-art"><img data-cover-source="rosa" src="assets/rosa-lorenzetti.png" width="1254" height="1254" alt="Kastilya sarayının kemerleri altında arp, viyel ve lavta çalan müzisyenler ile kırmızı güller."></div><div class="album-door-text"><p class="eyebrow">İberya / Kastilya sarayı</p><h2>ROSA</h2><p class="album-door-meta">10 eser + 1 bonus <span>·</span> 24 Suno adayı</p><span class="album-door-action">Albümü aç <span aria-hidden="true">↗</span></span></div></a></article></div><p class="library-footnote">Her albümün kaynak ve üretim kapsamı kendi sayfasında açıklanır.</p></section></main><footer class="shell footer"><span class="footer-brand">✦ VOX ANTIQUA</span><span>12 Aralık 2026 · Yerel çalışma arşivi</span><p class="credits">Kapaklar Ambrogio Lorenzetti esintili yeni proje illüstrasyonlarıdır; tarihsel belge değildir. Yerel sesler kendi sentezimizdir. Kaynak ve hak kayıtları koleksiyon sayfalarında.</p></footer><script>const players=[...document.querySelectorAll('audio')];
+for(const player of players)player.addEventListener('play',()=>{
+ for(const other of players)if(other!==player)other.pause();
+});
+
+const router=document.querySelector('[data-album-router]');
+if(router){
+ const home=router.querySelector('[data-home-page]');
+ const albums=[...router.querySelectorAll('[data-album-page]')];
+ let activePage=null;
+ function showPage(){
+  let fragment='';
+  try{fragment=decodeURIComponent(location.hash.slice(1))}catch{}
+  const route=fragment.split('/');
+  const album=route[0]==='album'?albums.find(page=>page.dataset.albumPage===route[1]):null;
+  const page=album||home;
+  const changed=activePage!==page;
+  if(changed)for(const player of players)player.pause();
+  home.hidden=page!==home;
+  for(const item of albums)item.hidden=item!==page;
+  if(album){
+   const image=album.querySelector('[data-album-cover]');
+   const source=home.querySelector('[data-cover-source="'+album.dataset.albumPage+'"]');
+   if(image&&!image.getAttribute('src'))image.src=source.src;
+  }
+  document.title=album?album.dataset.albumTitle+' · Vox Antiqua':'Albüm koleksiyonu · Vox Antiqua';
+  activePage=page;
+  if(changed){
+   window.scrollTo({top:0,behavior:'instant'});
+   page.querySelector('h1').focus({preventScroll:true});
+  }
+  const target=document.getElementById(fragment);
+  if(target&&page.contains(target)&&target!==page){
+   const details=target.querySelector('details');
+   if(details)details.open=true;
+   target.scrollIntoView({behavior:changed?'instant':'smooth'});
+  }
+ }
+ addEventListener('hashchange',showPage);
+ showPage();
+}
+else{
+ function revealWork(){
+  let fragment='';try{fragment=decodeURIComponent(location.hash.slice(1))}catch{}
+  const target=document.getElementById(fragment);
+  const details=target?.querySelector('details');
+  if(details)details.open=true;
+ }
+ addEventListener('hashchange',revealWork);
+ revealWork();
+}
+addEventListener('pagehide',()=>{for(const player of players)player.pause()});
+</script></body></html>

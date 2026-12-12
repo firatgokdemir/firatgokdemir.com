@@ -1,0 +1,37 @@
+{
+  "language": "Katalanca ve Latince",
+  "lang": "ca",
+  "text_kind": "vocal",
+  "original": "Los set gotxs recomptarem\net devotament xantant,\nhumilment saludarem\nla dolça verge Maria.\n\nAve Maria, gracia plena,\nDominus tecum, Virgo serena.",
+  "text_scope": "Giriş ve Ave Maria nakaratı; yedi sevincin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXIIIv",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_14.html",
+      "kind": "facsimile",
+      "locator": "XXIIIv"
+    },
+    {
+      "label": "Yazmayı aç · XXIVr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_132.html",
+      "kind": "facsimile",
+      "locator": "XXIVr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXIIIv, XXIVr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "los-set-gotxs",
+  "collection": "mortem",
+  "title": "Los set gotxs",
+  "translation_tr": "Yedi sevinci bir bir anacağız;\nadanmışlıkla şarkı söyleyerek\ntatlı Bakire Meryem’i\nalçakgönüllülükle selamlayacağız.\n\nSelam sana Meryem, lütufla dolu olan;\nRab seninledir, ey huzur saçan Bakire.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "6bb101ffdfbd0f744f597edb47182c90cb580a7ae1afe18813ec6cc54c26b575"
+}

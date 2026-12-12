@@ -1,0 +1,36 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "O eterne Deus,\nnunc tibi placeat ut in amore illo ardeas,\nut membra illa simus, que fecisti in eodem amore,\ncum Filium tuum genuisti in prima aurora\nante omnem creaturam,\net inspice necessitatem hanc que super nos cadit,\net abstrahe eam a nobis propter Filium tuum,\net perduc nos in leticiam salutis.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · R 466rb",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+      "kind": "facsimile",
+      "locator": "R 466rb"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2014/07/o-eterne-deus-antiphon.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=3257",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "D 153r; R 466rb",
+  "text_source": "https://www.hildegard-society.org/2014/07/o-eterne-deus-antiphon.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "o-aeterne-deus",
+  "collection": "viriditas",
+  "title": "O aeterne Deus",
+  "translation_tr": "Ey ebedî Tanrı,\nşimdi o sevgiyle tutuşmayı dile;\nöyle ki biz, senin o aynı sevgide yarattığın uzuvlar olalım:\nOğlunu ilk şafakta,\nbütün yaratılmışlardan önce doğurduğun sevgide.\nÜzerimize çöken bu sıkıntıyı gör;\nOğlun uğruna onu bizden uzaklaştır\nve bizi kurtuluş sevincine ulaştır.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "f43e1665bdce34350b5cd3eb66d5ce8304bc4fc27a7bedf67007d342d8f7a6d6"
+}

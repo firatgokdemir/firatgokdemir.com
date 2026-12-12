@@ -1,0 +1,43 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "1a. O virga ac diadema purpure regis\nque es in clausura tua sicut lorica:\n1b. Tu frondens floruisti in alia vicissitudine\nquam Adam omne genus humanum produceret.\n2a. Ave, ave, de tuo ventre alia vita processit\nqua Adam filios suos denudaverat.\n2b. O flos, tu non germinasti de rore\nnec de guttis pluvie\nnec aer desuper te volavit sed divina\nclaritas in nobilissima virga te produxit.\n3a. O virga, floriditatem tuam Deus in prima die\ncreature sue previderat.\n3b. Et te Verbo suo auream materiam,\no laudabilis Virgo, fecit.\n4a. O quam magnum est in viribus suis latus viri,\nde quo Deus formam mulieris produxit,\nquam fecit speculum\nomnis ornamenti sui et amplexionem\nomnis creature sue.\n4b. Inde concinunt celestia organa et miratur\nomnis terra, o laudabilis Maria,\nquia Deus te valde amavit.\n5a. O quam valde plangendum et lugendum\nest quod tristicia in crimine\nper consilium serpentis in mulierem fluxit.\n5b. Nam ipsa mulier, quam Deus matrem omnium\nposuit, viscera sua\ncum vulneribus ignorantie decerpsit, et plenum dolorem\ngeneri suo protulit.\n6a. Sed, o aurora, de ventre tuo novus sol processit,\nqui omnia crimina Eve abstersit\net maiorem benedictionem per te protulit\nquam Eva hominibus nocuisset.\n6b. Unde, o Salvatrix, que novum lumen humano generi\nprotulisti: collige membra Filii tui\nad celestem armoniam.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · R 473vb",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450581",
+      "kind": "facsimile",
+      "locator": "R 473vb"
+    },
+    {
+      "label": "Yazmayı aç · 474r",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450582",
+      "kind": "facsimile",
+      "locator": "474r"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2014/09/o-virga-ac-diadema-sequence.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=15522",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "D 156r-v (incomplete); R 473vb-474r",
+  "text_source": "https://www.hildegard-society.org/2014/09/o-virga-ac-diadema-sequence.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "o-virga-ac-diadema",
+  "collection": "viriditas",
+  "title": "O virga ac diadema",
+  "translation_tr": "1a. Ey kralın erguvanıyla kuşanmış dal ve taç,\nkendi kapalılığın içinde bir zırh gibi duran!\n\n1b. Sen yeşerip çiçek açtın;\nÂdem’in bütün insan soyunu meydana getirişinden farklı bir yolla.\n\n2a. Selam, selam! Senin rahminden başka bir yaşam çıktı;\nÂdem’in çocuklarını yoksun bıraktığı yaşam.\n\n2b. Ey çiçek, sen ne çiyden filizlendin\nne de yağmur damlalarından;\nüzerinden hava da esmedi;\nseni en soylu dalda tanrısal aydınlık meydana getirdi.\n\n3a. Ey dal, Tanrı senin çiçeklenişini\nyaratılışının ilk gününde önceden görmüştü.\n\n3b. Ve Sözü aracılığıyla seni altın bir madde kıldı,\ney övgüye değer Bakire.\n\n4a. Gücüyle ne büyüktür erkeğin böğrü;\nTanrı kadının suretini oradan meydana getirdi.\nOnu bütün güzelliğinin aynası\nve bütün yaratılmışlarının kucaklayıcısı yaptı.\n\n4b. Bundan ötürü göksel çalgılar birlikte ses verir\nve bütün yeryüzü hayret eder, ey övgüye değer Meryem;\nçünkü Tanrı seni çok sevdi.\n\n5a. Ne çok ağlanmalı, ne çok yas tutulmalıdır:\nyılanın öğüdüyle\nsuç içindeki keder kadına aktı.\n\n5b. Çünkü Tanrı’nın herkesin annesi yaptığı o kadın,\nbilgisizliğin yaralarıyla kendi içini parçaladı\nve soyuna eksiksiz bir acı sundu.\n\n6a. Ama ey şafak, senin rahminden yeni bir güneş doğdu;\nHavva’nın bütün suçlarını silip götürdü\nve senin aracılığınla, Havva’nın insanlara verdiği zarardan\ndaha büyük bir kutsama getirdi.\n\n6b. Bu yüzden, ey insan soyuna yeni ışığı getiren Kurtarıcı,\nOğlunun uzuvlarını bir araya topla,\ngöksel uyuma kat.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "0c0fd528d14b4206502197cba8da94837739bb1f3096e49d095bf1d5a488f876",
+  "editorial_note": "Burada kaynak metnin tamamı gösterilir. Mevcut rehberin üretim metninde 3a–4a bölümleri ve bazı sözcükler eksiktir; ses kaydı tam metnin onaylı icrası değildir."
+}

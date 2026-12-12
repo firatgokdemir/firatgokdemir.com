@@ -1,0 +1,49 @@
+{
+  "title": "O quam mirabilis est",
+  "collection": "VIRIDITAS / Almanya",
+  "meaning_tr": "Ne harikulade",
+  "style_prompt": "12th-century Rhineland sacred monophonic chant, solo female voice, Latin, unmetered modal phrasing, no percussion, no functional chord progression. Wonder at divine foreknowledge; bright upper register, patient phrase arcs. The attached guide is a modern editorial realization; retain its main chant melody only if the service accepts it. No invented refrain or generic psalm-tone ending.",
+  "source_lyrics_file": "lyrics.txt",
+  "local_reference": "guide.wav",
+  "guide_duration_seconds": 146.75002267573697,
+  "source_scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "uploaded": true,
+  "generated": true,
+  "automatic_paid_calls": false,
+  "melody_fidelity_verified": false,
+  "previous_pilot_status": "not_attempted",
+  "note": "Hazırlık ve kayıtlı servis sonucu birlikte gösterilir. Suno kabulü tarihsel sadakat veya yayın onayı değildir; yeniden derleme servis çağrısı yapmaz.",
+  "upload_attempted": true,
+  "reference_upload_status": "complete",
+  "reference_audio_id": "fd7e273e-4738-4355-b5c4-97ab0dbc0058",
+  "generation_attempted": true,
+  "generated_candidates": [
+    {
+      "id": "874e1f85-d1e4-4a55-8c17-d06d31a49cab",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/874e1f85-d1e4-4a55-8c17-d06d31a49cab",
+      "title": "O quam mirabilis est · VIRIDITAS",
+      "duration_seconds": 150,
+      "created_at": "2026-12-12T09:29:01Z",
+      "label": "Aday 1",
+      "listening_note": "Otomatik dinleme: solo yüksek kadın sesi, arp, serbest ritim. Eşlik istenen tek sesli dokudan sapıyor.",
+      "historical_fidelity_verified": false,
+      "file_downloaded": false
+    },
+    {
+      "id": "53700ba4-507a-426c-88f0-8843509a20aa",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/53700ba4-507a-426c-88f0-8843509a20aa",
+      "title": "O quam mirabilis est · VIRIDITAS",
+      "duration_seconds": 149.56,
+      "created_at": "2026-12-12T09:29:01Z",
+      "label": "Aday 2",
+      "listening_note": "Otomatik dinleme: solo soprano benzeri ses, klavye eşliği, düzenli ritim. Eşlik ve ritim hedef üsluptan sapıyor.",
+      "historical_fidelity_verified": false,
+      "file_downloaded": false
+    }
+  ],
+  "generation_status": "complete"
+}

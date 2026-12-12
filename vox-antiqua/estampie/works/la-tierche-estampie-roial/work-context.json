@@ -1,0 +1,38 @@
+{
+  "text_kind": "instrumental",
+  "original": "",
+  "language": null,
+  "lang": null,
+  "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+  "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · BnF français 844",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+      "kind": "facsimile"
+    },
+    {
+      "label": "Kaynak edisyon · Aubry 1907, s. 17, 18, 19",
+      "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n27/mode/1up",
+      "kind": "edition"
+    },
+    {
+      "label": "DIAMM · yazma kaydı",
+      "url": "https://www.diamm.ac.uk/sources/890/",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "edition_printed_pages": [
+    17,
+    18,
+    19
+  ],
+  "id": "la-tierche-estampie-roial",
+  "collection": "estampie",
+  "title": "La Tierche Estampie Roial",
+  "translation_tr": "",
+  "translation_attribution": null,
+  "translation_status": "not_applicable",
+  "philological_review_complete": false,
+  "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

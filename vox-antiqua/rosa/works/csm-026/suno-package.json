@@ -1,0 +1,39 @@
+{
+  "title": "Non é gran cousa",
+  "lyrics": "Non é gran cousa se sabe bon joyzo dar a Madre do que o mundo tod' á de joigar.\n\nMui gran razon é que sábia dereito quen Deus troux' en seu corp' e de seu peito mamentou, e del despeito nunca foi fillar; poren de sen me sospeito que a quis avondar.\n\nNon é gran cousa se sabe bon joyzo dar a Madre do que o mundo tod' á de joigar.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A clear Iberian court storyteller, gentle vielle and plucked citole, restrained modal phrasing and a resolved cadence. Compose a new modal melody for this historical text. This is a new musical setting, not a reconstruction of the medieval melody. Sing only the supplied medieval Galician-Portuguese words in the written refrain/first-stanza order. Clear diction, patient phrase arcs, no invented additional lyrics.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "6bf3af5a-d2df-4d0d-ae56-010fd538ec4d",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/6bf3af5a-d2df-4d0d-ae56-010fd538ec4d",
+      "duration_seconds": 119.68,
+      "created_at": "2026-12-12T10:11:34Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "2df72ccd-d9a7-46db-a6d3-800bd2b1a398",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/2df72ccd-d9a7-46db-a6d3-800bd2b1a398",
+      "duration_seconds": 118.8,
+      "created_at": "2026-12-12T10:11:34Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

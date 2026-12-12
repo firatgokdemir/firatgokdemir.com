@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "Non deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.\n\nE dultar non deve, por quanto vos direi, porque, se non foss' esto, non viramos Rei que corpos e almas nos julgass', eu o sei, como JesoCristo nos verrá joigar.\n\nNon deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 73v",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-73v.jpg/full/3744,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 73v"
+    },
+    {
+      "label": "Yazmayı aç · f. 74v",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-74v.jpg/full/3744,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 74v"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=50",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=367",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 73v",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=50",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-050",
+  "collection": "rosa",
+  "title": "Non deve null' ome",
+  "translation_tr": "Tanrı’nın Bakire’de insan bedenine büründüğünden\nhiç kimse hiçbir biçimde kuşku duymamalıdır.\n\nSize söyleyeceklerim yüzünden de kuşku duymamalıdır:\nbu olmasaydı, bedenlerimizi ve ruhlarımızı\nyargılayacak bir Kralımız olmazdı.\nBiliyorum ki İsa Mesih gelip bizi yargılayacaktır.\n\nTanrı’nın Bakire’de insan bedenine büründüğünden\nhiç kimse hiçbir biçimde kuşku duymamalıdır.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "1059edaa3c8f01304869c74143f04f949cd52eecfdf6a1ee3d16569113bf08a4",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

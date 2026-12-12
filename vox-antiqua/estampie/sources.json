@@ -1,0 +1,48 @@
+{
+  "checked_on": "2026-12-11",
+  "sources": [
+    {
+      "id": "BNF-FR844",
+      "title": "Chansonnier du Roi / français 844",
+      "institution": "Bibliothèque nationale de France",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+      "catalogue": "https://www.diamm.ac.uk/sources/890/",
+      "access": "Catalogue and source description read. Aubry facsimile plates visually inspected. Gallica web extraction failed; no claim of independent note-by-note manuscript collation.",
+      "limits": "Manuscript contains layers copied at different times; instrumental additions around 1300. Old and current folio references can differ. Modern country labels are a collection theme, not proof of a single place of composition."
+    },
+    {
+      "id": "AUBRY-1907",
+      "title": "Estampies et danses royales: les plus anciens textes de musique instrumentale au Moyen-Âge",
+      "creator": "Pierre Aubry (1874-1910)",
+      "publication": "Paris, Fischbacher, 1907",
+      "url": "https://archive.org/details/estampiesetdans01aubrgoog",
+      "download_url": "https://archive.org/download/estampiesetdans01aubrgoog/estampiesetdans01aubrgoog.pdf",
+      "sha256": "b2d721c037fc3643b270a9336551e1b678603880518dfa733fed2f696e0c6a36",
+      "access": "All printed pp.14–24 and commentary pp.25–27 visually inspected. Nine new provisional Aubry-scope readings encoded separately from the old four-bar uploads; existing Septime retained. III/V/VI Tierche C clefs resolved as tenor after inspection. Total nine full edition readings plus one surviving fragment. Critical manuscript collation and expert review remain pending.",
+      "rights_evidence": "Archive metadata: possible-copyright-status NOT_IN_COPYRIGHT; copyright-region US. Historical notation and 1907 reading used as research facts; source PDF/facsimile not redistributed.",
+      "limits": "Aubry records editorial completions and notation choices. This project is provisional and not a new critical edition."
+    },
+    {
+      "id": "BNF-AUBRY-CATALOGUE",
+      "title": "Estampies et danses royales, catalogue record",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb35581113f",
+      "supports": "Author dates and 1907 original edition; catalogue item is a 1975 facsimile reprint, which is not the file used."
+    },
+    {
+      "id": "HILBRICHT-COMPARISON",
+      "title": "Analyse der Estampien aus Chansonnier du Roi",
+      "creator": "Nils Hilbricht",
+      "url": "https://hilbricht.net/estampienchansonnierduroi/",
+      "access": "Opening Septime pitch contour independently compared (F-G-A, G-F-E-F, D-G-A, F); the page describes its own modern analytical interpretation.",
+      "limits": "Comparison aid, not the base edition. Original analytical text and modern score images not redistributed."
+    },
+    {
+      "id": "PITTAWAY-COMPARISON",
+      "title": "The complete French estampies of c.1300",
+      "creator": "Ian Pittaway",
+      "url": "https://earlymusicmuse.com/french-estampies/",
+      "access": "Creator-hosted modern notation images for Prime, Seconde, Tierche, Quarte, Quinte, Sexte and Uitime viewed for comparison of pitch contours, clefs and form. Differences in rhythms, section division and editorial accidentals retained as provisional Aubry decisions rather than silently importing modern notation. Images and performance audio not redistributed.",
+      "limits": "No performance audio or modern score image distributed; project rhythms follow Aubry working reading."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "source_ids": [
+    "BNF-FR844",
+    "AUBRY-1907"
+  ],
+  "printed_pages": [
+    14,
+    15
+  ],
+  "scope": "Korunmuş Y/Z ve iki ölçülük son ipuçlarının tamamı; tarihsel eserin başı ve sonları kayıp.",
+  "reading_kind": "complete_surviving_fragment",
+  "review_status": "provisional",
+  "critical_review_complete": false,
+  "source_score_sha256": "d39aeddbbf0c1b5abeb542d2ebddc45f03ec9f8c2127cba0bc304939e94737f3",
+  "source_reading": {
+    "edition": "Aubry 1907",
+    "printed_pages": [
+      14,
+      15
+    ],
+    "pdf_page_indices": [
+      24,
+      25
+    ],
+    "clef": "alto C clef",
+    "clef_map": {},
+    "input_pitch_mode": "tenor_staff_coordinates",
+    "staff_grid": "Tenor reference coordinates, not actual written pitches when clef differs",
+    "staff_grid_sections": {
+      "Y": [
+        "B3:2 A3:1/3 G3:2/3",
+        "E3:2 F3:1",
+        "D3:3",
+        "D3:2 R:1",
+        "F3:2 G3:1",
+        "B3:2 C4:1",
+        "B3:2 A3:1/3 G3:2/3",
+        "E3:2 F3:1",
+        "G3:1/3 F3:2/3 G3:1 A3:1",
+        "F3:2 A3:1",
+        "B3:3",
+        "B3:2 R:1",
+        "C4:2 D4:1",
+        "E4:2 D4:1/3 C4:2/3",
+        "C4:2 B3:1/3 A3:2/3",
+        "G3:2 R:1",
+        "F3:2 E3:1/3 D3:2/3",
+        "C3:2 D3:1",
+        "E3:3",
+        "E3:2 R:1"
+      ],
+      "Y-cue": [
+        "F3:2 D3:1",
+        "E3:2 R:1"
+      ],
+      "Z": [
+        "A3:1 A3:1 A3:1",
+        "A3:2 G3:1",
+        "F3:1/3 E3:2/3 F3:1 G3:1",
+        "E3:3",
+        "E3:2 R:1",
+        "A3:1 A3:1 G3:1",
+        "A3:1/3 G3:2/3 A3:1 B3:1",
+        "C4:3",
+        "B3:2 R:1",
+        "C4:1/3 B3:2/3 C4:1 D4:1",
+        "E4:2 D4:1",
+        "C4:2 B3:1",
+        "A3:2 R:1",
+        "C4:1 C4:1 B3:1",
+        "G3:2 F3:1",
+        "E3:1/3 D3:2/3 E3:1 F3:1",
+        "G3:3",
+        "G3:2 R:1"
+      ],
+      "Z-cue": [
+        "F3:2 D3:1",
+        "E3:2 R:1"
+      ]
+    },
+    "staff_shift_diatonic": 2,
+    "written_sections": {
+      "Y": [
+        "D4:2 C4:1/3 B3:2/3",
+        "G3:2 A3:1",
+        "F3:3",
+        "F3:2 R:1",
+        "A3:2 B3:1",
+        "D4:2 E4:1",
+        "D4:2 C4:1/3 B3:2/3",
+        "G3:2 A3:1",
+        "B3:1/3 A3:2/3 B3:1 C4:1",
+        "A3:2 C4:1",
+        "D4:3",
+        "D4:2 R:1",
+        "E4:2 F4:1",
+        "G4:2 F4:1/3 E4:2/3",
+        "E4:2 D4:1/3 C4:2/3",
+        "B3:2 R:1",
+        "A3:2 G3:1/3 F3:2/3",
+        "E3:2 F3:1",
+        "G3:3",
+        "G3:2 R:1"
+      ],
+      "Y-cue": [
+        "A3:2 F3:1",
+        "G3:2 R:1"
+      ],
+      "Z": [
+        "C4:1 C4:1 C4:1",
+        "C4:2 B3:1",
+        "A3:1/3 G3:2/3 A3:1 B3:1",
+        "G3:3",
+        "G3:2 R:1",
+        "C4:1 C4:1 B3:1",
+        "C4:1/3 B3:2/3 C4:1 D4:1",
+        "E4:3",
+        "D4:2 R:1",
+        "E4:1/3 D4:2/3 E4:1 F4:1",
+        "G4:2 F4:1",
+        "E4:2 D4:1",
+        "C4:2 R:1",
+        "E4:1 E4:1 D4:1",
+        "B3:2 A3:1",
+        "G3:1/3 F3:2/3 G3:1 A3:1",
+        "B3:3",
+        "B3:2 R:1"
+      ],
+      "Z-cue": [
+        "A3:2 F3:1",
+        "G3:2 R:1"
+      ]
+    },
+    "transposition_semitones": 12,
+    "critical_review_complete": false,
+    "reading_kind": "complete_surviving_fragment",
+    "key_policy": "No signature",
+    "editorial_decisions": [
+      "Beginning and title are lost in the manuscript; the supplied title follows Aubry.",
+      "The two surviving puncta Y/Z are played once in printed order. The two-bar cue formulas are not expanded into invented open/closed endings. This is NOT a complete historical composition."
+    ],
+    "previous_study_sha256": "069b5960cfa59c6abe0b0bba929fc682773f2cd8a0474e1e25993070419c4d04"
+  },
+  "external_service_calls": 0
+}

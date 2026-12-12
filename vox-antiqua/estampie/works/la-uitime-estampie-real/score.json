@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "work_id": "la-uitime-estampie-real-full",
+  "title": "La Uitime Estampie Real — tam Aubry çalışma okuması",
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "BNF-FR844",
+    "AUBRY-1907"
+  ],
+  "meter": [
+    3,
+    4
+  ],
+  "section_meters": {},
+  "quarter_bpm": 106,
+  "a4_hz": 440,
+  "sample_rate": 22050,
+  "midi_program": 74,
+  "midi_velocity": 76,
+  "editorial_note": "Aubry 1907 baskısının elle kodlanan geçici çalışma okuması. Yazılı perde +12 yarım ses; tempo, A4=440 Hz, eşlik ve ses rengi editoryaldir. Kritik yazma kollasyonu tamamlanmadı. Bağ/slur artikülasyonu birebir aktarılmış değildir. Five puncta; I/II/III quarter pickups are retained separately on both passes; IV and V begin with complete bars. II starts without the B-flat signature; B-natural, E-flat and the parenthesised B-flat are encoded explicitly. III printed B-natural is scoped to the bar and repeated where printed. These editorial accidental readings remain provisional. The common endings follow Aubry, including his normalisation of the IV/V clos. They must not be described as a literal reconstruction of the manuscript's differing IV/V endings.",
+  "reference_scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+  "sections": {
+    "I-pickup": [
+      "C5:1"
+    ],
+    "I": [
+      "C5:2 D5:1",
+      "C5:2 Bb4:1/3 A4:2/3",
+      "F4:3",
+      "F4:2 R:1"
+    ],
+    "II-pickup": [
+      "C5:1"
+    ],
+    "II": [
+      "C5:1 G4:1 C5:1",
+      "C5:1/3 B4:2/3 C5:1 B4:1/3 A4:2/3",
+      "G4:1 A4:1 B4:1",
+      "C5:2 R:1",
+      "C5:1 D5:1 Eb5:1",
+      "D5:1 C5:1 Bb4:1/3 A4:2/3",
+      "G4:3",
+      "F4:2 R:1"
+    ],
+    "III-pickup": [
+      "A4:1"
+    ],
+    "III": [
+      "A4:2 Bb4:1/3 A4:2/3",
+      "G4:2 F4:1/3 E4:2/3",
+      "F4:3",
+      "F4:2 R:1",
+      "F4:1 A4:1 B4:1",
+      "C5:2 G4:1",
+      "C5:1/3 B4:2/3 C5:1 D5:1",
+      "C5:2 R:1"
+    ],
+    "IV": [
+      "F4:1 E4:1/3 D4:2/3 E4:1",
+      "C4:1 E4:1 F4:1",
+      "G4:3",
+      "G4:2 R:1",
+      "G4:1 A4:1 Bb4:1",
+      "A4:1/3 G4:2/3 A4:1 F4:1",
+      "E4:3",
+      "E4:2 R:1"
+    ],
+    "V": [
+      "E5:1 F5:2",
+      "E5:1/3 D5:2/3 C5:1 Bb4:1/3 A4:2/3",
+      "Bb4:2 C5:1",
+      "Bb4:2 R:1",
+      "C5:1 D5:1 Eb5:1",
+      "D5:1 C5:1/3 Bb4:2/3 A4:1/3 Bb4:2/3",
+      "C5:3",
+      "C5:2 R:1"
+    ],
+    "ouvert": [
+      "G4:1 A4:1 G4:1",
+      "F4:1 A4:1 Bb4:1",
+      "A4:1/3 G4:2/3 A4:1 Bb4:1",
+      "A4:3"
+    ],
+    "clos": [
+      "G4:1 A4:1 G4:1",
+      "F4:1 G4:2",
+      "F4:1/3 E4:2/3 F4:2",
+      "F4:3"
+    ]
+  },
+  "form": [
+    "I-pickup",
+    "I",
+    "ouvert",
+    "I-pickup",
+    "I",
+    "clos",
+    "II-pickup",
+    "II",
+    "ouvert",
+    "II-pickup",
+    "II",
+    "clos",
+    "III-pickup",
+    "III",
+    "ouvert",
+    "III-pickup",
+    "III",
+    "clos",
+    "IV",
+    "ouvert",
+    "IV",
+    "clos",
+    "V",
+    "ouvert",
+    "V",
+    "clos"
+  ],
+  "upload_form": [
+    "I-pickup",
+    "I",
+    "ouvert",
+    "I-pickup",
+    "I",
+    "clos",
+    "II-pickup",
+    "II",
+    "ouvert",
+    "II-pickup",
+    "II",
+    "clos",
+    "III-pickup",
+    "III",
+    "ouvert",
+    "III-pickup",
+    "III",
+    "clos",
+    "IV",
+    "ouvert",
+    "IV",
+    "clos",
+    "V",
+    "ouvert",
+    "V",
+    "clos"
+  ],
+  "source_reading": {
+    "edition": "Aubry 1907",
+    "printed_pages": [
+      23,
+      24
+    ],
+    "pdf_page_indices": [
+      33,
+      34
+    ],
+    "clef": "tenor C clef",
+    "clef_map": {},
+    "input_pitch_mode": "actual_written_pitch",
+    "staff_grid": "Actual written pitches, already resolved from the printed clefs",
+    "staff_grid_sections": {
+      "I-pickup": [
+        "C4:1"
+      ],
+      "I": [
+        "C4:2 D4:1",
+        "C4:2 Bb3:1/3 A3:2/3",
+        "F3:3",
+        "F3:2 R:1"
+      ],
+      "II-pickup": [
+        "C4:1"
+      ],
+      "II": [
+        "C4:1 G3:1 C4:1",
+        "C4:1/3 B3:2/3 C4:1 B3:1/3 A3:2/3",
+        "G3:1 A3:1 B3:1",
+        "C4:2 R:1",
+        "C4:1 D4:1 Eb4:1",
+        "D4:1 C4:1 Bb3:1/3 A3:2/3",
+        "G3:3",
+        "F3:2 R:1"
+      ],
+      "III-pickup": [
+        "A3:1"
+      ],
+      "III": [
+        "A3:2 Bb3:1/3 A3:2/3",
+        "G3:2 F3:1/3 E3:2/3",
+        "F3:3",
+        "F3:2 R:1",
+        "F3:1 A3:1 B3:1",
+        "C4:2 G3:1",
+        "C4:1/3 B3:2/3 C4:1 D4:1",
+        "C4:2 R:1"
+      ],
+      "IV": [
+        "F3:1 E3:1/3 D3:2/3 E3:1",
+        "C3:1 E3:1 F3:1",
+        "G3:3",
+        "G3:2 R:1",
+        "G3:1 A3:1 Bb3:1",
+        "A3:1/3 G3:2/3 A3:1 F3:1",
+        "E3:3",
+        "E3:2 R:1"
+      ],
+      "V": [
+        "E4:1 F4:2",
+        "E4:1/3 D4:2/3 C4:1 Bb3:1/3 A3:2/3",
+        "Bb3:2 C4:1",
+        "Bb3:2 R:1",
+        "C4:1 D4:1 Eb4:1",
+        "D4:1 C4:1/3 Bb3:2/3 A3:1/3 Bb3:2/3",
+        "C4:3",
+        "C4:2 R:1"
+      ],
+      "ouvert": [
+        "G3:1 A3:1 G3:1",
+        "F3:1 A3:1 Bb3:1",
+        "A3:1/3 G3:2/3 A3:1 Bb3:1",
+        "A3:3"
+      ],
+      "clos": [
+        "G3:1 A3:1 G3:1",
+        "F3:1 G3:2",
+        "F3:1/3 E3:2/3 F3:2",
+        "F3:3"
+      ]
+    },
+    "staff_shift_diatonic": 0,
+    "written_sections": {
+      "I-pickup": [
+        "C4:1"
+      ],
+      "I": [
+        "C4:2 D4:1",
+        "C4:2 Bb3:1/3 A3:2/3",
+        "F3:3",
+        "F3:2 R:1"
+      ],
+      "II-pickup": [
+        "C4:1"
+      ],
+      "II": [
+        "C4:1 G3:1 C4:1",
+        "C4:1/3 B3:2/3 C4:1 B3:1/3 A3:2/3",
+        "G3:1 A3:1 B3:1",
+        "C4:2 R:1",
+        "C4:1 D4:1 Eb4:1",
+        "D4:1 C4:1 Bb3:1/3 A3:2/3",
+        "G3:3",
+        "F3:2 R:1"
+      ],
+      "III-pickup": [
+        "A3:1"
+      ],
+      "III": [
+        "A3:2 Bb3:1/3 A3:2/3",
+        "G3:2 F3:1/3 E3:2/3",
+        "F3:3",
+        "F3:2 R:1",
+        "F3:1 A3:1 B3:1",
+        "C4:2 G3:1",
+        "C4:1/3 B3:2/3 C4:1 D4:1",
+        "C4:2 R:1"
+      ],
+      "IV": [
+        "F3:1 E3:1/3 D3:2/3 E3:1",
+        "C3:1 E3:1 F3:1",
+        "G3:3",
+        "G3:2 R:1",
+        "G3:1 A3:1 Bb3:1",
+        "A3:1/3 G3:2/3 A3:1 F3:1",
+        "E3:3",
+        "E3:2 R:1"
+      ],
+      "V": [
+        "E4:1 F4:2",
+        "E4:1/3 D4:2/3 C4:1 Bb3:1/3 A3:2/3",
+        "Bb3:2 C4:1",
+        "Bb3:2 R:1",
+        "C4:1 D4:1 Eb4:1",
+        "D4:1 C4:1/3 Bb3:2/3 A3:1/3 Bb3:2/3",
+        "C4:3",
+        "C4:2 R:1"
+      ],
+      "ouvert": [
+        "G3:1 A3:1 G3:1",
+        "F3:1 A3:1 Bb3:1",
+        "A3:1/3 G3:2/3 A3:1 Bb3:1",
+        "A3:3"
+      ],
+      "clos": [
+        "G3:1 A3:1 G3:1",
+        "F3:1 G3:2",
+        "F3:1/3 E3:2/3 F3:2",
+        "F3:3"
+      ]
+    },
+    "transposition_semitones": 12,
+    "critical_review_complete": false,
+    "reading_kind": "full_edition_reading",
+    "key_policy": "B-flat in I/III/IV/V and endings; II has no signature, explicit E-flat and parenthesised B-flat; III B-natural explicit",
+    "editorial_decisions": [
+      "Five puncta; I/II/III quarter pickups are retained separately on both passes; IV and V begin with complete bars.",
+      "II starts without the B-flat signature; B-natural, E-flat and the parenthesised B-flat are encoded explicitly. III printed B-natural is scoped to the bar and repeated where printed. These editorial accidental readings remain provisional.",
+      "The common endings follow Aubry, including his normalisation of the IV/V clos. They must not be described as a literal reconstruction of the manuscript's differing IV/V endings."
+    ],
+    "previous_study_sha256": "7491af344372e8aeed62cf477265d7bea374894c8fc83f896b8c32d4a7d75b92"
+  },
+  "partial_bars": {
+    "I-pickup": {
+      "0": "1"
+    },
+    "II-pickup": {
+      "0": "1"
+    },
+    "III-pickup": {
+      "0": "1"
+    }
+  }
+}

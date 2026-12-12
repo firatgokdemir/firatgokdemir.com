@@ -1,0 +1,37 @@
+{
+  "language": "Ortaçağ Oksitancası / Katalancası",
+  "lang": "oc",
+  "text_kind": "vocal",
+  "original": "Imperaytritz de la ciutat joyosa,\nde paradis amb tot gaug eternal,\nneta de crims de virtutz habundosa,\nmayre de Déu per obra divinal.\nVerges plasent amb fas angelical,\naxi com sotz a Déu molt graciosa,\nplaçaus estar als fidels piadosa,\npreyan per lor al rey celestial.",
+  "text_scope": "Üst sesin ilk kıtası; ikinci sesin metni ve sonraki kıtalar dahil değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXVv",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_15.html",
+      "kind": "facsimile",
+      "locator": "XXVv"
+    },
+    {
+      "label": "Yazmayı aç · XXVIr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_133.html",
+      "kind": "facsimile",
+      "locator": "XXVIr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXVv, XXVIr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "imperayritz",
+  "collection": "mortem",
+  "title": "Imperaytritz de la ciutat joyosa",
+  "translation_tr": "Sevinçli şehrin imparatoriçesi,\nsonsuz sevincin bulunduğu cennetin hükümdarı;\nsuçtan arınmış, erdemlerle dolu,\ntanrısal kudretle Tanrı’nın annesi olmuş olan.\nMelek yüzlü, hoşnutluk veren Bakire,\nTanrı katında böylesine sevgili olduğun gibi,\ninanlılara merhamet göstermeyi de dile;\nonlar için göksel Kral’a yakar.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "81e42700d2d8c7f0170322e359f97ccf553ff0ad9eda2f6d507b00601274469d"
+}

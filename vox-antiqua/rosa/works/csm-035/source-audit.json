@@ -1,0 +1,45 @@
+{
+  "csm_number": 35,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "A Phrygian",
+  "source_chunk_pitch_counts": [
+    23,
+    24,
+    25,
+    25,
+    24,
+    25
+  ],
+  "initial_pitch_fixture": [
+    "C5",
+    "C5",
+    "D5",
+    "E5",
+    "C5",
+    "F5",
+    "F5",
+    "E5",
+    "D5",
+    "E5",
+    "D5",
+    "C5"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/111small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob081small.gif",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob082small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+  "oxford_refrain": "O que a Santa Maria | der algo o prometer/ dereit’ é que s’ en mal ache | se llo pois quiser toller.",
+  "manuscript_locations": "T35 ,  E35 ,  To92",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

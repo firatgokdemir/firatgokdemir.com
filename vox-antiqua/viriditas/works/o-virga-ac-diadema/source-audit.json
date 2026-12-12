@@ -1,0 +1,23 @@
+{
+  "id": "o-virga-ac-diadema",
+  "title": "O virga ac diadema",
+  "gregobase_id": 15522,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15522",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=15522",
+  "source_sha256": "6708808f3312e9d8a35ca771577d8976b16454a742f6e44532347025cea15b21",
+  "input_file": "research/inputs/o-virga-ac-diadema.gabc",
+  "header": {
+    "name": "O virga ac diadema",
+    "office-part": "Varia",
+    "transcriber": "Tran Dinh"
+  },
+  "manuscript_location": "D 156r-v (incomplete); R 473vb-474r",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 8,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 458,
+  "main_chant_pitched_events": 458,
+  "auxiliary_psalm_tone_removed": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "caritas-abundat",
+  "title": "Caritas abundat",
+  "gregobase_id": 15514,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15514",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=15514",
+  "source_sha256": "a9b69bf15f8ff47359120229be0046513b5d40282e782b8ec075da856775ffc1",
+  "input_file": "research/inputs/caritas-abundat.gabc",
+  "header": {
+    "name": "Caritas abundat",
+    "office-part": "Varia",
+    "transcriber": "Tran Dinh"
+  },
+  "manuscript_location": "D 157r; R 466v",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 2,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 185,
+  "main_chant_pitched_events": 175,
+  "auxiliary_psalm_tone_removed": true
+}

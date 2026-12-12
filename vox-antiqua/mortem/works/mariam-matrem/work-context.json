@@ -1,0 +1,31 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Mariam matrem virginem attollite,\nIhesum Christum extollite concorditer.\n\nMaria seculi asilum, defende nos.\nIhesu totum refugium, exaudi nos.\nIam estis nos totaliter diffugium,\ntotum mundi confugium realiter.",
+  "text_scope": "Nakarat ve ilk kıta çalışma metni; sonraki kıtalar dahil değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXVr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_92.html",
+      "kind": "facsimile",
+      "locator": "XXVr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXVr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "mariam-matrem",
+  "collection": "mortem",
+  "title": "Mariam matrem virginem",
+  "translation_tr": "Bakire anne Meryem’i yüceltin;\nİsa Mesih’i hep bir ağızdan övün.\n\nEy dünyanın sığınağı Meryem, bizi koru.\nEy bütün sığınışların karşılığı İsa, bizi işit.\nArtık siz bizim eksiksiz sığınağımızsınız;\ngerçekten bütün dünyanın sığınacağı yersiniz.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "5264bf20bfc58058c07c9e30b64b921eee284fd8b7e44f491f29428ee6c933c7"
+}

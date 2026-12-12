@@ -1,0 +1,39 @@
+{
+  "title": "Como Deus fez vyno d'agua",
+  "lyrics": "Como Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.\n\nDesto direi un miragre que fez en Bretanna Santa Maria por huma dona mui sen sanna, en que muito bon costum'e muita bõa manna Deus posera, que quis dela seer seu vezyno.\n\nComo Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A gentle narrative of water and wine; warm male storyteller with citole and a soft frame-drum pulse. Compose a new modal melody for the supplied historical text; this is a new musical setting, not a reconstruction of the medieval tune. Sing only the supplied medieval Galician-Portuguese words, keep the refrain and first-stanza order, with clear vowels and a clean ending.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "44187427-954b-444b-97a4-062d966777a5",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/44187427-954b-444b-97a4-062d966777a5",
+      "duration_seconds": 119.6,
+      "created_at": "2026-12-12T10:05:27Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "cd31bef4-c723-42e5-9092-1d2bcd02a207",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/cd31bef4-c723-42e5-9092-1d2bcd02a207",
+      "duration_seconds": 119.56,
+      "created_at": "2026-12-12T10:05:27Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

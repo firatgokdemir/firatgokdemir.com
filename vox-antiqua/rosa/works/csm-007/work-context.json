@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "Santa Maria amar devemos muit' e rogar que a ssa graça ponna sobre nos, por que errar non nos faça, nen peccar, o demo sen vergonna.\n\nPorende vos contarey un miragre que achei que por hu' abadessa fez a Madre do gran Rei, ca, per com' eu apres' ei, eraxe sua essa. Mas o demo enarrar a foi, por que emprennar s' ouve dun de Bolonna, ome que de racadar avia e de guardar seu feit' e sa besonna.\n\nSanta Maria amar devemos muit' e rogar que a ssa graça ponna sobre nos, por que errar non nos faça, nen peccar, o demo sen vergonna.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 14r",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-014R.jpg/full/3744,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 14r"
+    },
+    {
+      "label": "Yazmayı aç · f. 14v",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-014V.jpg/full/3744,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 14v"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=388",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 14r",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-007",
+  "collection": "rosa",
+  "title": "Santa Maria amar",
+  "translation_tr": "Meryem’i çok sevmeli ve ona yakarmalıyız;\nlütfunu üzerimize koysun diye:\nöyle ki utanmaz şeytan\nbizi yanlışa ve günaha sürüklemesin.\n\nBu yüzden size öğrendiğim bir mucizeyi anlatacağım:\nyüce Kral’ın Annesi bunu bir başrahibe için yaptı;\nöğrendiğime göre bu kadın ona bağlıydı.\nAma şeytan onu aldatmaya gitti;\nbaşrahibe, işlerini ve ihtiyaçlarını\nyönetip gözeten Bolonyalı bir adamdan gebe kaldı.\n\nMeryem’i çok sevmeli ve ona yakarmalıyız;\nlütfunu üzerimize koysun diye:\nöyle ki utanmaz şeytan\nbizi yanlışa ve günaha sürüklemesin.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "47d6003c16ce7e9b235214bae719f2db63e228c38dbcb2accf7f2a96f5385a63",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

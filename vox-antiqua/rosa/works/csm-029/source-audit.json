@@ -1,0 +1,44 @@
+{
+  "csm_number": 29,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "G mixolydian",
+  "source_chunk_pitch_counts": [
+    19,
+    19,
+    22,
+    19,
+    19
+  ],
+  "initial_pitch_fixture": [
+    "G4",
+    "A4",
+    "B4",
+    "C5",
+    "A4",
+    "B4",
+    "C5",
+    "D5",
+    "D5",
+    "D5",
+    "C5",
+    "A4"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/103small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob027small.gif",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob028small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+  "oxford_refrain": "Nas mentes senpre tẽer/ devemo-las sas feituras/ da Virgen, pois receber/ as foron as pedras duras.",
+  "manuscript_locations": "T29 ,  E29 ,  To29",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

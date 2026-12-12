@@ -1,0 +1,842 @@
+{
+  "collection": "viriditas",
+  "date": "2026-12-12",
+  "review_status": "provisional",
+  "works": [
+    {
+      "id": "o-virtus-sapientiae",
+      "title": "O virtus Sapientiae",
+      "order": 1,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-virtus-sapientiae/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-virtus-sapientiae/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-virtus-sapientiae/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-virtus-sapientiae/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-virtus-sapientiae/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-virtus-sapientiae/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-virtus-sapientiae/source-audit.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "760ee5c494fadf0740d4b55e711187abd8b9018635dd00d45ec483a102a6a2b8",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O virtus Sapientie,\nque circuiens circuisti,\ncomprehendendo omnia\nin una via que habet vitam,\ntres alas habens,\nquarum una in altum volat\net altera de terra sudat\net tercia undique volat.\nLaus tibi sit, sicut te decet, O Sapientia.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 466rb",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+            "kind": "facsimile",
+            "locator": "R 466rb"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/07/o-virtus-sapientie-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=15513",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "R 466rb",
+        "text_source": "https://www.hildegard-society.org/2014/07/o-virtus-sapientie-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-virtus-sapientiae",
+        "collection": "viriditas",
+        "title": "O virtus Sapientiae",
+        "translation_tr": "Ey Bilgeliğin kudreti,\nher şeyi çevreleyip kuşatan,\nyaşamı taşıyan tek bir yolda\nbütün varlığı kucaklayan!\nÜç kanadın var:\nbiri yücelerde uçar,\ndiğeri yeryüzünden süzülür,\nüçüncüsü her yanda uçar.\nSana yaraşır övgü senin olsun, ey Bilgelik.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "d57ce367f65cf99284cf477233fc0b9f4ac9af463feb50a3fffe71f890b2f8f7"
+      }
+    },
+    {
+      "id": "caritas-abundat",
+      "title": "Caritas abundat",
+      "order": 2,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/caritas-abundat/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/caritas-abundat/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/caritas-abundat/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/caritas-abundat/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/caritas-abundat/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/caritas-abundat/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/caritas-abundat/source-audit.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "c0602f29993dc22b67a92a7ebeec66d10bcf2f55db31c63b8b8cbfbfdfcbfe5b",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Karitas\nhabundat in omnia,\nde imis excellentissima\nsuper sidera\natque amantissima\nin omnia,\nquia summo regi osculum pacis\ndedit.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R466v",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/zoom/450567",
+            "kind": "facsimile",
+            "locator": "R466v"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/11/karitas-habundat-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=15514",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "D 157r; R 466v",
+        "text_source": "https://www.hildegard-society.org/2014/11/karitas-habundat-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "caritas-abundat",
+        "collection": "viriditas",
+        "title": "Caritas abundat",
+        "translation_tr": "Sevgi her şeye taşar;\nderinliklerden yıldızların üstüne kadar yükselen,\nher şeye karşı sevgiyle dolu olan;\nçünkü en yüce Kral’a\nbarış öpücüğünü o verdi.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "466cc645967a3859ef383ffa72989d49aae620c2d8cfc12c94ff3b76da47ae55"
+      }
+    },
+    {
+      "id": "o-frondens-virga",
+      "title": "O frondens virga",
+      "order": 3,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-frondens-virga/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-frondens-virga/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-frondens-virga/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-frondens-virga/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-frondens-virga/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-frondens-virga/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-frondens-virga/source-audit.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "c151c998f14f4e5b1be0216d00c1f04408ddb8b83cf14ffba814c962970aa7e5",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O frondens virga,\nin tua nobilitate stans\nsicut aurora procedit:\nnunc gaude et letare\net nos debiles dignare\na mala consuetudine liberare\natque manum tuam porrige\nad erigendum nos.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · D 155r",
+            "url": "https://data.idemdatabase.org/IE9129581/representation?fl_pid=FL9131010",
+            "kind": "facsimile",
+            "locator": "D 155r"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/10/o-frondens-virga-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=3258",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "D 155r",
+        "text_source": "https://www.hildegard-society.org/2014/10/o-frondens-virga-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-frondens-virga",
+        "collection": "viriditas",
+        "title": "O frondens virga",
+        "translation_tr": "Ey yeşeren dal,\nasaletinin içinde dimdik durup\nşafak gibi beliren!\nŞimdi sevin ve mutlu ol;\nbiz güçsüzleri\nkötü alışkanlıklardan kurtarmaya lütfet,\nbizi ayağa kaldırmak için\nelini uzat.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "f55ebf6d04470dd0ef09ed6e26495eefc028d4fbccd2621e3ba3bda16b0c2989"
+      }
+    },
+    {
+      "id": "o-quam-mirabilis",
+      "title": "O quam mirabilis est",
+      "order": 4,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-quam-mirabilis/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-quam-mirabilis/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-quam-mirabilis/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-quam-mirabilis/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-quam-mirabilis/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-quam-mirabilis/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-quam-mirabilis/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/874e1f85-d1e4-4a55-8c17-d06d31a49cab",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/53700ba4-507a-426c-88f0-8843509a20aa",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "bbfce81c513cf273f41ef0e34791de52e0e1b75a4f5c8afbfa251111a31e57e9",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O quam mirabilis est\nprescientia divini pectoris\nque prescivit omnem creaturam.\nNam cum Deus inspexit faciem hominis\nquem formavit,\nomnia opera sua in eadem forma\nhominis integra aspexit.\nO quam mirabilis est inspiratio\nque hominem sic suscitavit.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 466rb",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+            "kind": "facsimile",
+            "locator": "R 466rb"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/07/o-quam-mirabilis-est-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=15523",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "R 466rb-va",
+        "text_source": "https://www.hildegard-society.org/2014/07/o-quam-mirabilis-est-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-quam-mirabilis",
+        "collection": "viriditas",
+        "title": "O quam mirabilis est",
+        "translation_tr": "Tanrısal yüreğin öngörüsü ne şaşırtıcıdır;\nher yaratılmışı önceden bilen o öngörü!\nÇünkü Tanrı, biçim verdiği insanın yüzüne baktığında,\nbütün eserlerini insanın aynı suretinde\nbir bütün olarak gördü.\nİnsanı böyle canlandıran\nesin ne şaşırtıcıdır!",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "893d45149f3a55090a96c198b12a4daba718c9486f81380882cb7fee3250afe0"
+      }
+    },
+    {
+      "id": "o-aeterne-deus",
+      "title": "O aeterne Deus",
+      "order": 5,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-aeterne-deus/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-aeterne-deus/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-aeterne-deus/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-aeterne-deus/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-aeterne-deus/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-aeterne-deus/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-aeterne-deus/source-audit.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "2e71addacc829463454a052ffbc61876e42b61892a9b0b20a479e49f2f3d5406",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O eterne Deus,\nnunc tibi placeat ut in amore illo ardeas,\nut membra illa simus, que fecisti in eodem amore,\ncum Filium tuum genuisti in prima aurora\nante omnem creaturam,\net inspice necessitatem hanc que super nos cadit,\net abstrahe eam a nobis propter Filium tuum,\net perduc nos in leticiam salutis.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 466rb",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+            "kind": "facsimile",
+            "locator": "R 466rb"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/07/o-eterne-deus-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=3257",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "D 153r; R 466rb",
+        "text_source": "https://www.hildegard-society.org/2014/07/o-eterne-deus-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-aeterne-deus",
+        "collection": "viriditas",
+        "title": "O aeterne Deus",
+        "translation_tr": "Ey ebedî Tanrı,\nşimdi o sevgiyle tutuşmayı dile;\nöyle ki biz, senin o aynı sevgide yarattığın uzuvlar olalım:\nOğlunu ilk şafakta,\nbütün yaratılmışlardan önce doğurduğun sevgide.\nÜzerimize çöken bu sıkıntıyı gör;\nOğlun uğruna onu bizden uzaklaştır\nve bizi kurtuluş sevincine ulaştır.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "f43e1665bdce34350b5cd3eb66d5ce8304bc4fc27a7bedf67007d342d8f7a6d6"
+      }
+    },
+    {
+      "id": "o-pastor-animarum",
+      "title": "O pastor animarum",
+      "order": 6,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-pastor-animarum/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-pastor-animarum/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-pastor-animarum/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-pastor-animarum/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-pastor-animarum/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-pastor-animarum/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-pastor-animarum/source-audit.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "4d751e9117e231611cf083d035dbcf4629456180d01f24d8d63f55e7a50753be",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O Pastor animarum et O prima vox\nper quam omnes creati sumus,\nnunc tibi, tibi placeat ut digneris nos\nliberare de miseriis\net languoribus nostris.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 466va",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450567",
+            "kind": "facsimile",
+            "locator": "R 466va"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/07/o-pastor-animarum-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=19095",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "R 466va (GregoBase: fol.466v)",
+        "text_source": "https://www.hildegard-society.org/2014/07/o-pastor-animarum-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-pastor-animarum",
+        "collection": "viriditas",
+        "title": "O pastor animarum",
+        "translation_tr": "Ey ruhların çobanı,\nve hepimizin aracılığıyla yaratıldığı ilk ses!\nŞimdi lütfet,\nbizi sefaletimizden\nve güçsüzlüklerimizden kurtarmaya razı ol.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "14edccc6b3d82c42fc20bae1dd9751ddd1246d56cf279049496dcdf3f832e663"
+      }
+    },
+    {
+      "id": "o-cruor-sanguinis",
+      "title": "O cruor sanguinis",
+      "order": 7,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-cruor-sanguinis/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-cruor-sanguinis/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-cruor-sanguinis/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-cruor-sanguinis/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-cruor-sanguinis/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-cruor-sanguinis/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-cruor-sanguinis/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/6cb76292-86ee-4111-8587-eccbbaf09c74",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "ce4f4b8d1b04053da6970ee6e90caffa8c2df6c83d360adbcd9317f6200310bf",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O cruor sanguinis qui in alto sonuisti,\ncum omnia elementa\nse implicuerunt\nin lamentabilem vocem\ncum tremore, quia sanguis Creatoris sui illa\ntetigit:\nungue nos\nde languoribus nostris.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 466va",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450567",
+            "kind": "facsimile",
+            "locator": "R 466va"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/07/o-cruor-sanguinis-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=20428",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "R 466va",
+        "text_source": "https://www.hildegard-society.org/2014/07/o-cruor-sanguinis-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-cruor-sanguinis",
+        "collection": "viriditas",
+        "title": "O cruor sanguinis",
+        "translation_tr": "Ey dökülen kan,\nyücelerde ses veren!\nBütün öğeler titreyerek\nacıklı bir çığlıkta birleştiğinde,\nçünkü Yaratıcılarının kanı onlara dokunmuştu;\nbizi meshet,\nhastalıklarımızdan kurtar.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "a3b7158432e532b7ece4069ff3a11a4b802f105d26d40fa51be39cb3d94a43f8"
+      }
+    },
+    {
+      "id": "o-virga-ac-diadema",
+      "title": "O virga ac diadema",
+      "order": 8,
+      "collection": "viriditas",
+      "scope": "Önceki GABC çalışma kaydı korunur; üretim metninde bölüm ve sözcük eksikleri bulundu. Aşağıda tam kaynak metni ve Türkçe anlamı gösterilir.",
+      "kind": "Ana ilahi çalışma okuması · metin kapsamı eksik",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-virga-ac-diadema/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-virga-ac-diadema/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-virga-ac-diadema/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-virga-ac-diadema/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-virga-ac-diadema/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-virga-ac-diadema/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-virga-ac-diadema/source-audit.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "c13382a872e40860c2fc888c57fe252c099f58dfb89d2e7b6ca2644e09f3a2e9",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "1a. O virga ac diadema purpure regis\nque es in clausura tua sicut lorica:\n1b. Tu frondens floruisti in alia vicissitudine\nquam Adam omne genus humanum produceret.\n2a. Ave, ave, de tuo ventre alia vita processit\nqua Adam filios suos denudaverat.\n2b. O flos, tu non germinasti de rore\nnec de guttis pluvie\nnec aer desuper te volavit sed divina\nclaritas in nobilissima virga te produxit.\n3a. O virga, floriditatem tuam Deus in prima die\ncreature sue previderat.\n3b. Et te Verbo suo auream materiam,\no laudabilis Virgo, fecit.\n4a. O quam magnum est in viribus suis latus viri,\nde quo Deus formam mulieris produxit,\nquam fecit speculum\nomnis ornamenti sui et amplexionem\nomnis creature sue.\n4b. Inde concinunt celestia organa et miratur\nomnis terra, o laudabilis Maria,\nquia Deus te valde amavit.\n5a. O quam valde plangendum et lugendum\nest quod tristicia in crimine\nper consilium serpentis in mulierem fluxit.\n5b. Nam ipsa mulier, quam Deus matrem omnium\nposuit, viscera sua\ncum vulneribus ignorantie decerpsit, et plenum dolorem\ngeneri suo protulit.\n6a. Sed, o aurora, de ventre tuo novus sol processit,\nqui omnia crimina Eve abstersit\net maiorem benedictionem per te protulit\nquam Eva hominibus nocuisset.\n6b. Unde, o Salvatrix, que novum lumen humano generi\nprotulisti: collige membra Filii tui\nad celestem armoniam.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 473vb",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450581",
+            "kind": "facsimile",
+            "locator": "R 473vb"
+          },
+          {
+            "label": "Yazmayı aç · 474r",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450582",
+            "kind": "facsimile",
+            "locator": "474r"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/09/o-virga-ac-diadema-sequence.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=15522",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "D 156r-v (incomplete); R 473vb-474r",
+        "text_source": "https://www.hildegard-society.org/2014/09/o-virga-ac-diadema-sequence.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-virga-ac-diadema",
+        "collection": "viriditas",
+        "title": "O virga ac diadema",
+        "translation_tr": "1a. Ey kralın erguvanıyla kuşanmış dal ve taç,\nkendi kapalılığın içinde bir zırh gibi duran!\n\n1b. Sen yeşerip çiçek açtın;\nÂdem’in bütün insan soyunu meydana getirişinden farklı bir yolla.\n\n2a. Selam, selam! Senin rahminden başka bir yaşam çıktı;\nÂdem’in çocuklarını yoksun bıraktığı yaşam.\n\n2b. Ey çiçek, sen ne çiyden filizlendin\nne de yağmur damlalarından;\nüzerinden hava da esmedi;\nseni en soylu dalda tanrısal aydınlık meydana getirdi.\n\n3a. Ey dal, Tanrı senin çiçeklenişini\nyaratılışının ilk gününde önceden görmüştü.\n\n3b. Ve Sözü aracılığıyla seni altın bir madde kıldı,\ney övgüye değer Bakire.\n\n4a. Gücüyle ne büyüktür erkeğin böğrü;\nTanrı kadının suretini oradan meydana getirdi.\nOnu bütün güzelliğinin aynası\nve bütün yaratılmışlarının kucaklayıcısı yaptı.\n\n4b. Bundan ötürü göksel çalgılar birlikte ses verir\nve bütün yeryüzü hayret eder, ey övgüye değer Meryem;\nçünkü Tanrı seni çok sevdi.\n\n5a. Ne çok ağlanmalı, ne çok yas tutulmalıdır:\nyılanın öğüdüyle\nsuç içindeki keder kadına aktı.\n\n5b. Çünkü Tanrı’nın herkesin annesi yaptığı o kadın,\nbilgisizliğin yaralarıyla kendi içini parçaladı\nve soyuna eksiksiz bir acı sundu.\n\n6a. Ama ey şafak, senin rahminden yeni bir güneş doğdu;\nHavva’nın bütün suçlarını silip götürdü\nve senin aracılığınla, Havva’nın insanlara verdiği zarardan\ndaha büyük bir kutsama getirdi.\n\n6b. Bu yüzden, ey insan soyuna yeni ışığı getiren Kurtarıcı,\nOğlunun uzuvlarını bir araya topla,\ngöksel uyuma kat.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "0c0fd528d14b4206502197cba8da94837739bb1f3096e49d095bf1d5a488f876",
+        "editorial_note": "Burada kaynak metnin tamamı gösterilir. Mevcut rehberin üretim metninde 3a–4a bölümleri ve bazı sözcükler eksiktir; ses kaydı tam metnin onaylı icrası değildir."
+      }
+    },
+    {
+      "id": "o-rubor-sanguinis",
+      "title": "O rubor sanguinis",
+      "order": 9,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/o-rubor-sanguinis/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/o-rubor-sanguinis/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/o-rubor-sanguinis/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/o-rubor-sanguinis/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/o-rubor-sanguinis/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/o-rubor-sanguinis/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/o-rubor-sanguinis/source-audit.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "3c5cce2385b2833117d82e6b90e7a054e0600d425df0dc46288912512b588f6d",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O rubor sanguinis,\nqui de excelso illo fluxisti\nquod divinitas tetigit: tu flos es\nquem hyems de flatu serpentis\nnumquam lesit.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 471vb",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/zoom/450577",
+            "kind": "facsimile",
+            "locator": "R 471vb"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2018/08/o-rubor-sanguinis-antiphon.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=15515",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "D 167r; R 471vb",
+        "text_source": "https://www.hildegard-society.org/2018/08/o-rubor-sanguinis-antiphon.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "o-rubor-sanguinis",
+        "collection": "viriditas",
+        "title": "O rubor sanguinis",
+        "translation_tr": "Ey tanrısallığın dokunduğu o yücelikten\nakıp gelen kanın kızıllığı!\nSen öyle bir çiçeksin ki\nyılanın soluğundan doğan kış\nseni hiçbir zaman incitmedi.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "d190eb36b323c63bbbb03b98cbcf94ec4e70e2b98584d36d0a672f4fb1f88720"
+      }
+    },
+    {
+      "id": "alleluia-o-virga-mediatrix",
+      "title": "Alleluia! O virga mediatrix",
+      "order": 10,
+      "collection": "viriditas",
+      "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+      "kind": "Ana ilahinin tam çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "viriditas/works/alleluia-o-virga-mediatrix/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "viriditas/works/alleluia-o-virga-mediatrix/melody.mid"
+        },
+        {
+          "label": "Heceli MusicXML",
+          "path": "viriditas/works/alleluia-o-virga-mediatrix/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "viriditas/works/alleluia-o-virga-mediatrix/score.json"
+        },
+        {
+          "label": "Latince çalışma metni",
+          "path": "viriditas/works/alleluia-o-virga-mediatrix/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "viriditas/works/alleluia-o-virga-mediatrix/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "viriditas/works/alleluia-o-virga-mediatrix/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/94c2cf44-a2b2-4199-8e66-b4009b867781",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/517f8f1d-ccd2-4433-afbf-7323d348fad8",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Yeni ana ilahi rehberinden üretilen aday; nota sadakati doğrulanmadı.",
+      "source_score_sha256": "a8b3a4907f8d669a6f0efe16f7c0cd58c665cf3b8b0881fb54a282c17bffc6f9",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Alleluia!\nO virga mediatrix,\nsancta viscera tua\nmortem superaverunt\net venter tuus omnes creaturas\nilluminavit\nin pulchro flore de suavissima integritate\nclausi pudoris tui\norto.",
+        "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · R 473vb",
+            "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450581",
+            "kind": "facsimile",
+            "locator": "R 473vb"
+          },
+          {
+            "label": "Latince metin ve eser kaydı",
+            "url": "https://www.hildegard-society.org/2014/10/alleluia-o-virga-mediatrix-alleluia-verse.html",
+            "kind": "text_edition"
+          },
+          {
+            "label": "Nota transkripsiyonu · GregoBase",
+            "url": "https://gregobase.selapa.net/chant.php?id=15517",
+            "kind": "modern_transcription"
+          }
+        ],
+        "manuscript_reference": "R 473vb",
+        "text_source": "https://www.hildegard-society.org/2014/10/alleluia-o-virga-mediatrix-alleluia-verse.html",
+        "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+        "id": "alleluia-o-virga-mediatrix",
+        "collection": "viriditas",
+        "title": "Alleluia! O virga mediatrix",
+        "translation_tr": "Alleluia!\nEy aracılık eden dal,\nkutsal rahmin ölümü yendi;\nrahmin bütün yaratılmışları aydınlattı:\nkorunmuş iffetinin en tatlı bütünlüğünden doğan\ngüzel çiçek aracılığıyla.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "e60214266af4512077fd9cf9ad0e382902e15397df07e21ece6fa5fc07c03991"
+      }
+    }
+  ],
+  "bonus": []
+}

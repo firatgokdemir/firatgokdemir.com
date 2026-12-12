@@ -1,0 +1,23 @@
+{
+  "id": "o-quam-mirabilis",
+  "title": "O quam mirabilis est",
+  "gregobase_id": 15523,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15523",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=15523",
+  "source_sha256": "4db0021ab4e0b1d2352c339e0742fc6d8f50aa60fc95de62a9bfc900c86e14a1",
+  "input_file": "research/inputs/o-quam-mirabilis.gabc",
+  "header": {
+    "name": "O quam mirabilis",
+    "office-part": "Varia",
+    "transcriber": "Tran Dinh"
+  },
+  "manuscript_location": "R 466rb-va",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 4,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 260,
+  "main_chant_pitched_events": 260,
+  "auxiliary_psalm_tone_removed": false
+}

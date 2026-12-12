@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-FULL",
+    "CERV-FACSIMILE-INDEX",
+    "WURSTEN-TEXTS"
+  ],
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "2/4 başlangıç ve 3/4 Ave Maria geçişi Ali Corbin çalışma okumasına göre korunur. Quarter=180, A4=440 ve çalgılama editoryaldir. Bağımsız kritik nota incelemesi bekleniyor.",
+  "work_id": "los-set-gotxs",
+  "title": "Los set gotxs",
+  "meter": [
+    2,
+    4
+  ],
+  "quarter_bpm": 180,
+  "sections": {
+    "opening": [
+      "C5:1 B4:1/2 A4:1/2",
+      "B4:1 C5:1",
+      "D5:1 C5:1/2 B4:1/2",
+      "A4:2",
+      "B4:1/2 A4:1/2 G4:1/2 F4:1/2",
+      "E4:1 D4:1",
+      "E4:1/2 D4:1/2 E4:1/2 F4:1/2",
+      "E4:1 R:1",
+      "C5:1 B4:1/2 A4:1/2",
+      "B4:1 C5:1",
+      "D5:1 C5:1/2 B4:1/2",
+      "A4:2",
+      "B4:1/2 A4:1/2 G4:1/2 F4:1/2",
+      "E4:1 D4:1",
+      "E4:1/2 D4:1/2 E4:1/2 F4:1/2",
+      "E4:1 D4:1"
+    ],
+    "ave_maria": [
+      "G4:3/2 G4:1/2 A4:1",
+      "F4:1 E4:1 F4:1/2 E4:1/2",
+      "F4:1/2 G4:1/2 A4:1 E4:1",
+      "G4:3/2 G4:1/2 A4:1",
+      "F4:1 E4:1/2 D4:1/2 E4:1/2 D4:1/2",
+      "E4:1/2 C4:1/2 D4:1 D4:1"
+    ]
+  },
+  "form": [
+    "opening",
+    "ave_maria"
+  ],
+  "upload_form": [
+    "opening"
+  ],
+  "reference_scope": "Başlangıcın iki ezgi cümlesi ve 3/4 Ave Maria bölümü; bir kıtanın müzik çevrimi. Tüm metin kıtaları değil.",
+  "comparison_tune_number": 5,
+  "comparison_bar_limit": null,
+  "section_meters": {
+    "ave_maria": [
+      3,
+      4
+    ]
+  },
+  "external_submission_allowed": false
+}

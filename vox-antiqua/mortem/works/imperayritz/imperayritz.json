@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-FULL",
+    "CERV-FACSIMILE-INDEX",
+    "WURSTEN-TEXTS"
+  ],
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "Ali Corbin ABC okumasından tarihsel ana ezginin elle yeniden kodlandığı geçici çalışma referansı. Modern ölçüleme ve kaynak tempoları korunur; A4=440 Hz ve örneksiz sentetik tını editoryaldir. Yazmayla nota nota bağımsız kritik kontrol tamamlanmadı. Çok sesli eşlik ve kanon girişleri eklenmedi. İki metinli çok sesli eserin yalnızca üst sesinin ilk kıta müzik çevrimi; tenor sesi eklenmedi. Tarihsel yazım modern çalışma metni olarak normalleştirildi.",
+  "work_id": "imperayritz",
+  "title": "Imperaytritz de la ciutat joyosa",
+  "meter": [
+    6,
+    4
+  ],
+  "quarter_bpm": 160,
+  "sections": {
+    "reference": [
+      "D4:2 E4:1 F4:1 E4:1 D4:1",
+      "C4:3 E4:2 F4:1",
+      "G4:2 F4:1 E4:2 D4:1",
+      "C4:1 E4:1 D4:1 A3:1 D4:1 C4:1",
+      "D4:6",
+      "A4:3 B4:2 B4:1",
+      "C5:3 B4:3",
+      "B4:2 B4:1 A4:1 E4:1 A4:1/2 G4:1/2",
+      "A4:6",
+      "C5:2 B4:1/2 A4:1/2 G4:2 F4:1",
+      "E4:3 C4:3",
+      "D4:2 C4:1 D4:2 D4:1",
+      "E4:1 F4:1 D4:1 C4:1 D4:2",
+      "E4:6",
+      "F4:3 G4:1 F4:1 G4:1",
+      "A4:2 G4:1/2 F4:1/2 E4:3",
+      "F4:1 E4:1 D4:1 A3:1 D4:1 C4:1",
+      "D4:6",
+      "A4:2 B4:1 A4:1 G4:1 F4:1",
+      "E4:3 F4:3",
+      "E4:2 F4:1 G4:2 G4:1",
+      "A4:2 G4:1/2 F4:1/2 E4:1 A4:1 G4:1",
+      "A4:6",
+      "C5:2 B4:1/2 A4:1/2 G4:2 F4:1",
+      "E4:3 C4:3",
+      "D4:2 C4:1 D4:2 D4:1",
+      "E4:1 F4:1 D4:1 C4:1 D4:2",
+      "E4:6",
+      "A4:2 B4:1 A4:1 G4:1 F4:1",
+      "E4:3 F4:3",
+      "E4:2 F4:1 G4:2 G4:1",
+      "A4:2 G4:1/2 F4:1/2 E4:1 A4:1 G4:1",
+      "A4:6",
+      "C5:2 B4:1/2 A4:1/2 G4:2 F4:1",
+      "E4:3 F4:3",
+      "G4:2 F4:1 E4:2 D4:1",
+      "C4:1 E4:1 D4:1 A3:1 D4:1 C4:1",
+      "D4:6"
+    ]
+  },
+  "form": [
+    "reference"
+  ],
+  "upload_form": [
+    "reference"
+  ],
+  "reference_scope": "İki metinli çok sesli eserin yalnızca üst sesinin ilk kıta müzik çevrimi; tenor sesi eklenmedi. Tarihsel yazım modern çalışma metni olarak normalleştirildi.",
+  "comparison_tune_number": 9,
+  "comparison_bar_limit": null
+}

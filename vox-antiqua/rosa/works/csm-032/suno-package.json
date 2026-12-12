@@ -1,0 +1,39 @@
+{
+  "title": "Quen loar podia",
+  "lyrics": "Quen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.\n\nDest' un gran miragre vos contarei ora, que santa Maria fez, que por nos ora, dun que al, fora a ssa missa, oraçon nunca per ren outra sabia dizer mal nen ben.\n\nQuen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A clear Iberian court storyteller, gentle vielle and plucked citole, restrained modal phrasing and a resolved cadence. Compose a new modal melody for this historical text. This is a new musical setting, not a reconstruction of the medieval melody. Sing only the supplied medieval Galician-Portuguese words in the written refrain/first-stanza order. Clear diction, patient phrase arcs, no invented additional lyrics.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "740edbf4-2c19-4633-a18e-8c5bf2d9243c",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/740edbf4-2c19-4633-a18e-8c5bf2d9243c",
+      "duration_seconds": 119.6,
+      "created_at": "2026-12-12T10:11:35Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "0e8969fb-669b-4856-a5f8-9a04db0bc283",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/0e8969fb-669b-4856-a5f8-9a04db0bc283",
+      "duration_seconds": 119.6,
+      "created_at": "2026-12-12T10:11:35Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

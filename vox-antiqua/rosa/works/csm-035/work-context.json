@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "O que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.\n\nCa muit' é ome sen siso quen lle de dar algu' é greu, ca o ben que nos avemos, Deus por ela nolo deu. E por esto non lle damos ren do nosso, mas do seu, onde quen llo toller cuida gran sobervia vay fazer.\n\nO que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 50v",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-50v.jpg/full/3008,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 50v"
+    },
+    {
+      "label": "Yazmayı aç · f. 51r",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-51r.jpg/full/3192,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 51r"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=351",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 50v",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-035",
+  "collection": "rosa",
+  "title": "O que a Santa Maria",
+  "translation_tr": "Meryem’e bir şey veren ya da adayan kişi,\nsonra onu geri almak isterse\nbaşına kötülük gelmesi adildir.\n\nOna bir şey vermeyi ağır bulan kişi akılsızdır;\nçünkü sahip olduğumuz iyilikleri\nTanrı bize onun aracılığıyla verdi.\nBu yüzden ona kendi malımızdan değil,\nonun olan şeyden veriyoruz.\nOnu geri almayı düşünen kişi\nbüyük bir kibir göstermiş olur.\n\nMeryem’e bir şey veren ya da adayan kişi,\nsonra onu geri almak isterse\nbaşına kötülük gelmesi adildir.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "924ddbf2508277315d17a75d1ea901cfa74b0b53d2ac972dbd70fdace60df246",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

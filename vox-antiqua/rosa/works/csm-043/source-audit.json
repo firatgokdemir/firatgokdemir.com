@@ -1,0 +1,45 @@
+{
+  "csm_number": 43,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "G dorian",
+  "source_chunk_pitch_counts": [
+    20,
+    21,
+    20,
+    20,
+    20,
+    21
+  ],
+  "initial_pitch_fixture": [
+    "E4",
+    "F4",
+    "G4",
+    "G4",
+    "G4",
+    "A4",
+    "G4",
+    "F4",
+    "F4",
+    "F4",
+    "G4",
+    "A4"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/126small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob053small.gif",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob054small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+  "oxford_refrain": "Porque é Santa Maria/ leal e mui verdadeira/ poren muito ll’ avorrece/ da paravla mentireira.",
+  "manuscript_locations": "T43 ,  E43 ,  To56",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

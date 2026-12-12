@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "Porque é Santa Maria leal e mui verdadeira, poren muito ll'avorrece da paravla mentireira.\n\nE porend' un ome bõo que en Darouca morava, de ssa moller, que avia bõa e que muit' amava, non podia aver fillos, e porende se queixava muit' end' el; mas dissell' ela: «Eu vos porrei en carreira\n\nPorque é Santa Maria leal e mui verdadeira, poren muito ll'avorrece da paravla mentireira.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 62r",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-62r.jpg/full/3744,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 62r"
+    },
+    {
+      "label": "Yazmayı aç · f. 63r",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-63r.jpg/full/3744,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 63r"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=359",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 62r",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-043",
+  "collection": "rosa",
+  "title": "Porque é Santa Maria",
+  "translation_tr": "Meryem sadık ve pek doğru sözlü olduğu için,\nyalan sözü çok sevmez.\n\nDaroca’da yaşayan iyi bir adam vardı;\niyi ve çok sevdiği karısından\nçocuk sahibi olamıyor,\nbu yüzden çok yakınıyordu.\nKadın ona şöyle dedi:\n“Size bir yol göstereceğim…”\n\nMeryem sadık ve pek doğru sözlü olduğu için,\nyalan sözü çok sevmez.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "3b643c8fddbc3e0d7359a6845e57fd7cbabe223d8c8d20ad33917331a471eb95",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

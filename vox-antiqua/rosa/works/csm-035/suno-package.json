@@ -1,0 +1,39 @@
+{
+  "title": "O que a Santa Maria",
+  "lyrics": "O que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.\n\nCa muit' é ome sen siso quen lle de dar algu' é greu, ca o ben que nos avemos, Deus por ela nolo deu. E por esto non lle damos ren do nosso, mas do seu, onde quen llo toller cuida gran sobervia vay fazer.\n\nO que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A clear Iberian court storyteller, gentle vielle and plucked citole, restrained modal phrasing and a resolved cadence. Compose a new modal melody for this historical text. This is a new musical setting, not a reconstruction of the medieval melody. Sing only the supplied medieval Galician-Portuguese words in the written refrain/first-stanza order. Clear diction, patient phrase arcs, no invented additional lyrics.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "9a5a6100-0113-45b2-8aa7-8c5e2e940295",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/9a5a6100-0113-45b2-8aa7-8c5e2e940295",
+      "duration_seconds": 124.76,
+      "created_at": "2026-12-12T10:12:44Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "a4e000b5-b6db-4c49-b364-2f7da6d65cdc",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/a4e000b5-b6db-4c49-b364-2f7da6d65cdc",
+      "duration_seconds": 123.92,
+      "created_at": "2026-12-12T10:12:44Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

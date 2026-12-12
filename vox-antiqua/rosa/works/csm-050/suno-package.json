@@ -1,0 +1,39 @@
+{
+  "title": "Non deve null' ome",
+  "lyrics": "Non deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.\n\nE dultar non deve, por quanto vos direi, porque, se non foss' esto, non viramos Rei que corpos e almas nos julgass', eu o sei, como JesoCristo nos verrá joigar.\n\nNon deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A solemn meditation on the Incarnation; female solo and subtle psaltery, calm resolved ending. Compose a new modal melody for the supplied historical text; this is a new musical setting, not a reconstruction of the medieval tune. Sing only the supplied medieval Galician-Portuguese words, keep the refrain and first-stanza order, with clear vowels and a clean ending.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "b20ada49-740a-413d-94ed-497c5c739c20",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/b20ada49-740a-413d-94ed-497c5c739c20",
+      "duration_seconds": 118.76,
+      "created_at": "2026-12-12T10:07:12Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "98bb1133-28f4-43ea-b75a-999e2db540f7",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/98bb1133-28f4-43ea-b75a-999e2db540f7",
+      "duration_seconds": 119.48,
+      "created_at": "2026-12-12T10:07:12Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

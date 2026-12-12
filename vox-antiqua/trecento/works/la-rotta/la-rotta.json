@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "work_id": "la-rotta",
+  "title": "La Rotta del Lamento di Tristano",
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "BL-ADD29987",
+    "APEMUTAM-LAMENTO"
+  ],
+  "meter": [
+    4,
+    4
+  ],
+  "section_meters": {},
+  "quarter_bpm": 240,
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "APEMUTAM modern MIDI okumasının tek ana ezgi kanalı yeniden kodlandı. Eşlik kanalları, sesler ve dinamikler alınmadı. Kısa MIDI gate boşlukları sonraki nota başlangıcına uzatılarak nominal ritim elde edildi; nota başlangıçları ve perdeleri korunur. Son sınırda kesme, tempo, A4=440 Hz, artırılmış ölçü gruplaması ve yeni sentez editoryaldir. Yazmayla eleştirel karşılaştırma tamamlanmadı. Saltarello numaraları bu modern kaynağa göredir.",
+  "reference_scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+  "sections": {
+    "phrase_001": [
+      "A4:1/2 B4:1/2 C5:1 B4:1/2 C5:1/2 A4:1"
+    ],
+    "phrase_002": [
+      "D5:1 D5:1/2 C5:1/2 B4:1/2 C5:1/2 A4:1"
+    ],
+    "phrase_003": [
+      "A4:1/2 G4:1/2 G4:1/2 F4:1/2 E4:1/2 F4:1/2 D4:1/2 E4:1/2"
+    ],
+    "phrase_004": [
+      "F4:1/2 D4:1/2 E4:2 E4:1"
+    ],
+    "phrase_005": [
+      "A4:1/2 B4:1/2 C5:1 B4:1/2 C5:1/2 A4:1"
+    ],
+    "phrase_006": [
+      "D5:1 D5:1/2 C5:1/2 B4:1/2 C5:1/2 A4:1"
+    ],
+    "phrase_007": [
+      "A4:1/2 G4:1/2 G4:1/2 F4:1/2 F4:1/2 E4:1/2 E4:1/2 D4:1/2"
+    ],
+    "phrase_008": [
+      "D4:1/2 C4:1/2 D4:3"
+    ],
+    "phrase_009": [
+      "A4:1/2 B4:1/2 C5:1 B4:1/2 C5:1/2 A4:1"
+    ],
+    "phrase_010": [
+      "D5:1 D5:1/2 C5:1/2 B4:1/2 C5:1/2 A4:1"
+    ],
+    "phrase_011": [
+      "A4:1/2 G4:1/2 G4:1/2 F4:1/2 F4:1/2 E4:1/2 E4:1/2 D4:1/2"
+    ],
+    "phrase_012": [
+      "C4:1/2 D4:1/2 E4:3"
+    ]
+  },
+  "form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009",
+    "phrase_010",
+    "phrase_011",
+    "phrase_012"
+  ],
+  "upload_form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009",
+    "phrase_010",
+    "phrase_011",
+    "phrase_012"
+  ],
+  "source_import": {
+    "source_file_sha256": "eaa35ff9113f48d1ea89bdfae0d2b6ac13d80b316fffec4dcf893480ea780d23",
+    "source_track": 1,
+    "source_ppq": 192,
+    "source_split_quarters": 224,
+    "source_first_note_tick": 44352,
+    "source_data_only": true,
+    "third_party_recording_used": false
+  }
+}

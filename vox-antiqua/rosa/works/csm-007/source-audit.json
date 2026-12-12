@@ -1,0 +1,45 @@
+{
+  "csm_number": 7,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "D aeolian",
+  "source_chunk_pitch_counts": [
+    28,
+    28,
+    28,
+    28,
+    28,
+    29
+  ],
+  "initial_pitch_fixture": [
+    "D4",
+    "F4",
+    "G4",
+    "A4",
+    "Bb4",
+    "A4",
+    "G4",
+    "A4",
+    "A4",
+    "C5",
+    "A4",
+    "Bb4"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/069small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob006small.gif",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob007small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+  "oxford_refrain": "Santa Maria amar/ devemos muit’ e rogar/ que a sa graça ponna/ sobre nos por que errar/ non nos faça nen pecar/ o demo sen vergonna.",
+  "manuscript_locations": "T7 ,  E7 ,  To6",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "o-cruor-sanguinis",
+  "title": "O cruor sanguinis",
+  "gregobase_id": 20428,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=20428",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=20428",
+  "source_sha256": "2bedd38b0f1717970415606975fb43506550cdc48ede81dfb272945a4189e0cc",
+  "input_file": "research/inputs/o-cruor-sanguinis.gabc",
+  "header": {
+    "name": "O Cruor Sanguinis - Hildegard",
+    "office-part": "Antiphona",
+    "mode": "d",
+    "transcriber": "Christopher Jasper"
+  },
+  "manuscript_location": "R 466va",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 7,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 133,
+  "main_chant_pitched_events": 133,
+  "auxiliary_psalm_tone_removed": false
+}

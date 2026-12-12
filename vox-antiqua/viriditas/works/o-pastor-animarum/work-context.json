@@ -1,0 +1,36 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "O Pastor animarum et O prima vox\nper quam omnes creati sumus,\nnunc tibi, tibi placeat ut digneris nos\nliberare de miseriis\net languoribus nostris.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · R 466va",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450567",
+      "kind": "facsimile",
+      "locator": "R 466va"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2014/07/o-pastor-animarum-antiphon.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=19095",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "R 466va (GregoBase: fol.466v)",
+  "text_source": "https://www.hildegard-society.org/2014/07/o-pastor-animarum-antiphon.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "o-pastor-animarum",
+  "collection": "viriditas",
+  "title": "O pastor animarum",
+  "translation_tr": "Ey ruhların çobanı,\nve hepimizin aracılığıyla yaratıldığı ilk ses!\nŞimdi lütfet,\nbizi sefaletimizden\nve güçsüzlüklerimizden kurtarmaya razı ol.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "14edccc6b3d82c42fc20bae1dd9751ddd1246d56cf279049496dcdf3f832e663"
+}

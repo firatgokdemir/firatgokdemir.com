@@ -1,0 +1,288 @@
+{
+  "sources": [
+    {
+      "id": "CORBIN-ABC-FULL",
+      "title": "Llibre Vermell de Montserrat, ABC transcription",
+      "creator": "Ali Corbin",
+      "url": "https://alijc.github.io/music/LlibreVermell.abc",
+      "access": "HTTP 200, full text read locally on 2026-12-09",
+      "sha256": "c98bd3c6d5b2002eaf1c8f0767b623d652556df74dfce2aae5c56eb361096be7",
+      "license": "Not established; original ABC file and modern layout are not redistributed",
+      "limits": "Working note data only. Rhythmic reading, accidentals, and editorial choices need independent critical comparison."
+    },
+    {
+      "id": "CERV-FACSIMILE-INDEX",
+      "title": "Llibre Vermell de Montserrat, Cançoner montserratí",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/",
+      "access": "Index read; new folios not independently compared note by note",
+      "redistribute": false
+    },
+    {
+      "id": "WURSTEN-TEXTS",
+      "title": "The music from the Llibre Vermell of Montserrat, texts",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "access": "Latin text read, normalized spelling used; translations not copied"
+    },
+    {
+      "id": "GENCAT",
+      "title": "Llibre Vermell de Montserrat",
+      "publisher": "Generalitat de Catalunya · Patronat de la Muntanya de Montserrat",
+      "url": "https://muntanyamontserrat.gencat.cat/ca/el_parc/cultura/patrimoni_documental/_llibre_vermell_de_montserrat/",
+      "kind": "institutional_catalog",
+      "access": "read",
+      "supports": [
+        "Yazmanın muhafaza yeri",
+        "1399–1400 katalog tarihlemesi",
+        "21v–27 müzik fasikülü",
+        "Hacıların şarkı ve dans bağlamı"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "CERV-CATALOG",
+      "title": "Llibre Vermell de Montserrat — bibliyografik kayıt",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes / Joan Lluís Vives",
+      "url": "https://www.cervantesvirtual.com/obra/llibre-vermell-de-montserrat--0/",
+      "kind": "digital_facsimile_catalog",
+      "access": "read",
+      "supports": [
+        "Altés i Aguiló 1989 kısmi tıpkıbasımının 2002 dijital yayını",
+        "Montserrat Ms. 1 kimliği"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "CERV-26V",
+      "title": "Llibre Vermell, f. XXVIv",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_93.html",
+      "image_url": "https://www.cervantesvirtual.com/s3/BVMC_OBRAS/ff6/fe3/e28/2b1/11d/fac/c70/021/85c/e60/64/mimes/imagenes/ff6fe3e2-82b1-11df-acc7-002185ce6064_190.jpg",
+      "kind": "primary_witness_facsimile",
+      "access": "image_visually_inspected",
+      "supports": [
+        "Ad mortem festinamus başlangıcı ve tek sesli nota",
+        "Scribere proposui kıtası",
+        "Devam eden kıta metinleri"
+      ],
+      "limitations": "600×899 görüntü; tam paleografik ve ritmik kritik edisyon tamamlanmadı.",
+      "redistribute": false
+    },
+    {
+      "id": "CERV-27R",
+      "title": "Llibre Vermell, f. XXVIIr",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_94.html",
+      "image_url": "https://www.cervantesvirtual.com/s3/BVMC_OBRAS/ff6/fe3/e28/2b1/11d/fac/c70/021/85c/e60/64/mimes/imagenes/ff6fe3e2-82b1-11df-acc7-002185ce6064_28.jpg",
+      "kind": "primary_witness_facsimile",
+      "access": "image_visually_inspected",
+      "supports": [
+        "Devam eden kıtalar ve tabuttaki beden minyatürü"
+      ],
+      "redistribute": false,
+      "limitations": "600×865 görüntü; tüm kıtaların diplomatik transkripsiyonu henüz yapılmadı."
+    },
+    {
+      "id": "CORBIN-ABC",
+      "title": "Ad Mortem Festinamus — ABC transkripsiyonu",
+      "publisher": "Ali Corbin · abcnotation dizini",
+      "url": "https://abcnotation.com/tunePage?a=alijc.github.io%2Fmusic%2FLlibreVermell%2F0024",
+      "kind": "modern_transcription",
+      "access": "search_excerpt_read",
+      "supports": [
+        "Pilot perde ve ritim dizisinin karşılaştırma adayı"
+      ],
+      "limitations": "Tam edisyon lisansı ve editoryal yöntem doğrulanmadı. Dosyası yeniden dağıtılmıyor. score.json tarihsel ezginin elle yeniden kodlanan, geçici çalışma okumasıdır; yalnızca bağımsız kritik edisyon gibi sunulamaz.",
+      "redistribute": false
+    },
+    {
+      "id": "MELE-2011",
+      "title": "Ad mortem festinamus. Pellegrini e una Danza della Morte di fine Trecento",
+      "publisher": "Giampaolo Mele · Università degli Studi di Sassari kurumsal arşivi",
+      "url": "https://iris.uniss.it/handle/11388/71379",
+      "kind": "research_publication_record",
+      "access": "search_record_only_403",
+      "supports": [],
+      "limitations": "Tam metin okunmadı; sonuçları doğrulanmış bulgu olarak kullanılmıyor.",
+      "redistribute": false
+    },
+    {
+      "id": "CERV-RIGHTS",
+      "title": "Marco legal",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/marco-legal/",
+      "kind": "provider_terms",
+      "access": "read",
+      "supports": [
+        "Dijital edisyon ve kişisel kullanım hükümleri"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "TR-FSEK",
+      "title": "Law No. 5846 — Articles 26, 27 and related rights",
+      "publisher": "WIPO Lex",
+      "url": "https://www.wipo.int/wipolex/en/text/440051",
+      "kind": "legal_text",
+      "access": "read",
+      "supports": [
+        "Koruma süreleri ve asıl eser/uyarlama ayrımı"
+      ],
+      "limitations": "WIPO İngilizce konsolide metni; tüm ülkeler için hak temizliği belgesi değildir.",
+      "redistribute": false
+    },
+    {
+      "id": "SUNO-UPLOAD",
+      "title": "What does Upload Audio do?",
+      "publisher": "Suno Help Center",
+      "url": "https://help.suno.com/en/articles/2477633",
+      "kind": "official_documentation",
+      "access": "read",
+      "supports": [
+        "6–60 saniye temel yükleme rehberi, ücretli hesaplarda 120 saniyeye kadar bilgi"
+      ],
+      "limitations": "Sınırlar model ve ürün değişiklikleriyle farklılaşabilir; arayüzde yeniden kontrol edilir.",
+      "redistribute": false
+    },
+    {
+      "id": "SUNO-TERMS",
+      "title": "Terms of Service",
+      "publisher": "Suno",
+      "url": "https://suno.com/terms",
+      "kind": "service_terms",
+      "access": "read",
+      "supports": [
+        "Yüklenen içeriği kullanma hakkı ve hizmetin lisans koşulları",
+        "Robot/scraping kısıtları"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "SUNO-OWNERSHIP",
+      "title": "Who owns an extension?",
+      "publisher": "Suno Help Center",
+      "url": "https://help.suno.com/en/articles/2871105",
+      "kind": "official_documentation",
+      "access": "read",
+      "supports": [
+        "Plan ve yüklenen materyale bağlı çıktı hakları"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "GH-PAGES",
+      "title": "Deploying your website automatically",
+      "publisher": "GitHub Docs",
+      "url": "https://docs.github.com/en/get-started/start-your-journey/deploying-your-website-automatically",
+      "kind": "official_documentation",
+      "access": "read",
+      "supports": [
+        "GitHub Actions ile statik Pages yayını"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "TR-KTB",
+      "title": "Telif Hakkı Kaç Yıl Süreyle Korunur?",
+      "publisher": "T.C. Kültür ve Turizm Bakanlığı · Telif Hakları Genel Müdürlüğü",
+      "url": "https://telifhaklari.ktb.gov.tr/TR-332373/telif-hakki-kac-yil-sureyle-korunur.html",
+      "kind": "official_legal_guidance",
+      "access": "read",
+      "supports": [
+        "Anonim eserlerde aleniyetten itibaren 70 yıllık süre açıklaması",
+        "Asıl eser ve işlenmelerin sürelerinin bağımsızlığı"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "MELE-2020",
+      "title": "Scribere proposui: Notes on the Danza della Morte in the Llibre Vermell",
+      "publisher": "Giampaolo Mele · Polifonie VIII (2020), English version, pp.197–225",
+      "url": "https://www.polifoniejournal.it/wp-content/uploads/2023/03/2020-197-225-GMele-ENG.pdf",
+      "kind": "research_article",
+      "access": "relevant_sections_read",
+      "supports": [
+        "İlk kıta, volta ve nakarat dönüşünün ek bölümdeki çözümlemesi",
+        "Nota ve ritim okumasının ayrı kritik inceleme gerektirmesi"
+      ],
+      "limitations": "Yazı ve kaynak tanıklarının bütünü için tamamlanmış bir karşılaştırmalı edisyon yapılmadı.",
+      "redistribute": false
+    },
+    {
+      "id": "SUNO-MCP",
+      "title": "What is Suno MCP?",
+      "publisher": "Suno Help Center",
+      "url": "https://help.suno.com/en/articles/14551361",
+      "kind": "official_documentation",
+      "access": "read",
+      "supports": [
+        "Resmi MCP üzerinden üretim, yükleme ve kitaplık işlemlerinin sunulması"
+      ],
+      "limitations": "Bu oturumda bağlantı ve gerçek araç şemaları mevcut değil.",
+      "redistribute": false
+    },
+    {
+      "id": "SUNO-MCP-CONNECT",
+      "title": "How do I connect Suno MCP to an AI assistant?",
+      "publisher": "Suno Help Center",
+      "url": "https://help.suno.com/en/articles/14551425",
+      "kind": "official_documentation",
+      "access": "read",
+      "supports": [
+        "Resmi bağlantı adresi https://api.suno.com/mcp ve hesap yetkilendirmesi"
+      ],
+      "redistribute": false
+    },
+    {
+      "id": "SUNO-UPLOAD-CURRENT",
+      "title": "How to Use: Audio Uploads",
+      "publisher": "Suno Help Center",
+      "url": "https://help.suno.com/en/articles/6141569",
+      "kind": "official_documentation",
+      "access": "read",
+      "supports": [
+        "Basic için 60 s, Pro/Premier için 8 dakikaya kadar yükleme açıklaması"
+      ],
+      "limitations": "Eski belgeye göre sınır bilgisi değişiyor; gerçek hesap ve araçta yeniden doğrulanmalı.",
+      "redistribute": false
+    },
+    {
+      "id": "AH-XXI",
+      "title": "Analecta Hymnica Medii Aevi XXI, no.151, text pp.101–102; music example XXI p.220",
+      "publisher": "Digitized historical edition · Internet Archive scan via Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Analecta_hymnica_medii_aevi_(IA_analectahymnicam21drev).pdf",
+      "kind": "historical_printed_edition",
+      "access": "text_sections_read_music_page_not_visually_inspected",
+      "supports": [
+        "Karşılaştırmalı edisyon için tarihsel basılı metin adayı"
+      ],
+      "limitations": "Basılı s.220 sıfır tabanlı PDF sayfa 223 olarak bulundu. Müzik sayfası bu oturumda görsel karşılaştırılmadı; OCR nota ve diplomatik metin kanıtı sayılmıyor.",
+      "redistribute": false
+    },
+    {
+      "id": "WURSTEN-TEXT",
+      "title": "The music from the Llibre Vermell of Montserrat — revised text edition",
+      "publisher": "Dick Wursten, revised 2026",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "modern_text_transcription",
+      "access": "ad_mortem_section_read",
+      "supports": [
+        "Dokuz kıtanın modern normalleştirilmiş Latin okuması için karşılaştırma kaynağı"
+      ],
+      "limitations": "Modern İngilizce çevirisi yeniden dağıtılmıyor. İddia edilen yazma kontrolü bu projede bağımsız kritik doğrulamanın yerine geçmez.",
+      "redistribute": false
+    },
+    {
+      "id": "SUNO-AUDIO-INPUTS",
+      "title": "Audio Inputs",
+      "publisher": "Suno official blog",
+      "url": "https://about.suno.com/blog/audio-inputs",
+      "kind": "official_documentation",
+      "access": "search_excerpt_read",
+      "supports": [
+        "Ses yükleme aşamasında telif filtrelerinin uygulanması"
+      ],
+      "limitations": "Arama özeti okundu; tam sayfa açılışı 502 verdi. Tekil red kararının doğruluğunu veya yanlışlığını bu açıklama kanıtlamaz.",
+      "redistribute": false
+    }
+  ]
+}

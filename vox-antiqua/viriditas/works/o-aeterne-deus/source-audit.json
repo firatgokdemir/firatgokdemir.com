@@ -1,0 +1,24 @@
+{
+  "id": "o-aeterne-deus",
+  "title": "O aeterne Deus",
+  "gregobase_id": 3257,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=3257",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=3257",
+  "source_sha256": "d8f931a1e8264a2b2d710ae060c8d4ee499120ab8900f9867767e1d13390c539",
+  "input_file": "research/inputs/o-aeterne-deus.gabc",
+  "header": {
+    "name": "O aeterne Deus",
+    "office-part": "Antiphona",
+    "transcriber": "Sr. Maria Ruth",
+    "commentary": "Hildegard von Bingen"
+  },
+  "manuscript_location": "D 153r; R 466rb",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 5,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 198,
+  "main_chant_pitched_events": 191,
+  "auxiliary_psalm_tone_removed": true
+}

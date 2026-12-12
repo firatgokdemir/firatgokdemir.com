@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-12",
+  "title": "ROSA — Cantigas da Corte",
+  "main_works": 10,
+  "bonus_works": 1,
+  "completed_vocal_candidates": 22,
+  "completed_instrumental_candidates": 2,
+  "music_credits_spent": 120,
+  "download_credits_spent": 0,
+  "creation_calls": 28,
+  "invalid_requests": 1,
+  "lyrics_rejected_works": [
+    "csm-001",
+    "csm-010",
+    "csm-020",
+    "csm-030",
+    "csm-040",
+    "csm-018",
+    "csm-021"
+  ],
+  "source_midi_rejections": 6,
+  "source_midi_lookup_errors": 12,
+  "fidelity_verified": false,
+  "pronunciation_verified": false,
+  "main_ids": [
+    "csm-007",
+    "csm-023",
+    "csm-024",
+    "csm-026",
+    "csm-029",
+    "csm-032",
+    "csm-035",
+    "csm-043",
+    "csm-047",
+    "csm-050"
+  ],
+  "bonus": [
+    {
+      "id": "csm-042",
+      "order": 11,
+      "csm_number": 42,
+      "title": "A Virgen mui groriosa",
+      "status": "provisional_reading",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "source_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=42",
+      "source_score_sha256": "770d9128b1966d816c488b2d9da866964df6bfb3d49d47db7f5f1cf1f8cb32ae",
+      "pitch_events": 155,
+      "duration_seconds": 77.75002267573696,
+      "player_file": "works/csm-042/guide.mp3",
+      "render": {
+        "sample_rate": 22050,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_seconds": 77.75002267573696,
+        "peak_pcm": 19520,
+        "synthesis": "additive, three partials, no samples, no vocals"
+      },
+      "suno_candidates": [
+        {
+          "id": "0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+          "duration_seconds": 119.56,
+          "created_at": "2026-12-12T10:07:11Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "160a3bcd-7937-47e2-88c0-e324a3eb6ea4",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/160a3bcd-7937-47e2-88c0-e324a3eb6ea4",
+          "duration_seconds": 119.76,
+          "created_at": "2026-12-12T10:07:11Z",
+          "label": "Aday 2"
+        }
+      ],
+      "selection_role": "bonus",
+      "generation_route": "new_setting_of_historical_text",
+      "automatic_listening": {
+        "provider": "Suno music agent",
+        "audio_id": "0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+        "listen_id": "6fb19e03-9980-4cfc-9db8-70aefffb4975",
+        "status": "complete",
+        "answer": "A single female voice sings alone melodically over classical-guitar accompaniment. It sounds acoustic, with no audible percussion or modern electronic sounds. The sung language sounds Catalan rather than clearly Galician-Portuguese; the track ends cleanly. This is only an impression from the sound, not a judgment of historical pronunciation or melody fidelity.\n```json\n{\"vocals\":\"Single female voice, monophonic\",\"instruments\":\"Classical guitar\",\"percussion\":\"None audible\",\"apparent_language\":\"Sounds Catalan; not clearly Galician-Portuguese\",\"ending\":\"Clean\",\"cautions\":\"Language identification is approximate; no inference about medieval pronunciation or melody fidelity.\"}\n```",
+        "human_review": false
+      },
+      "historical_fidelity_verified": false
+    }
+  ],
+  "instrumentals": [
+    {
+      "id": "4d468f6b-961b-4342-8034-30c4be13138c",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/4d468f6b-961b-4342-8034-30c4be13138c",
+      "duration_seconds": 69.96,
+      "created_at": "2026-12-12T10:03:17Z"
+    },
+    {
+      "id": "d8e38b5c-861b-43ba-a67a-570796247df7",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/d8e38b5c-861b-43ba-a67a-570796247df7",
+      "duration_seconds": 69.56,
+      "created_at": "2026-12-12T10:03:17Z"
+    }
+  ],
+  "works": {
+    "csm-007": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "cb036683-d308-4017-ab94-71d250704164",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/cb036683-d308-4017-ab94-71d250704164",
+          "duration_seconds": 139.48,
+          "created_at": "2026-12-12T10:05:24Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "80476759-7b16-4f1d-9493-f3e3534d303e",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/80476759-7b16-4f1d-9493-f3e3534d303e",
+          "duration_seconds": 139.12,
+          "created_at": "2026-12-12T10:05:24Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-023": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "44187427-954b-444b-97a4-062d966777a5",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/44187427-954b-444b-97a4-062d966777a5",
+          "duration_seconds": 119.6,
+          "created_at": "2026-12-12T10:05:27Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "cd31bef4-c723-42e5-9092-1d2bcd02a207",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/cd31bef4-c723-42e5-9092-1d2bcd02a207",
+          "duration_seconds": 119.56,
+          "created_at": "2026-12-12T10:05:27Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-024": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "45c3feaf-37c6-4fe0-b46b-01b447f276bb",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/45c3feaf-37c6-4fe0-b46b-01b447f276bb",
+          "duration_seconds": 119.56,
+          "created_at": "2026-12-12T10:11:33Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "e457a375-33cb-45af-a4c0-340e017498bd",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/e457a375-33cb-45af-a4c0-340e017498bd",
+          "duration_seconds": 119.56,
+          "created_at": "2026-12-12T10:11:33Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-026": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "6bf3af5a-d2df-4d0d-ae56-010fd538ec4d",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/6bf3af5a-d2df-4d0d-ae56-010fd538ec4d",
+          "duration_seconds": 119.68,
+          "created_at": "2026-12-12T10:11:34Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "2df72ccd-d9a7-46db-a6d3-800bd2b1a398",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/2df72ccd-d9a7-46db-a6d3-800bd2b1a398",
+          "duration_seconds": 118.8,
+          "created_at": "2026-12-12T10:11:34Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-029": {
+      "route": "midi_guided_seed_then_vocal_cover",
+      "candidates": [
+        {
+          "id": "6dda4d42-bafc-40e6-983b-d3121e4d58c8",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/6dda4d42-bafc-40e6-983b-d3121e4d58c8",
+          "duration_seconds": 119.56,
+          "created_at": "2026-12-12T10:07:09Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "413a04a0-1e2d-432f-8a9d-5cc34a47f0cd",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/413a04a0-1e2d-432f-8a9d-5cc34a47f0cd",
+          "duration_seconds": 120,
+          "created_at": "2026-12-12T10:07:09Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-032": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "740edbf4-2c19-4633-a18e-8c5bf2d9243c",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/740edbf4-2c19-4633-a18e-8c5bf2d9243c",
+          "duration_seconds": 119.6,
+          "created_at": "2026-12-12T10:11:35Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "0e8969fb-669b-4856-a5f8-9a04db0bc283",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/0e8969fb-669b-4856-a5f8-9a04db0bc283",
+          "duration_seconds": 119.6,
+          "created_at": "2026-12-12T10:11:35Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-035": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "9a5a6100-0113-45b2-8aa7-8c5e2e940295",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/9a5a6100-0113-45b2-8aa7-8c5e2e940295",
+          "duration_seconds": 124.76,
+          "created_at": "2026-12-12T10:12:44Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "a4e000b5-b6db-4c49-b364-2f7da6d65cdc",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/a4e000b5-b6db-4c49-b364-2f7da6d65cdc",
+          "duration_seconds": 123.92,
+          "created_at": "2026-12-12T10:12:44Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-043": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "29284248-de79-4c7e-9bf7-e83bb5ec914c",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/29284248-de79-4c7e-9bf7-e83bb5ec914c",
+          "duration_seconds": 119.96,
+          "created_at": "2026-12-12T10:12:45Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "ec4a9779-e3da-4bd6-8e0a-a791064f5cd3",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/ec4a9779-e3da-4bd6-8e0a-a791064f5cd3",
+          "duration_seconds": 120,
+          "created_at": "2026-12-12T10:12:45Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-047": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "620bf87f-8872-4050-a5fd-ae2a20cdc856",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/620bf87f-8872-4050-a5fd-ae2a20cdc856",
+          "duration_seconds": 119.6,
+          "created_at": "2026-12-12T10:12:46Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "efabe2f7-b029-4ae3-9034-da7fbdc141fa",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/efabe2f7-b029-4ae3-9034-da7fbdc141fa",
+          "duration_seconds": 119.92,
+          "created_at": "2026-12-12T10:12:46Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-050": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "b20ada49-740a-413d-94ed-497c5c739c20",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/b20ada49-740a-413d-94ed-497c5c739c20",
+          "duration_seconds": 118.76,
+          "created_at": "2026-12-12T10:07:12Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "98bb1133-28f4-43ea-b75a-999e2db540f7",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/98bb1133-28f4-43ea-b75a-999e2db540f7",
+          "duration_seconds": 119.48,
+          "created_at": "2026-12-12T10:07:12Z",
+          "label": "Aday 2"
+        }
+      ]
+    },
+    "csm-042": {
+      "route": "new_setting_of_historical_text",
+      "candidates": [
+        {
+          "id": "0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+          "duration_seconds": 119.56,
+          "created_at": "2026-12-12T10:07:11Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "160a3bcd-7937-47e2-88c0-e324a3eb6ea4",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/160a3bcd-7937-47e2-88c0-e324a3eb6ea4",
+          "duration_seconds": 119.76,
+          "created_at": "2026-12-12T10:07:11Z",
+          "label": "Aday 2"
+        }
+      ]
+    }
+  }
+}

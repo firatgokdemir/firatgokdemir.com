@@ -1,0 +1,63 @@
+{
+  "title": "O cruor sanguinis",
+  "collection": "VIRIDITAS / Almanya",
+  "meaning_tr": "Ey akan kan",
+  "style_prompt": "12th-century Rhineland sacred monophonic chant, solo female voice, Latin, unmetered modal phrasing, no percussion, no functional chord progression. The suffering Creator and a plea for healing; restrained intensity, lamenting sacred delivery. The attached guide is a modern editorial realization; retain its main chant melody only if the service accepts it. No invented refrain or generic psalm-tone ending.",
+  "source_lyrics_file": "lyrics.txt",
+  "local_reference": "guide.wav",
+  "guide_duration_seconds": 73.24997732426304,
+  "source_scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "uploaded": true,
+  "generated": true,
+  "automatic_paid_calls": false,
+  "melody_fidelity_verified": false,
+  "previous_pilot_status": "not_attempted",
+  "note": "Hazırlık ve kayıtlı servis sonucu birlikte gösterilir. Suno kabulü tarihsel sadakat veya yayın onayı değildir; yeniden derleme servis çağrısı yapmaz.",
+  "upload_attempted": true,
+  "reference_upload_status": "complete",
+  "reference_audio_id": "6fddd8b5-f2a3-41a8-bc35-3132bf8c1ec8",
+  "generation_attempted": true,
+  "generated_candidates": [
+    {
+      "id": "a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+      "title": "O cruor sanguinis · VIRIDITAS",
+      "label": "Aday 1",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+      "duration_seconds": 74,
+      "created_at": "2026-12-12T09:36:00Z",
+      "listening_note": "Otomatik dinleme: solo kadın sesi, yaylı/çalgı eşliği, serbest ritim. Eşlik istenen a cappella dokudan sapıyor.",
+      "listening": {
+        "id": "eadbe6a5-f4b3-4639-bb6f-4c8e3bb4bed5",
+        "audio_id": "a001a3b9-e56f-48dc-8495-c62c7a1cd779",
+        "status": "complete",
+        "created_at": "2026-12-12T09:37:25Z",
+        "answer": "A solo female voice sings in Latin over a string accompaniment. The rhythm is free, with no percussion apparent; the Latin appears coherent throughout, and the recording ends cleanly.\n\n```json\n{\"vocal_texture\":\"solo female voice\",\"accompaniment\":\"string instrument\",\"percussion_present\":false,\"rhythmic_character\":\"free rhythm\",\"sung_language\":\"Latin; appears coherent throughout\",\"ending\":\"clean\",\"limitations\":\"Percussion absence is not independently confirmed.\"}\n```"
+      },
+      "historical_fidelity_verified": false,
+      "file_downloaded": false
+    },
+    {
+      "id": "6cb76292-86ee-4111-8587-eccbbaf09c74",
+      "title": "O cruor sanguinis · VIRIDITAS",
+      "label": "Aday 2",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/6cb76292-86ee-4111-8587-eccbbaf09c74",
+      "duration_seconds": 73.88,
+      "created_at": "2026-12-12T09:36:00Z",
+      "listening_note": "Otomatik dinleme: solo kadın sesi, sentetik ped, serbest ritim. Ped eşliği istenen a cappella dokudan sapıyor.",
+      "listening": {
+        "id": "0307a181-d9a8-4d38-a103-d0204801a5b1",
+        "audio_id": "6cb76292-86ee-4111-8587-eccbbaf09c74",
+        "status": "complete",
+        "created_at": "2026-12-12T09:37:25Z",
+        "answer": "A solo, lightly operatic voice sings over a sustained, ethereal synth pad. No percussion is apparent; the rhythm is free rather than regularly pulsed. The language sounds like Latin, and the text appears coherent throughout. The ending fades out cleanly. Limitations: the language and textual coherence are apparent listening impressions, not a verified transcription.\n```json\n{\"vocal_texture\":\"solo female voice, lightly operatic\",\"accompaniment\":\"sustained ethereal synth pad\",\"percussion_present\":false,\"rhythmic_character\":\"free, without a regular pulse\",\"sung_language\":\"Latin; appears coherent throughout\",\"ending\":\"clean fade-out\",\"limitations\":\"Language and textual coherence are listening impressions, not a verified transcription.\"}\n```"
+      },
+      "historical_fidelity_verified": false,
+      "file_downloaded": false
+    }
+  ],
+  "generation_status": "complete"
+}

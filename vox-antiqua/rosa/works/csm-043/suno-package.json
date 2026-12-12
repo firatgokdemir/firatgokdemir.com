@@ -1,0 +1,39 @@
+{
+  "title": "Porque é Santa Maria",
+  "lyrics": "Porque é Santa Maria le al e mui verdadeira, poren muito ll'avorrece da paravla mentireira.\n\nE porend' un ome bõo que en Darouca morava, de ssa moller, que avia bõa e que muit' amava, non podia aver fillos, e porende se queixava muit' end' el; mas disse\\ll' ela: «Eu vos porrei en carreira\n\nPorque é Santa Maria le al e mui verdadeira, poren muito ll'avorrece da paravla mentireira.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A clear Iberian court storyteller, gentle vielle and plucked citole, restrained modal phrasing and a resolved cadence. Compose a new modal melody for this historical text. This is a new musical setting, not a reconstruction of the medieval melody. Sing only the supplied medieval Galician-Portuguese words in the written refrain/first-stanza order. Clear diction, patient phrase arcs, no invented additional lyrics.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "29284248-de79-4c7e-9bf7-e83bb5ec914c",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/29284248-de79-4c7e-9bf7-e83bb5ec914c",
+      "duration_seconds": 119.96,
+      "created_at": "2026-12-12T10:12:45Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "ec4a9779-e3da-4bd6-8e0a-a791064f5cd3",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/ec4a9779-e3da-4bd6-8e0a-a791064f5cd3",
+      "duration_seconds": 120,
+      "created_at": "2026-12-12T10:12:45Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

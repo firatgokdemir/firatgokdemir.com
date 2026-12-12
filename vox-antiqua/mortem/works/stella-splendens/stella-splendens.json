@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-FULL",
+    "CERV-FACSIMILE-INDEX"
+  ],
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "Ali Corbin ABC okumasından tarihsel ana ezginin elle yeniden kodlandığı geçici çalışma referansı. Modern ölçüleme ve kaynak tempoları korunur; A4=440 Hz ve örneksiz sentetik tını editoryaldir. Yazmayla nota nota bağımsız kritik kontrol tamamlanmadı. Çok sesli eşlik ve kanon girişleri eklenmedi.",
+  "work_id": "stella-splendens",
+  "title": "Stella splendens",
+  "meter": [
+    2,
+    4
+  ],
+  "quarter_bpm": 120,
+  "sections": {
+    "refrain_a": [
+      "A4:1 A4:0.5 G4:0.5",
+      "A4:1 F4:1",
+      "D4:1 F4:1",
+      "G4:2",
+      "Bb4:0.5 A4:0.5 F4:0.5 G4:0.5",
+      "E4:1 D4:1",
+      "F4:1 G4:1",
+      "G4:0.5 F4:0.5 D4:1",
+      "C4:2"
+    ],
+    "refrain_b": [
+      "A4:1 A4:0.5 G4:0.5",
+      "A4:1 F4:1",
+      "D4:1 F4:1",
+      "G4:2",
+      "Bb4:0.5 A4:0.5 F4:0.5 G4:0.5",
+      "E4:1 D4:1",
+      "F4:1 G4:1",
+      "G4:0.5 F4:0.5 D4:0.5 E4:0.25 C4:0.25",
+      "D4:2"
+    ],
+    "verse_phrase": [
+      "D4:1 D4:1",
+      "A4:1 B4:1",
+      "D5:1 B4:1",
+      "C5:0.5 A4:0.5 G4:1",
+      "B4:1 C5:1",
+      "A4:1 G4:0.5 F4:0.5",
+      "F4:0.5 E4:0.5 D4:1"
+    ]
+  },
+  "form": [
+    "refrain_a",
+    "refrain_b",
+    "verse_phrase",
+    "verse_phrase",
+    "refrain_a",
+    "refrain_b"
+  ],
+  "upload_form": [
+    "refrain_a",
+    "refrain_b",
+    "verse_phrase",
+    "verse_phrase",
+    "refrain_a",
+    "refrain_b"
+  ],
+  "reference_scope": "Çok sesli eserin yalnızca birinci ses ana ezgisi; nakarat ve ilk kıta, ikinci ses yok.",
+  "comparison_tune_number": 2
+}

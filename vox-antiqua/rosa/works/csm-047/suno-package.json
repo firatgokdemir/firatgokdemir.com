@@ -1,0 +1,39 @@
+{
+  "title": "Virgen Santa Maria",
+  "lyrics": "Virgen Santa Maria, guarda\\nos, se te praz, da gran sabedoria que eno demo jaz.\n\nCa ele noit' e dia punna de nos meter per que façamos erro, porque a Deus perder ajamo\\, lo teu Fillo, que quis por nos sofrer na cruz paxon e morte, que ouvessemos paz.\n\nVirgen Santa Maria, guarda\\nos, se te praz, da gran sabedoria que eno demo jaz.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A clear Iberian court storyteller, gentle vielle and plucked citole, restrained modal phrasing and a resolved cadence. Compose a new modal melody for this historical text. This is a new musical setting, not a reconstruction of the medieval melody. Sing only the supplied medieval Galician-Portuguese words in the written refrain/first-stanza order. Clear diction, patient phrase arcs, no invented additional lyrics.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "new_setting_of_historical_text",
+  "source_melody_used": false,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "620bf87f-8872-4050-a5fd-ae2a20cdc856",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/620bf87f-8872-4050-a5fd-ae2a20cdc856",
+      "duration_seconds": 119.6,
+      "created_at": "2026-12-12T10:12:46Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "efabe2f7-b029-4ae3-9034-da7fbdc141fa",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/efabe2f7-b029-4ae3-9034-da7fbdc141fa",
+      "duration_seconds": 119.92,
+      "created_at": "2026-12-12T10:12:46Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

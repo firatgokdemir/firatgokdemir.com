@@ -1,0 +1,1842 @@
+{
+  ".nojekyll": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "assets/estampie-lorenzetti.png": {
+    "bytes": 3563885,
+    "sha256": "71d8aa28420660d8930238f05afe37f17b432cdc2c153a29efebc4ecca4546e3"
+  },
+  "assets/mortem-lorenzetti.png": {
+    "bytes": 3642749,
+    "sha256": "53221195c40575739ed87ef2748c1fb2970c9d6efb47fda77ecb1a19b5ddf62e"
+  },
+  "assets/rosa-lorenzetti.png": {
+    "bytes": 3672008,
+    "sha256": "381c822f4f72971044abb1948ba8352db4f908ec0fa75d2e286a4c2be48f23cc"
+  },
+  "assets/style.css": {
+    "bytes": 20586,
+    "sha256": "fbdc580992d5eae8b7dfd4ffa02799da0a40c9ec3993c20d8916242a15ab02a4"
+  },
+  "assets/trecento-lorenzetti.png": {
+    "bytes": 3757368,
+    "sha256": "f54012aed9bb73d814913b0175f8df4d923a37b689dd0c3e69752380542ee81a"
+  },
+  "assets/viriditas-lorenzetti.png": {
+    "bytes": 3623598,
+    "sha256": "a2a19b396d821de45c12fd5d702fc77f7b6023bf1eb9dd63681ec07e0ce31e8b"
+  },
+  "catalog.json": {
+    "bytes": 208494,
+    "sha256": "b8bb746b23efafb780383ae061abbbc62221b997c92b580d5e82cee8a8f06f23"
+  },
+  "cover-provenance.json": {
+    "bytes": 1830,
+    "sha256": "0cf1f248426392ec35932a6216ce4e2d972d9ce2be7ab5d8654e0459f67a401b"
+  },
+  "estampie/KAYNAK_VE_NOTA_RAPORU.md": {
+    "bytes": 7278,
+    "sha256": "45119c46e3b07f4e28a4247ab088e3952369b03f0243bb257af84b060d40a8e4"
+  },
+  "estampie/RIGHTS.md": {
+    "bytes": 502,
+    "sha256": "7d1942ec6c1c9fb27a06cefed6f36509565bb723189b4aa12fa44bc584135697"
+  },
+  "estampie/catalog.json": {
+    "bytes": 31837,
+    "sha256": "f88944a95be3d5888f28c5c907fe673baaf652b941017bb68020a1bb6bea57b3"
+  },
+  "estampie/index.html": {
+    "bytes": 37308,
+    "sha256": "323de95d597937af987d8e421698d698ee08c564d8ae34e0264ad669d34a0d63"
+  },
+  "estampie/sources.json": {
+    "bytes": 3512,
+    "sha256": "09a88b7cec07ba3d3aaf794691ef5131975a93d697f45c50e6844ff709905973"
+  },
+  "estampie/works/danse/ensemble.mid": {
+    "bytes": 5483,
+    "sha256": "eea08cc3d5e8943165a4e1e801bebeffb591593da6e413a24293dfd73e9654b5"
+  },
+  "estampie/works/danse/ensemble.mp3": {
+    "bytes": 1505011,
+    "sha256": "43aa552b457127ba7580c10537a96957acf9fbbd79148323d084221e1aeedbfd"
+  },
+  "estampie/works/danse/guide.mp3": {
+    "bytes": 1444198,
+    "sha256": "add608031e794651d16b62c3306185899e8dbbd89fd97a68afacf1ac1a379def"
+  },
+  "estampie/works/danse/melody.mid": {
+    "bytes": 1645,
+    "sha256": "4d3d4c1b0d244af37391c9d4e1d81f72a36c29d609af658800629b74f6060ead"
+  },
+  "estampie/works/danse/score.json": {
+    "bytes": 4439,
+    "sha256": "07bd09278a8aa071c96ce3a592e385cc5bd51398204eb187c0aa47df8d276b42"
+  },
+  "estampie/works/danse/score.musicxml": {
+    "bytes": 34710,
+    "sha256": "64031297103328b2abec76e0beb573991a15f7bf4aa7d487c830c1aa6cddafda"
+  },
+  "estampie/works/danse/source-audit.json": {
+    "bytes": 2899,
+    "sha256": "fb8bd0240437a10f73ab54580001ad2e4c9392cb624a2757a9b72f9e22e158ea"
+  },
+  "estampie/works/danse/work-context.json": {
+    "bytes": 1069,
+    "sha256": "863c991db5d38ccbe433986482a3eccc990f75482cc86ac2cbfc82682d63d6b6"
+  },
+  "estampie/works/dansse-real/ensemble.mid": {
+    "bytes": 3677,
+    "sha256": "aff38ed0e7c27e1e1d3402defad9aecbc541e921d90f8fb38579d06ea557ec4b"
+  },
+  "estampie/works/dansse-real/ensemble.mp3": {
+    "bytes": 848920,
+    "sha256": "23b8fb4324e3aa103ea0f542c0bee8a2bdffe0a1bf17e7b8ab0ac9cb09450ea2"
+  },
+  "estampie/works/dansse-real/guide.mp3": {
+    "bytes": 791241,
+    "sha256": "a04515990b2d4974e4d14c1f5966f868b22c8a68771a39f82de4dc7ecbb88081"
+  },
+  "estampie/works/dansse-real/melody.mid": {
+    "bytes": 1723,
+    "sha256": "9b5812a8005fba00493ffdf83bbccf1e873ef28ed9a082f693c39787687c0132"
+  },
+  "estampie/works/dansse-real/score.json": {
+    "bytes": 5361,
+    "sha256": "96573148a39c5c6030d0555cb1de4445300bebab3f90c4dc94aff22c2fcde19b"
+  },
+  "estampie/works/dansse-real/score.musicxml": {
+    "bytes": 30762,
+    "sha256": "830b86ef2f27be80437025e8b4438e9cf72c6badbc292e9dcf39ce790f0ba9e1"
+  },
+  "estampie/works/dansse-real/source-audit.json": {
+    "bytes": 3471,
+    "sha256": "fb30ee3971e6ff8ffd26441cb6b123445f22a4cd39f11501c15362b5c43d3385"
+  },
+  "estampie/works/dansse-real/work-context.json": {
+    "bytes": 1081,
+    "sha256": "9a73900983ef429a92a9c40d61351bb4fa01ccffb0fbba9a8b36f7e124d7588e"
+  },
+  "estampie/works/la-prime-estampie-royal/ensemble.mid": {
+    "bytes": 3399,
+    "sha256": "673a7708ab77af3e751ab820e150f981015bfe6ecad61cd635b3e67d41cb1363"
+  },
+  "estampie/works/la-prime-estampie-royal/ensemble.mp3": {
+    "bytes": 873684,
+    "sha256": "1d44165bcc080510bda16f71914b98dbaa66cd5d8cce5163689d300f92a0f43e"
+  },
+  "estampie/works/la-prime-estampie-royal/guide.mp3": {
+    "bytes": 814125,
+    "sha256": "106acdd21e3d510f481d97284f08248f22640ad3c73f18ea879a988ed55ec8bf"
+  },
+  "estampie/works/la-prime-estampie-royal/melody.mid": {
+    "bytes": 1410,
+    "sha256": "cd0a10bf315544419b5f38126c49d92750452382718032ffda3783ea169c62f8"
+  },
+  "estampie/works/la-prime-estampie-royal/score.json": {
+    "bytes": 5373,
+    "sha256": "d39aeddbbf0c1b5abeb542d2ebddc45f03ec9f8c2127cba0bc304939e94737f3"
+  },
+  "estampie/works/la-prime-estampie-royal/score.musicxml": {
+    "bytes": 23263,
+    "sha256": "7556b1d70922b29795c45a6c4f68af0a91b8b04a4eb2426819e0fcaeb9788533"
+  },
+  "estampie/works/la-prime-estampie-royal/source-audit.json": {
+    "bytes": 3616,
+    "sha256": "2b7ee23afd54138f747dc328d6e321c1025da1c1962609afcb9848204f4240d7"
+  },
+  "estampie/works/la-prime-estampie-royal/work-context.json": {
+    "bytes": 1117,
+    "sha256": "07e5e7ffeecd16ae607b8ac9272a7964483a9fdd573014371633dac1a8f9b5a3"
+  },
+  "estampie/works/la-quarte-estampie-royal/ensemble.mid": {
+    "bytes": 14697,
+    "sha256": "712be032e2b3fa8ac86049bf67204eaf31b9abe02e9160dcd6c165b51e2eefac"
+  },
+  "estampie/works/la-quarte-estampie-royal/ensemble.mp3": {
+    "bytes": 3416861,
+    "sha256": "52b1cdb84c50682c38d9d92ddec9fccc7b84ee35dcc7926cf8d922ddea62776f"
+  },
+  "estampie/works/la-quarte-estampie-royal/guide.mp3": {
+    "bytes": 3357929,
+    "sha256": "ac5fbe7ab847ab758423fde4f96b9cbc0cd8fefeec0c8d4514da0e53abb01f79"
+  },
+  "estampie/works/la-quarte-estampie-royal/melody.mid": {
+    "bytes": 5307,
+    "sha256": "3d900e5fb3b83b8919ecb4d0302ab1341285b4ab000edd260275d4689b279c3a"
+  },
+  "estampie/works/la-quarte-estampie-royal/score.json": {
+    "bytes": 8048,
+    "sha256": "86971358fcbecb16f56b88df7b4051f44111ba80da2a162de4b94c2e026893de"
+  },
+  "estampie/works/la-quarte-estampie-royal/score.musicxml": {
+    "bytes": 137051,
+    "sha256": "a75941507435e9b3c32a91bc05ec572dd58bec632c04cb44092187d7958e1bb3"
+  },
+  "estampie/works/la-quarte-estampie-royal/source-audit.json": {
+    "bytes": 5004,
+    "sha256": "e85ee0870b756d4fa44fa4e3b99090098ae52758dd614bbd93aca7e1ec109e60"
+  },
+  "estampie/works/la-quarte-estampie-royal/work-context.json": {
+    "bytes": 1119,
+    "sha256": "c4f0f1cf7d5c65796c09f0c704330748421df4e2e1302071a0bced01143a37b8"
+  },
+  "estampie/works/la-quinte-estampie-real/ensemble.mid": {
+    "bytes": 6960,
+    "sha256": "8faf43e1abe489349d1afa8f6be60051e1c9d439e643b14afeb8be816a00e1a2"
+  },
+  "estampie/works/la-quinte-estampie-real/ensemble.mp3": {
+    "bytes": 1626637,
+    "sha256": "f44937a48affa7a3350e44c7a95a38485c99117bc0e6c3342c7e1129c0754c56"
+  },
+  "estampie/works/la-quinte-estampie-real/guide.mp3": {
+    "bytes": 1568332,
+    "sha256": "5e74f81ed1596c6fed95eb3cc4dd7044b66ea36366c2505c162922985b9f57d3"
+  },
+  "estampie/works/la-quinte-estampie-real/melody.mid": {
+    "bytes": 2506,
+    "sha256": "abf8a135e228cdaabd7f86f3e78b5359bcdf001162a3d65a5945c4d83565faaa"
+  },
+  "estampie/works/la-quinte-estampie-real/score.json": {
+    "bytes": 5313,
+    "sha256": "722dbde188446067f4ab673f4b480a2b9974505f959a2ae1333ae129506157f5"
+  },
+  "estampie/works/la-quinte-estampie-real/score.musicxml": {
+    "bytes": 58723,
+    "sha256": "9ac991730cd625be971b08c079d23d972192bc74e9ad436ab979736409fdae92"
+  },
+  "estampie/works/la-quinte-estampie-real/source-audit.json": {
+    "bytes": 3389,
+    "sha256": "f8c4175bf8207f4b4a97a0180be2182f58b1067880166fdeec8d1ba4ab976bb1"
+  },
+  "estampie/works/la-quinte-estampie-real/work-context.json": {
+    "bytes": 1105,
+    "sha256": "54832fed7394fc659fa0368ba9b2d8c36959bcd2d9f85cb55325eeec79ebe9a1"
+  },
+  "estampie/works/la-seconde-estampie-royal/ensemble.mid": {
+    "bytes": 16139,
+    "sha256": "12373f9b6f43bc30d046cabd37f28061663b76154c8f09be20498d80a8ecefe8"
+  },
+  "estampie/works/la-seconde-estampie-royal/ensemble.mp3": {
+    "bytes": 3978598,
+    "sha256": "418e2975f7585bf4034ad394bfb9f03108912127d001f3309f3f0781757b6bc1"
+  },
+  "estampie/works/la-seconde-estampie-royal/guide.mp3": {
+    "bytes": 3917471,
+    "sha256": "edeec3093ec52073613598f78ce8c7922d0caaa2f8e37f2435052e01b8d42de1"
+  },
+  "estampie/works/la-seconde-estampie-royal/melody.mid": {
+    "bytes": 5702,
+    "sha256": "c487faaf4103c27e7f2e9e20ff85c786ea3ffe0692361f491bfb1cbe95f5bac7"
+  },
+  "estampie/works/la-seconde-estampie-royal/score.json": {
+    "bytes": 9775,
+    "sha256": "a16700bc3f866341bfe14c5c13738b125fd6bea4b7af72ea0c09ec6ebf75b74d"
+  },
+  "estampie/works/la-seconde-estampie-royal/score.musicxml": {
+    "bytes": 145181,
+    "sha256": "670cff576df05c4893c33e4d2959bb5151505180b5ba20d9ce2120bc994931b0"
+  },
+  "estampie/works/la-seconde-estampie-royal/source-audit.json": {
+    "bytes": 6226,
+    "sha256": "06bc9cf1f39d61ca46599c88914835ee6e9c1e2228fef835a9f1e961ab99bf97"
+  },
+  "estampie/works/la-seconde-estampie-royal/work-context.json": {
+    "bytes": 1133,
+    "sha256": "1374dd2a984b51ec6f2180d3995e28d052e7bd0101aef6f2e5d5ef3dafe4a437"
+  },
+  "estampie/works/la-septime-estampie-real/ensemble.mid": {
+    "bytes": 6592,
+    "sha256": "f92f9b13b04731f4e98aa03b9b004531b5d26e23c0593edb4800f93948a9ef3a"
+  },
+  "estampie/works/la-septime-estampie-real/ensemble.mp3": {
+    "bytes": 1513161,
+    "sha256": "87b93a4c593358d92e02517ba5259e5480418c28f8315ecc47ca42dfc25c2e8a"
+  },
+  "estampie/works/la-septime-estampie-real/guide.mp3": {
+    "bytes": 1456110,
+    "sha256": "2e5270bb491d42f7acf340320e5026756c32b4e09c5bb288d6d7ebd86d2ec07b"
+  },
+  "estampie/works/la-septime-estampie-real/melody.mid": {
+    "bytes": 2240,
+    "sha256": "954049aa9e829f17dcfe0098da49d25bd791c1ef92b6f30aa7aabbcfe6f43a88"
+  },
+  "estampie/works/la-septime-estampie-real/score.json": {
+    "bytes": 4251,
+    "sha256": "a72318998ae4b8b78a2770d740cb65b8f1de5aae06b6b280763e7da7d53eb4a2"
+  },
+  "estampie/works/la-septime-estampie-real/score.musicxml": {
+    "bytes": 50243,
+    "sha256": "5510ef0486b43c41d046ba1e5c060206f99d911f342fa71648a185f011dcd52d"
+  },
+  "estampie/works/la-septime-estampie-real/source-audit.json": {
+    "bytes": 2006,
+    "sha256": "27e039bbdc4c5ef55f0f53c3033404021ff8fa7bcd24b2ecc461f5e8a9cb42ea"
+  },
+  "estampie/works/la-septime-estampie-real/work-context.json": {
+    "bytes": 1119,
+    "sha256": "de2a4d77d152a11b9f16027db0517c0dbdb7002c869a0128fa81a0f7e9461d95"
+  },
+  "estampie/works/la-sexte-estampie-real/ensemble.mid": {
+    "bytes": 7064,
+    "sha256": "6666a8d6f97d81b91b267a0187ca577c33f4c212c0401b9fff0271d38e2f8d92"
+  },
+  "estampie/works/la-sexte-estampie-real/ensemble.mp3": {
+    "bytes": 1713782,
+    "sha256": "5ed29c7213e2c64940d917eb3327da57be740375e37f64bf89d76087d265b436"
+  },
+  "estampie/works/la-sexte-estampie-real/guide.mp3": {
+    "bytes": 1653596,
+    "sha256": "bcbbab74c7e2d273e11395bf255ce621f7e30c49bc4b00b4541c28e5661b6f4b"
+  },
+  "estampie/works/la-sexte-estampie-real/melody.mid": {
+    "bytes": 2785,
+    "sha256": "7db479fc23a980171e6a012c861d843ef51565bf469faf4e5a651044be3b3427"
+  },
+  "estampie/works/la-sexte-estampie-real/score.json": {
+    "bytes": 6792,
+    "sha256": "1cce20c8e13cd59971cbb2f226b58934bab2f3f05a0b76ee4a422ccc1e4de198"
+  },
+  "estampie/works/la-sexte-estampie-real/score.musicxml": {
+    "bytes": 60214,
+    "sha256": "3f957d530699648004e361e5b1ee77c19b242e6b51cb67bdf201f1cd6146342d"
+  },
+  "estampie/works/la-sexte-estampie-real/source-audit.json": {
+    "bytes": 4101,
+    "sha256": "ba88402620331fd37bfb5a2bab359d279a37b07d91fd9e05f9ff5759679f5204"
+  },
+  "estampie/works/la-sexte-estampie-real/work-context.json": {
+    "bytes": 1115,
+    "sha256": "4be7bc4036b10d1cc11da8c62b2e5b25309d1eb130ba04c4fc732264a6712b4c"
+  },
+  "estampie/works/la-tierche-estampie-roial/ensemble.mid": {
+    "bytes": 14186,
+    "sha256": "e043a580ecf2d5d997d2f189644e1af53135930c00bb83741d83ae769144cbf0"
+  },
+  "estampie/works/la-tierche-estampie-roial/ensemble.mp3": {
+    "bytes": 3722180,
+    "sha256": "5f3df5ac2143262e44b1a9f4ac5bb0155e72313747acc26cc033fc3d95c1db12"
+  },
+  "estampie/works/la-tierche-estampie-roial/guide.mp3": {
+    "bytes": 3659486,
+    "sha256": "8f4fc7958f74417999ce717d86d131f8ff50a23db30bcc27159c21888ff9495e"
+  },
+  "estampie/works/la-tierche-estampie-roial/melody.mid": {
+    "bytes": 5079,
+    "sha256": "f7cbfb70a9e151c08db078b590744a1e852e88d16e6eebbec3d07bc9839523fc"
+  },
+  "estampie/works/la-tierche-estampie-roial/score.json": {
+    "bytes": 9250,
+    "sha256": "8de13adcd70adf03d8f8534eb4d7f0bffea0e991b9dbeeb200e35b47bfabba51"
+  },
+  "estampie/works/la-tierche-estampie-roial/score.musicxml": {
+    "bytes": 118759,
+    "sha256": "ed5277024da56ff58e63ead418f63748e3defcddf978702d77a0afe58441d6b2"
+  },
+  "estampie/works/la-tierche-estampie-roial/source-audit.json": {
+    "bytes": 5923,
+    "sha256": "b23a8c187f3261013531ef5355dee8e58932e574f9a456edb676fd82fba9a889"
+  },
+  "estampie/works/la-tierche-estampie-roial/work-context.json": {
+    "bytes": 1133,
+    "sha256": "a578f6a6f7d84b2902f0cf5a5e55c8318d70287cb63f5c488a430a8c40376483"
+  },
+  "estampie/works/la-uitime-estampie-real/ensemble.mid": {
+    "bytes": 9290,
+    "sha256": "70d4b65bf0bf73401a810736ce50ee46dbc9069075b0149a05ce30a429df89a5"
+  },
+  "estampie/works/la-uitime-estampie-real/ensemble.mp3": {
+    "bytes": 2388995,
+    "sha256": "ea853b422a539af0aac5940164fed6f8ee1e012b6836304190f856031f2b8b5e"
+  },
+  "estampie/works/la-uitime-estampie-real/guide.mp3": {
+    "bytes": 2327241,
+    "sha256": "ed703abd5c0c3a63237fc4e6806d7ce98e74d6b9b659ec17a7a374b76ec35f18"
+  },
+  "estampie/works/la-uitime-estampie-real/melody.mid": {
+    "bytes": 3383,
+    "sha256": "22846b83d5fea0ad7b9a3e6bdd0b5b8c2dbf7760858c3196638b4ed53dc97f81"
+  },
+  "estampie/works/la-uitime-estampie-real/score.json": {
+    "bytes": 7692,
+    "sha256": "b03daf375ad40bb83c753a1d60f34d2234a67bf439ee0552eb877f5de8d33e07"
+  },
+  "estampie/works/la-uitime-estampie-real/score.musicxml": {
+    "bytes": 72167,
+    "sha256": "c91904eb42800050909f1ea2a287b6eccb6ed4a08ecd28c05beba9c3f46f8b03"
+  },
+  "estampie/works/la-uitime-estampie-real/source-audit.json": {
+    "bytes": 4649,
+    "sha256": "d8d7e0d273c3ca4bf53789d5b3ea116257398bdb676a35c88019a3e0cb574205"
+  },
+  "estampie/works/la-uitime-estampie-real/work-context.json": {
+    "bytes": 1117,
+    "sha256": "428f485e88b8129861b8b2499a979d466aaa9ddfaa3d23edafb7abbbd86da032"
+  },
+  "index.html": {
+    "bytes": 6887,
+    "sha256": "052f0ba79643a74a3c50046cb6bcc022c387aa355375b6593fc070e8499d4f7c"
+  },
+  "mortem/RIGHTS.md": {
+    "bytes": 2403,
+    "sha256": "e47ed39e97ceec60494d27961f6a0beb8540006285f38f7fb731bb85de4d9f37"
+  },
+  "mortem/catalog.json": {
+    "bytes": 34728,
+    "sha256": "cf3f27a18b2d3706e16e6ccbaf002cf1890fe224ceca6be4eb71fa190f95763e"
+  },
+  "mortem/index.html": {
+    "bytes": 40639,
+    "sha256": "6203a80c6d08e55bc15328c1e383a20c10e62931c330d22a5a49a47b4f4231e6"
+  },
+  "mortem/sources.json": {
+    "bytes": 12391,
+    "sha256": "5750f8897cc67945a109c84021a114f4a12184c5c70f125966c6161309742241"
+  },
+  "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus-ensemble.mid": {
+    "bytes": 5126,
+    "sha256": "24758bc3f207352fa111472997a76cac1ca364ea0cbce8b16ee61eebecf2c896"
+  },
+  "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus-melody.mid": {
+    "bytes": 1264,
+    "sha256": "61ce430e3caf24d624ae78728ad6446ecfe3ef642dbf4ef9cb6bac9456c75637"
+  },
+  "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus.json": {
+    "bytes": 10420,
+    "sha256": "0967fad6e276fa2fdddc27f4a5b862034dda7349074af7165efcfe39dbc5499e"
+  },
+  "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus.musicxml": {
+    "bytes": 34716,
+    "sha256": "d40767817363131a723ada89b3c2f5752d29e52efe6ad982b2f16ee7bd8b74dc"
+  },
+  "mortem/works/ad-mortem-festinamus/ensemble.mp3": {
+    "bytes": 1329572,
+    "sha256": "3a788123f61019f9062e3c24e89bfac2dd798677d1c1685cd4a32347276251dc"
+  },
+  "mortem/works/ad-mortem-festinamus/original-lyrics.txt": {
+    "bytes": 275,
+    "sha256": "d7c6e6998b0a809138d7853756966b7375e0466c49acd125823047a5116d8827"
+  },
+  "mortem/works/ad-mortem-festinamus/translation-tr.txt": {
+    "bytes": 400,
+    "sha256": "dd3c90aafd5257169bf04631062826c921fbb3777b9702424ec52bdad7497cb7"
+  },
+  "mortem/works/ad-mortem-festinamus/work-context.json": {
+    "bytes": 2268,
+    "sha256": "15870bc7327ee35d83139f4ce57034bc67a9e0a59eb9f98316f45647a9d396a9"
+  },
+  "mortem/works/cuncti-simus/cuncti-simus-ensemble.mid": {
+    "bytes": 4708,
+    "sha256": "0c9f646bcafbf94a22bf427a4a4ca10778bf9dc65dcfb5cdb21f2f8bcc842242"
+  },
+  "mortem/works/cuncti-simus/cuncti-simus-melody.mid": {
+    "bytes": 950,
+    "sha256": "bec64e4c4069c8f62c299edc889791dd20202b5ec13b582a1a69ebe7d28d472e"
+  },
+  "mortem/works/cuncti-simus/cuncti-simus.json": {
+    "bytes": 1403,
+    "sha256": "8f589e144ef1f64d9276b5b8e16f07b642358c168f93bc069178ae191d0c64f7"
+  },
+  "mortem/works/cuncti-simus/cuncti-simus.musicxml": {
+    "bytes": 14637,
+    "sha256": "197cd473a18f0d5bc6172324e867c388255d997759f34baf0103aa3b62b06181"
+  },
+  "mortem/works/cuncti-simus/ensemble.mp3": {
+    "bytes": 926241,
+    "sha256": "973cef79993d1e48d7d1261a93d217e1222c1e842b81f99d8386b6109a2e1b10"
+  },
+  "mortem/works/cuncti-simus/original-lyrics.txt": {
+    "bytes": 194,
+    "sha256": "52f3317db01a6d35856379f65144b4f1aa77dd30351f29d8dfb371d3c12877a4"
+  },
+  "mortem/works/cuncti-simus/translation-tr.txt": {
+    "bytes": 244,
+    "sha256": "a41cc1ee24c37178d9e652b05fcb7d264eeca180d0d1a6deee904d5757766661"
+  },
+  "mortem/works/cuncti-simus/work-context.json": {
+    "bytes": 1733,
+    "sha256": "68e30a241941c6ad015198ac1aa31a95cd9be5dac3b1e46cb46b8f5eaf49cc9b"
+  },
+  "mortem/works/imperayritz/ensemble.mp3": {
+    "bytes": 1473350,
+    "sha256": "442f956e3a5015f565e6e59889d3b2c7cfe6ad8167c5bdc8fba4bd5175264ede"
+  },
+  "mortem/works/imperayritz/imperayritz-ensemble.mid": {
+    "bytes": 3636,
+    "sha256": "9b78113d4bfb940d11d3718d071533bdd73c5911b5d74a84c683f03711b02e74"
+  },
+  "mortem/works/imperayritz/imperayritz-melody.mid": {
+    "bytes": 1791,
+    "sha256": "19e9363cd254ba370f5dc8c90c88506cadee2212e0a7f06c0bfa0ebbb8b65b13"
+  },
+  "mortem/works/imperayritz/imperayritz.json": {
+    "bytes": 2328,
+    "sha256": "d62485de669865b22890b0525e02cbb9465167945d380e9abe5b1f4e0219756b"
+  },
+  "mortem/works/imperayritz/imperayritz.musicxml": {
+    "bytes": 27527,
+    "sha256": "83f20178eb505af20e5d495a539fcead1dca835bdfa94b2ad58cbe0fb44a701b"
+  },
+  "mortem/works/imperayritz/original-lyrics.txt": {
+    "bytes": 272,
+    "sha256": "98a4c1885fcc7dc73cf68d45d407e37c2193d491233b439d086a31e3d1e64e7e"
+  },
+  "mortem/works/imperayritz/translation-tr.txt": {
+    "bytes": 343,
+    "sha256": "b2b409ece703167e976b8eff07b8b12cc5efaabb1b91d18e02d91c636b06fe69"
+  },
+  "mortem/works/imperayritz/work-context.json": {
+    "bytes": 2216,
+    "sha256": "9de93769f5cfd7568bae26c681d1dffb81ba65ab8fafba218243c3eca246f5bc"
+  },
+  "mortem/works/laudemus-virginem/ensemble.mp3": {
+    "bytes": 865637,
+    "sha256": "09def13769d68159a4348ef3547a80f7a816723dcf6f3823d6c8054581ee92e0"
+  },
+  "mortem/works/laudemus-virginem/laudemus-virginem-ensemble.mid": {
+    "bytes": 2280,
+    "sha256": "c2115a9657b379a3a5bba95fe8a59ff1660b60db7ca8e970a85db3124970944f"
+  },
+  "mortem/works/laudemus-virginem/laudemus-virginem-melody.mid": {
+    "bytes": 725,
+    "sha256": "67a9e6aed6c60a3713b5d4c5e4dc014f3aba79ec430b10acb7848e9d20fa2076"
+  },
+  "mortem/works/laudemus-virginem/laudemus-virginem.json": {
+    "bytes": 1138,
+    "sha256": "cdb5550010bca89a180aa7ef19cdd5cb69d3cc1eeb02d827b36500c2e88272df"
+  },
+  "mortem/works/laudemus-virginem/laudemus-virginem.musicxml": {
+    "bytes": 8878,
+    "sha256": "69be0aee55e1198f6029c38e1cac93347a38e7bbbd5f22ad2d59d3ace9926718"
+  },
+  "mortem/works/laudemus-virginem/original-lyrics.txt": {
+    "bytes": 113,
+    "sha256": "1e38f38f979efbfa6d013e49daebe36f8ecc4ed0258867b928d5b9ab8250c2b8"
+  },
+  "mortem/works/laudemus-virginem/translation-tr.txt": {
+    "bytes": 147,
+    "sha256": "52224ff4972df4314b491a7c73108904238fb9ea162c663d9632b95b1cf03ec7"
+  },
+  "mortem/works/laudemus-virginem/work-context.json": {
+    "bytes": 1523,
+    "sha256": "3c73185a31217decc224b964727a7004e8c6325ecf3decfaa2f1236b2e8d03e8"
+  },
+  "mortem/works/los-set-gotxs/ensemble.mp3": {
+    "bytes": 588112,
+    "sha256": "71bff607479a4a9788faf866575541a62518d6bd4b2fec830f874f778336d961"
+  },
+  "mortem/works/los-set-gotxs/los-set-gotxs-ensemble.mid": {
+    "bytes": 3908,
+    "sha256": "7540b5fd658917584a44d4b436c2c517c3af479ed52a57dd9e4390736b8583dd"
+  },
+  "mortem/works/los-set-gotxs/los-set-gotxs-melody.mid": {
+    "bytes": 850,
+    "sha256": "f6d63ed987e10dc79cd865d54485e977dd6801bd168ef26c36d24c9b91c94375"
+  },
+  "mortem/works/los-set-gotxs/los-set-gotxs.json": {
+    "bytes": 1666,
+    "sha256": "21569819b00d2c8b56911c4101286978b10472ab15ff2683740302eb7c500e27"
+  },
+  "mortem/works/los-set-gotxs/los-set-gotxs.musicxml": {
+    "bytes": 14363,
+    "sha256": "744a91aa911c8721ca3c365520ca097d8dd2077a714253e4ede15ca30529a44f"
+  },
+  "mortem/works/los-set-gotxs/original-lyrics.txt": {
+    "bytes": 147,
+    "sha256": "ff8fa81e97509b33cd209945800e4c37ea01adee6138496139b07e701e2d9e82"
+  },
+  "mortem/works/los-set-gotxs/translation-tr.txt": {
+    "bytes": 215,
+    "sha256": "84be69b73dc1a37a52d71ffaed4ef9a395eb51d284f39e2e3050174104940f3c"
+  },
+  "mortem/works/los-set-gotxs/work-context.json": {
+    "bytes": 1927,
+    "sha256": "ac5676295a115ce0f4254c652146ff451b8ea47f0cf27d87e331015e9fda008a"
+  },
+  "mortem/works/mariam-matrem/ensemble.mp3": {
+    "bytes": 1031985,
+    "sha256": "c626f1d70612ac28ecba09c2ae360ffc60534e942e90c8db9342a8308716ea1d"
+  },
+  "mortem/works/mariam-matrem/mariam-matrem-ensemble.mid": {
+    "bytes": 3453,
+    "sha256": "20e3952f1b4bbcd41ae0964a537efa84fccfa6bbe6cbeec31f6a3554c96917ae"
+  },
+  "mortem/works/mariam-matrem/mariam-matrem-melody.mid": {
+    "bytes": 1615,
+    "sha256": "20d69fe5bfc129d4ea44652f7878352bd5b42f03c4722a1ece440e36543d2199"
+  },
+  "mortem/works/mariam-matrem/mariam-matrem.json": {
+    "bytes": 2233,
+    "sha256": "68dc6be609d11865eb31e1040ecac948f5f904a3c52cca57eb5e2802f0e3fde0"
+  },
+  "mortem/works/mariam-matrem/mariam-matrem.musicxml": {
+    "bytes": 24915,
+    "sha256": "e9f93cda162aa3a0401290734a04ffe1bcafaca56be5fe407c54bcdca7849aa7"
+  },
+  "mortem/works/mariam-matrem/original-lyrics.txt": {
+    "bytes": 209,
+    "sha256": "d72813c38af6523f6db10749d91dc98e6b8e11c912c13943faeb0f496b0404a4"
+  },
+  "mortem/works/mariam-matrem/translation-tr.txt": {
+    "bytes": 294,
+    "sha256": "bdcf5e297c20dd9c58f12082b1c29df8816f6fc92fe8b496b658a72b4b084646"
+  },
+  "mortem/works/mariam-matrem/work-context.json": {
+    "bytes": 1801,
+    "sha256": "bd720a69bde89a613ff41281c56fa51d7d53e23d965029ea6e07324961ef6ac6"
+  },
+  "mortem/works/o-virgo-splendens/ensemble.mp3": {
+    "bytes": 1345454,
+    "sha256": "d80152011f2a2914cb3e3df9cb8ef113484a064e98ea30e70be7a9208bdec399"
+  },
+  "mortem/works/o-virgo-splendens/o-virgo-splendens-ensemble.mid": {
+    "bytes": 2469,
+    "sha256": "238b11d3cc71678a81fb6f659fc4cd77ad5a8006d994e9bae28e2bd1d9bb078c"
+  },
+  "mortem/works/o-virgo-splendens/o-virgo-splendens-melody.mid": {
+    "bytes": 2324,
+    "sha256": "12e4d6c584907c1c2747658f2a01083ba48c8b99b11b8c97fde8e29003b013ca"
+  },
+  "mortem/works/o-virgo-splendens/o-virgo-splendens.json": {
+    "bytes": 2656,
+    "sha256": "4448e6750b187fc41b2167e3e4309c9227c8ff8259955dc22749ab123cded751"
+  },
+  "mortem/works/o-virgo-splendens/o-virgo-splendens.musicxml": {
+    "bytes": 39050,
+    "sha256": "a1d309a04b9eb40c82b47e744c70c787a4cbc2b419ac1fab85da32c39d367fd2"
+  },
+  "mortem/works/o-virgo-splendens/original-lyrics.txt": {
+    "bytes": 238,
+    "sha256": "ca772b76409d32c2b8745b4984ec71cb387a904a5dd4ec75d8d80857ed5b5c16"
+  },
+  "mortem/works/o-virgo-splendens/translation-tr.txt": {
+    "bytes": 309,
+    "sha256": "f6c380c09d6ab27fcaebe829cba3c0f95744ccc123ce99903b06a15692bcb05c"
+  },
+  "mortem/works/o-virgo-splendens/work-context.json": {
+    "bytes": 2068,
+    "sha256": "7fb2e560b8b9d2ef557555180db6bde5e5ef23ce6225d457e6c5b9ab10d93285"
+  },
+  "mortem/works/polorum-regina/ensemble.mp3": {
+    "bytes": 737324,
+    "sha256": "16a30b2e2ec11ae4e9b0c7323d36875df201ca91f3c8f398fae11e496e843c0b"
+  },
+  "mortem/works/polorum-regina/original-lyrics.txt": {
+    "bytes": 186,
+    "sha256": "aa52eb59f3391d1c96f061b026918cfed3e6c8381eb8d7c20bec51c66d7b2f2f"
+  },
+  "mortem/works/polorum-regina/polorum-regina-ensemble.mid": {
+    "bytes": 3426,
+    "sha256": "f7bacf81197a85204b3e85f6f3dd0e7efcc879c7ddff1e248420400712b47450"
+  },
+  "mortem/works/polorum-regina/polorum-regina-melody.mid": {
+    "bytes": 1208,
+    "sha256": "aa47b009de861ebdd90c0c67ed7ce85c0ec212eca25f586555eb377f91d44fb1"
+  },
+  "mortem/works/polorum-regina/polorum-regina.json": {
+    "bytes": 1581,
+    "sha256": "f40ec9e50fa84330d7c7680535dceb344206665e93c77dfa237c62e6c96dbc6f"
+  },
+  "mortem/works/polorum-regina/polorum-regina.musicxml": {
+    "bytes": 20301,
+    "sha256": "49ce48a5426667ee51b098cbec3b5963485ff16bae55bffba13f669d81ac2946"
+  },
+  "mortem/works/polorum-regina/translation-tr.txt": {
+    "bytes": 306,
+    "sha256": "e5c556fc66bb97673ed83e77190881044e8fe6c8b340e34e19f615349a6bdda1"
+  },
+  "mortem/works/polorum-regina/work-context.json": {
+    "bytes": 1792,
+    "sha256": "8ed35a91e44e2eacc143b8f026e96fd6edf8ed0ba014f87d3905a5511d8ef1da"
+  },
+  "mortem/works/splendens-ceptigera/ensemble.mp3": {
+    "bytes": 588112,
+    "sha256": "bba75d3db773c7985d3abcbe05ce6cdc155124e55b07fe76baba24bfb738a5b2"
+  },
+  "mortem/works/splendens-ceptigera/original-lyrics.txt": {
+    "bytes": 116,
+    "sha256": "846ee242789e4f83ca019d1dd2b0c75db811ab94b17debae6f9cd9731ca926c3"
+  },
+  "mortem/works/splendens-ceptigera/splendens-ceptigera-ensemble.mid": {
+    "bytes": 2316,
+    "sha256": "9c8fce135650eb8363006ef31ed3f16c84be59040f0064ba49ce6895b8e155d7"
+  },
+  "mortem/works/splendens-ceptigera/splendens-ceptigera-melody.mid": {
+    "bytes": 745,
+    "sha256": "e8ef6b3ffa3316491199f102db3b7a2fee3ccd6dacfca208f3804f640e126f53"
+  },
+  "mortem/works/splendens-ceptigera/splendens-ceptigera.json": {
+    "bytes": 1147,
+    "sha256": "617b419067a0b5bd82cbdde530dc4b078f61a59fe32f26f57928077ce98574f5"
+  },
+  "mortem/works/splendens-ceptigera/splendens-ceptigera.musicxml": {
+    "bytes": 9238,
+    "sha256": "b741e7741dab50bd19ff4f0b1498c55eab6723787fad915044792966d9287ef6"
+  },
+  "mortem/works/splendens-ceptigera/translation-tr.txt": {
+    "bytes": 172,
+    "sha256": "1895af4688585b5d1ceb1444825292ffb067dc63b38a8316f26f8b2b1749a0cf"
+  },
+  "mortem/works/splendens-ceptigera/work-context.json": {
+    "bytes": 1559,
+    "sha256": "104483296629b88412b1105cb8c0745b8dd52115f8e6dbfae93b104adbcd6430"
+  },
+  "mortem/works/stella-splendens/ensemble.mp3": {
+    "bytes": 865637,
+    "sha256": "7673d48b573d024fa9110902a4fb0595a08ef59f56d3d2b7d7a7e8324b2b4a08"
+  },
+  "mortem/works/stella-splendens/original-lyrics.txt": {
+    "bytes": 309,
+    "sha256": "c19e1f096ef47e899e35f3153dd117f222d0b792fab6280169b0a08a38b96065"
+  },
+  "mortem/works/stella-splendens/stella-splendens-ensemble.mid": {
+    "bytes": 4122,
+    "sha256": "d9dff3c9efa4e21f48ac13df226e80937fd813e435ff802e7f59a6081d818367"
+  },
+  "mortem/works/stella-splendens/stella-splendens-melody.mid": {
+    "bytes": 1458,
+    "sha256": "a9f0bb4baefccd95d31229713cc2faec57dd3c11ee104692351c281d297d0b15"
+  },
+  "mortem/works/stella-splendens/stella-splendens.json": {
+    "bytes": 1785,
+    "sha256": "2e52d25ea8cf837f888a25ba654802408e16fbe6798ed7bbcd27ffd2628840b9"
+  },
+  "mortem/works/stella-splendens/stella-splendens.musicxml": {
+    "bytes": 25541,
+    "sha256": "56c9fbc9a1dcae728208942ab3ee6a1f90674288ac95bfa1527c519db32d2c27"
+  },
+  "mortem/works/stella-splendens/translation-tr.txt": {
+    "bytes": 398,
+    "sha256": "f44f7cf36cb5dbc3cbfd514622a5ceabe70e675213965bcb2bbe50d94db37d3a"
+  },
+  "mortem/works/stella-splendens/work-context.json": {
+    "bytes": 2514,
+    "sha256": "70035c49cd933c81e4c6434724860161c36496bcd958d6919436adec9da6ff3e"
+  },
+  "rosa/RIGHTS.md": {
+    "bytes": 2648,
+    "sha256": "2a623152d989040a5cc54d118bae086e4491fa9b1010816a01aced6d22753935"
+  },
+  "rosa/catalog.json": {
+    "bytes": 53197,
+    "sha256": "f1a1c425ddf17a2e4c170e0e76fda6e8ee86980ac4cdc8febd7e61b3f0845d71"
+  },
+  "rosa/index.html": {
+    "bytes": 61191,
+    "sha256": "e5103bedbfcca4dcd3a9d9752b02becba44b223be97f7c570e28cdb63861f570"
+  },
+  "rosa/sources.json": {
+    "bytes": 13334,
+    "sha256": "d2b6a7d4be8b80634aa78b22a32d320c66f8caefa57cf6ccbfd668f5ada27178"
+  },
+  "rosa/suno-state.json": {
+    "bytes": 12357,
+    "sha256": "49e6046831df7f1da8a5c597b90113ae16b70a8fd9d6508047a20afbea6e314b"
+  },
+  "rosa/works/csm-007/guide.mp3": {
+    "bytes": 1354232,
+    "sha256": "f4acbd594e8306539d67082d01caaaa7999e3eb967d100b3902b375a47189ee8"
+  },
+  "rosa/works/csm-007/lyrics.txt": {
+    "bytes": 532,
+    "sha256": "420ca2c254cebc62ebfd6d25bb7969a485f442e6484e8ff18b7fc19c2c8faedf"
+  },
+  "rosa/works/csm-007/melody.mid": {
+    "bytes": 2544,
+    "sha256": "845e5407237805df428bb25df0eb16bf184e74601acc4b71703f210e4e289362"
+  },
+  "rosa/works/csm-007/original-lyrics.txt": {
+    "bytes": 532,
+    "sha256": "420ca2c254cebc62ebfd6d25bb7969a485f442e6484e8ff18b7fc19c2c8faedf"
+  },
+  "rosa/works/csm-007/score.json": {
+    "bytes": 1950,
+    "sha256": "fdab174a437ac17fc123ffcf16e42b148035c8ed2e47fb9f9828e58cf72fc9a2"
+  },
+  "rosa/works/csm-007/score.musicxml": {
+    "bytes": 42621,
+    "sha256": "2d9f251417e419ed734fd04fc797fe599fe35b3a9e80bc7e74ea0a2937ae616c"
+  },
+  "rosa/works/csm-007/source-audit.json": {
+    "bytes": 1331,
+    "sha256": "d280fe1ffe45ef7b398d9d43ea5171f3d983457560ca8c909a19a055d2af37c9"
+  },
+  "rosa/works/csm-007/suno-package.json": {
+    "bytes": 2414,
+    "sha256": "a35da1f96fbe4a716a129a05388adfaf8cc3dd91596d6cb542f1bbdf94efcb7f"
+  },
+  "rosa/works/csm-007/translation-tr.txt": {
+    "bytes": 589,
+    "sha256": "e3d57a9c016ca0f58faaefcd692e913195d72f394e65bb93618d3cd8db6d3a23"
+  },
+  "rosa/works/csm-007/work-context.json": {
+    "bytes": 3128,
+    "sha256": "c98307b8fd738b2da4a551ce916bfb339059d08f696818f6acc399a0a07f1eca"
+  },
+  "rosa/works/csm-023/guide.mp3": {
+    "bytes": 766164,
+    "sha256": "5b55a4534e5da600926cd97810ffcdaf584886d0610b62ab4b47bd96ecd6d69e"
+  },
+  "rosa/works/csm-023/lyrics.txt": {
+    "bytes": 351,
+    "sha256": "9c1637c12155bdb430d961dcf378986f6f531969cdd0124b0018d8ee4aeb3148"
+  },
+  "rosa/works/csm-023/melody.mid": {
+    "bytes": 1671,
+    "sha256": "8d701d029e6f0b36f3f58bdae3621aedd779a564da30c18b12791a4585894335"
+  },
+  "rosa/works/csm-023/original-lyrics.txt": {
+    "bytes": 351,
+    "sha256": "9c1637c12155bdb430d961dcf378986f6f531969cdd0124b0018d8ee4aeb3148"
+  },
+  "rosa/works/csm-023/score.json": {
+    "bytes": 1587,
+    "sha256": "d844931a86bd7ffa20e0ee45f75509e001f725f5c366cffcd8ee09f290a44506"
+  },
+  "rosa/works/csm-023/score.musicxml": {
+    "bytes": 25244,
+    "sha256": "bc20a794af3cafa11caf87a734eef5f26a16dc4c8a5fdcb4a933dc1b5f1fb016"
+  },
+  "rosa/works/csm-023/source-audit.json": {
+    "bytes": 1294,
+    "sha256": "6b5ca00e49812b90bd65608266f2c6980c468ec8df1296fdd13b7f19ea90d83a"
+  },
+  "rosa/works/csm-023/suno-package.json": {
+    "bytes": 2241,
+    "sha256": "89d20dc1416b8a251829b4444c3f56e60ee6c5f5b107d1abaf870156a11375f7"
+  },
+  "rosa/works/csm-023/translation-tr.txt": {
+    "bytes": 443,
+    "sha256": "dc053c5c109f7ab5a73cbfa3d934f0b6e80eea5a44875daab580a31d4647860c"
+  },
+  "rosa/works/csm-023/work-context.json": {
+    "bytes": 2810,
+    "sha256": "badd45a7eb02ec893c2b970ed498844e40c23bc5e9539e55bcfad063547f0d99"
+  },
+  "rosa/works/csm-024/guide.mp3": {
+    "bytes": 592188,
+    "sha256": "565a305b0f467ccd029d8351e96fbf8061d24c5a2f989f49a70566c05f7e1108"
+  },
+  "rosa/works/csm-024/lyrics.txt": {
+    "bytes": 214,
+    "sha256": "b37ed7e074d213ddb9ee91e81b7656daed5b80571f74af7c5af6d30c2f400e71"
+  },
+  "rosa/works/csm-024/melody.mid": {
+    "bytes": 1414,
+    "sha256": "2f54d0a4bd905348171b4528ab6a10e0f6393a09d9588f7b78f0455bb9cb25e7"
+  },
+  "rosa/works/csm-024/original-lyrics.txt": {
+    "bytes": 214,
+    "sha256": "b37ed7e074d213ddb9ee91e81b7656daed5b80571f74af7c5af6d30c2f400e71"
+  },
+  "rosa/works/csm-024/score.json": {
+    "bytes": 1484,
+    "sha256": "5c38fb5b0ac795ca644ed8aa4136f5b118ec5163c16499eabfe1b57deb74d823"
+  },
+  "rosa/works/csm-024/score.musicxml": {
+    "bytes": 20032,
+    "sha256": "6c3acd2c38214edf38db8aa9486c5849883aaa9c15c9a866aa81a1a98d1a8d47"
+  },
+  "rosa/works/csm-024/source-audit.json": {
+    "bytes": 1227,
+    "sha256": "4344227623ef500ffc4f54732810a33cc263587aba4883d852693ad36a4c948a"
+  },
+  "rosa/works/csm-024/suno-package.json": {
+    "bytes": 2151,
+    "sha256": "115feffbcb0f51cebf6f5c9d780d3e2b567968b16b01abed89a6022a695630fd"
+  },
+  "rosa/works/csm-024/translation-tr.txt": {
+    "bytes": 287,
+    "sha256": "047f3b22fbd96555c1342fc1725c8694c94ed733c7f452a44e0cec552788648e"
+  },
+  "rosa/works/csm-024/work-context.json": {
+    "bytes": 2521,
+    "sha256": "116a950a737eace2be654fac26e877f0884ad32b7ee79c81e051435fe444d7e6"
+  },
+  "rosa/works/csm-026/guide.mp3": {
+    "bytes": 814125,
+    "sha256": "e58286fe6b9c3588988339c1b572ceb9a2cd63270d9b84cf034ba07a2383269e"
+  },
+  "rosa/works/csm-026/lyrics.txt": {
+    "bytes": 336,
+    "sha256": "808dc9eefebc341ca6f65b0e22dcfd372996f2c39bcc66df7bf5665fbb9150ae"
+  },
+  "rosa/works/csm-026/melody.mid": {
+    "bytes": 1735,
+    "sha256": "0f98322d2390b8d941021061fc79e606858aa873617a35ab90416503c9a1b9ba"
+  },
+  "rosa/works/csm-026/original-lyrics.txt": {
+    "bytes": 336,
+    "sha256": "808dc9eefebc341ca6f65b0e22dcfd372996f2c39bcc66df7bf5665fbb9150ae"
+  },
+  "rosa/works/csm-026/score.json": {
+    "bytes": 1601,
+    "sha256": "ca50c97d44aa03aafe0cc902f3eab4ce4ce553b3cdb58a0e0259d450f2ba5e8c"
+  },
+  "rosa/works/csm-026/score.musicxml": {
+    "bytes": 26336,
+    "sha256": "54c1d82a126fdf6b88169fcc5cdc5e4694978298df562f77ec8c033ed365b782"
+  },
+  "rosa/works/csm-026/source-audit.json": {
+    "bytes": 1285,
+    "sha256": "91ad2188949d338615e333b41f39dd296082f967cef73cfc59d05ac628df4a79"
+  },
+  "rosa/works/csm-026/suno-package.json": {
+    "bytes": 2260,
+    "sha256": "0a14bf66312b8896224f82e5e65a9d9b0ef76e9fbaa52fca12748a10cfa2bbe2"
+  },
+  "rosa/works/csm-026/translation-tr.txt": {
+    "bytes": 447,
+    "sha256": "783316bd651324854a299de3b6c62eb5ec71df599a091725533f971ccdd15880"
+  },
+  "rosa/works/csm-026/work-context.json": {
+    "bytes": 2786,
+    "sha256": "1eb76f32827ea92a549cf95ede60ea84a158ab8f9bfb3d7df6fdb92e3fac9b3a"
+  },
+  "rosa/works/csm-029/guide.mp3": {
+    "bytes": 820080,
+    "sha256": "90ef575533e9f20944dceefe51d01e4a1fcd1b9902a3ef23b1adf12883f212fc"
+  },
+  "rosa/works/csm-029/lyrics.txt": {
+    "bytes": 331,
+    "sha256": "928789f0cd6fd5c0e231d83b56f988658e9c751498d1eadd7eb3e98365ad5dd1"
+  },
+  "rosa/works/csm-029/melody.mid": {
+    "bytes": 1749,
+    "sha256": "ac35b9381bbd84a307241c3c0b17202d49ba19d88baa17c3574d1d5e0983e68a"
+  },
+  "rosa/works/csm-029/original-lyrics.txt": {
+    "bytes": 331,
+    "sha256": "928789f0cd6fd5c0e231d83b56f988658e9c751498d1eadd7eb3e98365ad5dd1"
+  },
+  "rosa/works/csm-029/score.json": {
+    "bytes": 1587,
+    "sha256": "7c8b6d0c8193dee2d493baf6cad18844c573bce3faa3a500b433d3cd7642b0e3"
+  },
+  "rosa/works/csm-029/score.musicxml": {
+    "bytes": 26377,
+    "sha256": "ca878a7416433be429f881db55267aaa2e04665b152bb70c596a6e7304fb3213"
+  },
+  "rosa/works/csm-029/source-audit.json": {
+    "bytes": 1294,
+    "sha256": "330847e6c533fc8d5ddad541b236e3e24b62fe48dc6fee920e7e22195db074a8"
+  },
+  "rosa/works/csm-029/suno-package.json": {
+    "bytes": 2275,
+    "sha256": "ef8d9ab688945dc2a2ee751e84017929c993da14d4f1dbf5c00c24df875acc82"
+  },
+  "rosa/works/csm-029/translation-tr.txt": {
+    "bytes": 381,
+    "sha256": "3b50c2dfd16b2153b09eef8d390d2513399f57404c7c7db0ab3b0514a1b5e935"
+  },
+  "rosa/works/csm-029/work-context.json": {
+    "bytes": 2730,
+    "sha256": "8a09201df0bd316626dbbf8e2cc686bffca44f54632a794a7c10b32382141902"
+  },
+  "rosa/works/csm-032/guide.mp3": {
+    "bytes": 706291,
+    "sha256": "9aa3204c98f6b09084fbc689f0505277b44d327a819e032446480566933f10bb"
+  },
+  "rosa/works/csm-032/lyrics.txt": {
+    "bytes": 327,
+    "sha256": "6dd5ce7a03d607c6beb2a98526cf9c798588dac8ba042df7de6e19614074646c"
+  },
+  "rosa/works/csm-032/melody.mid": {
+    "bytes": 1571,
+    "sha256": "ee24ed1fc8bbb95c193e80abb0a9f94bc531386b87eccf4382010e50791a7165"
+  },
+  "rosa/works/csm-032/original-lyrics.txt": {
+    "bytes": 327,
+    "sha256": "6dd5ce7a03d607c6beb2a98526cf9c798588dac8ba042df7de6e19614074646c"
+  },
+  "rosa/works/csm-032/score.json": {
+    "bytes": 1522,
+    "sha256": "fdb2bd80c4d12068a5f565f4f282e3348c2582919112c63e542a7811dd9ab26b"
+  },
+  "rosa/works/csm-032/score.musicxml": {
+    "bytes": 23082,
+    "sha256": "c9fa885b7f4bafb5c1112bc2b904bf2cabe328796853c6776fc8b8085a14a8bd"
+  },
+  "rosa/works/csm-032/source-audit.json": {
+    "bytes": 1207,
+    "sha256": "e927c0b1800d5a4b6b0268b076968d806d5e4509910eeac02dbc4370e5d133c5"
+  },
+  "rosa/works/csm-032/suno-package.json": {
+    "bytes": 2248,
+    "sha256": "344a5e62f7e8f1999deabc87ec80c911258c232d9e7bef072db330704ac735a3"
+  },
+  "rosa/works/csm-032/translation-tr.txt": {
+    "bytes": 418,
+    "sha256": "9a5dc3af0fdcc351bd193b12b82cd36996a1c2c05ee218a31f73aa21eb6ce89d"
+  },
+  "rosa/works/csm-032/work-context.json": {
+    "bytes": 2754,
+    "sha256": "fd89627e854241dc7c7a1c1f35aa1241e0bcf6a09d9748435f399b3b471e8835"
+  },
+  "rosa/works/csm-035/guide.mp3": {
+    "bytes": 1162076,
+    "sha256": "f0efd22963ce2b603da7ef46a77f7acab9242e63df6dd9f32cddc7b00348f234"
+  },
+  "rosa/works/csm-035/lyrics.txt": {
+    "bytes": 409,
+    "sha256": "37bb7368b24a50d5c4fe3651566ee83317d57c8731ca33f4c180c2c6b0616837"
+  },
+  "rosa/works/csm-035/melody.mid": {
+    "bytes": 2259,
+    "sha256": "d626c2d66bddfe6caf1c278f5379685e59dd0c6bd2784fa1677fb76e9229eb4a"
+  },
+  "rosa/works/csm-035/original-lyrics.txt": {
+    "bytes": 409,
+    "sha256": "37bb7368b24a50d5c4fe3651566ee83317d57c8731ca33f4c180c2c6b0616837"
+  },
+  "rosa/works/csm-035/score.json": {
+    "bytes": 1841,
+    "sha256": "6a02f2e8227beb94a0e23d72fc013671bbfa1e9e59de2d97e4c399986ca1582f"
+  },
+  "rosa/works/csm-035/score.musicxml": {
+    "bytes": 37050,
+    "sha256": "5b7be9d434e97ad166592bec2015314865bf01d4690c758d05ddd7016aa81ab3"
+  },
+  "rosa/works/csm-035/source-audit.json": {
+    "bytes": 1304,
+    "sha256": "47ed20e10adee3dd6af110cf1b748abf221ff5e91553148a34a66f052b6dfb5d"
+  },
+  "rosa/works/csm-035/suno-package.json": {
+    "bytes": 2336,
+    "sha256": "fdf661b0c5672b821fee63157659ca94d929791c305cb9064328b7fb27cb815d"
+  },
+  "rosa/works/csm-035/translation-tr.txt": {
+    "bytes": 500,
+    "sha256": "7638ea71fabf38d0638510264837e989051a0c8f71325b4c60259e2002c239b8"
+  },
+  "rosa/works/csm-035/work-context.json": {
+    "bytes": 2918,
+    "sha256": "821d9ca42d9a5cce4499c0e3e427c423bf4d9853ee2bb8a69527354b1d647d69"
+  },
+  "rosa/works/csm-042/original-lyrics.txt": {
+    "bytes": 380,
+    "sha256": "44ae82588c252d5a2d3fd46863c6ae299b7f029e60cb80cad1e036ef75dabe8f"
+  },
+  "rosa/works/csm-042/translation-tr.txt": {
+    "bytes": 471,
+    "sha256": "f6a662acd2158faf4f36abd419fc86877279259160cf11ed9a25acf736988883"
+  },
+  "rosa/works/csm-042/work-context.json": {
+    "bytes": 2860,
+    "sha256": "1a85578fd95ddbc715d5fa93accf0b7be1377613ccd2877c869a79da315a9976"
+  },
+  "rosa/works/csm-043/guide.mp3": {
+    "bytes": 982144,
+    "sha256": "d23561d1b1ba84c7dc37cff496e5689f3fe57ce0c0418e9eb9898cdf95d6ffe7"
+  },
+  "rosa/works/csm-043/lyrics.txt": {
+    "bytes": 388,
+    "sha256": "2c37b519acbe8fb0908820cce44cf276a374d6dce1cb65639ecd16372c485e4d"
+  },
+  "rosa/works/csm-043/melody.mid": {
+    "bytes": 1991,
+    "sha256": "d3c999b44d6ef623665a1a1a02afb68e1dce55f9788156dd34b36f7c3d357b9f"
+  },
+  "rosa/works/csm-043/original-lyrics.txt": {
+    "bytes": 385,
+    "sha256": "b43052535a137332ca0abd36602ff8d1657cde45b55faf6416a190deeae1c714"
+  },
+  "rosa/works/csm-043/score.json": {
+    "bytes": 1716,
+    "sha256": "7e16866374065623c6a7e7988a8ee8008df81287218be7c25da95442f3f08dd2"
+  },
+  "rosa/works/csm-043/score.musicxml": {
+    "bytes": 31520,
+    "sha256": "8225a0315576476489f839294abebdf950c2088479f34426cd064c46f4180faa"
+  },
+  "rosa/works/csm-043/source-audit.json": {
+    "bytes": 1293,
+    "sha256": "a4ac6ede990b7c45853a61af98db6ef5428a0ee036a38dc0d8121596b48fa249"
+  },
+  "rosa/works/csm-043/suno-package.json": {
+    "bytes": 2315,
+    "sha256": "92796084788194146c0c181d50721d3a7aa3fe88c49925566ee974e7684806a6"
+  },
+  "rosa/works/csm-043/translation-tr.txt": {
+    "bytes": 350,
+    "sha256": "4ead3493b675e7ffb24dbf96bd4f6c9387c0b6feed09e7eb34945e5ce87814ae"
+  },
+  "rosa/works/csm-043/work-context.json": {
+    "bytes": 2743,
+    "sha256": "c08f5abbc75efe9d8b40e3defbe195e9758cf2f830d053f308d4a77b4f422880"
+  },
+  "rosa/works/csm-047/guide.mp3": {
+    "bytes": 1048286,
+    "sha256": "58b45e3868c8d43bed10f5c0ed3a681f6b9912cea65c871282c9b97965341cca"
+  },
+  "rosa/works/csm-047/lyrics.txt": {
+    "bytes": 333,
+    "sha256": "86966a60c5a77d4027fa44c16b69c5b56f88f9cb33d1daeeca0f5793c894e2d8"
+  },
+  "rosa/works/csm-047/melody.mid": {
+    "bytes": 2087,
+    "sha256": "e43f7726409d5b81e749962960fea1bb00a49a125a597ae26819ada57b68dc84"
+  },
+  "rosa/works/csm-047/original-lyrics.txt": {
+    "bytes": 330,
+    "sha256": "37decb739fdc28d56342266dfa1c19eeb89e3d526918b9aa43ee2355815409b8"
+  },
+  "rosa/works/csm-047/score.json": {
+    "bytes": 1743,
+    "sha256": "9b14dbc1e4d94ac7e886cbcbc6eecf11bbe9ddfd7fc5107367b32302a1ad3cb3"
+  },
+  "rosa/works/csm-047/score.musicxml": {
+    "bytes": 33061,
+    "sha256": "8ea5cb9c65553b0593dc84c888163f04c3ccf6df01a8867908904b3d1308f360"
+  },
+  "rosa/works/csm-047/source-audit.json": {
+    "bytes": 1280,
+    "sha256": "0d482f6c9427a9eb19cfc38cb660ab289059bcb0532aa182269f0a3ca9eed61e"
+  },
+  "rosa/works/csm-047/suno-package.json": {
+    "bytes": 2261,
+    "sha256": "605a86417a44310c1f6a9ab7b8f1e52bd010b0fccc7dffa1a706cada7b65bfde"
+  },
+  "rosa/works/csm-047/translation-tr.txt": {
+    "bytes": 403,
+    "sha256": "13b9723d321b417fc8a8f577327b5477deae0735ab34acdb137f2b8156834169"
+  },
+  "rosa/works/csm-047/work-context.json": {
+    "bytes": 2741,
+    "sha256": "d81c6836ac187bf9c1fbfe8f3ed248ad82dccd0195b653b717d920613e846f6e"
+  },
+  "rosa/works/csm-050/guide.mp3": {
+    "bytes": 964276,
+    "sha256": "9c48681ddc58bdb17ec2c375e62ea9ad96e9dd508aa6c555b01d0513843ffe4e"
+  },
+  "rosa/works/csm-050/lyrics.txt": {
+    "bytes": 324,
+    "sha256": "307ba4b53584999ec709781ae4ac92c4a5fdcbee66cf36cae352d4f95a879858"
+  },
+  "rosa/works/csm-050/melody.mid": {
+    "bytes": 1961,
+    "sha256": "a096f26743af6d4783320c2864e2ac972630250eddcb13f8dc40ac8303e42445"
+  },
+  "rosa/works/csm-050/original-lyrics.txt": {
+    "bytes": 324,
+    "sha256": "307ba4b53584999ec709781ae4ac92c4a5fdcbee66cf36cae352d4f95a879858"
+  },
+  "rosa/works/csm-050/score.json": {
+    "bytes": 1693,
+    "sha256": "3a330ae9be710f56f7ab35abee5ee1e82bee3968d01b23ecd7fb2ecc9db321e7"
+  },
+  "rosa/works/csm-050/score.musicxml": {
+    "bytes": 30597,
+    "sha256": "f22de04f76bacb59f57977e19de6ab0584f5303e7343d3fc6d81494a6e551004"
+  },
+  "rosa/works/csm-050/source-audit.json": {
+    "bytes": 1205,
+    "sha256": "7eac9ccd37dfb52c0c81a5199a5f184b2cc8bdbcefc18f1b2d9a60aefb1a4979"
+  },
+  "rosa/works/csm-050/suno-package.json": {
+    "bytes": 2202,
+    "sha256": "a49b82f07aa5e7bfc29b3c0ce1298ec3c479532a89a24156a37f16f18b4b2048"
+  },
+  "rosa/works/csm-050/translation-tr.txt": {
+    "bytes": 423,
+    "sha256": "d425b70630e3d2ebe42dec11d17485a235a0bcaa20075569aad44bc713bc5585"
+  },
+  "rosa/works/csm-050/work-context.json": {
+    "bytes": 2750,
+    "sha256": "0f0c6644612f0d8e49bfa6504787a54d7dadef19a6ea54a65917fb76db9764d0"
+  },
+  "suno-catalog.json": {
+    "bytes": 15019,
+    "sha256": "f8044ee9454d9caca3f2a3a94028530b5a93a17c88e05dbc456df16b9b59510a"
+  },
+  "trecento/RIGHTS.md": {
+    "bytes": 2562,
+    "sha256": "149cd563d28e9b550bbbe9460c9b40c40fc8e3e445632444d9c355bc4f8d342a"
+  },
+  "trecento/catalog.json": {
+    "bytes": 26910,
+    "sha256": "e864e420437ab96a1b52440c1a1b04d67bce0fc5161f47f84a1209b2db5c6ac5"
+  },
+  "trecento/index.html": {
+    "bytes": 28295,
+    "sha256": "4e3ba0d1c6c3289fbe8c7186e2e50b10a14a17a1a04840911ade31ea472e1ed1"
+  },
+  "trecento/sources.json": {
+    "bytes": 8159,
+    "sha256": "9e4dfa40da635adedce341794e1e2774569a8b3e8886f7dd193fa118f8757174"
+  },
+  "trecento/works/ghaetta/ensemble.mp3": {
+    "bytes": 564706,
+    "sha256": "41a2319a2271ad914529e47e3d6a02b0caefdc92e8ff6fc33f68da4773a5d2f6"
+  },
+  "trecento/works/ghaetta/ghaetta-ensemble.mid": {
+    "bytes": 3000,
+    "sha256": "52afda57a2433c35eedb70a8e10393b83eb0a005bb5d52445378cf32e9e705bd"
+  },
+  "trecento/works/ghaetta/ghaetta-melody.mid": {
+    "bytes": 1232,
+    "sha256": "10da4551dc1d4a6f78e9b3bc63ba68049c89c5387e1fec9cd47a00ee45ae83fd"
+  },
+  "trecento/works/ghaetta/ghaetta.json": {
+    "bytes": 2745,
+    "sha256": "1f68b3771bd1f806856f887b69cc068bd93ae392ab292437c4158d945b944f2a"
+  },
+  "trecento/works/ghaetta/ghaetta.musicxml": {
+    "bytes": 26080,
+    "sha256": "20b147e3a5d71d7312589d894b68dfd583c8953e683897189fbdb72109017af2"
+  },
+  "trecento/works/ghaetta/work-context.json": {
+    "bytes": 1274,
+    "sha256": "0a5e53342321cd911ed9393f43e991755b325abe98328175d5fcb63c30f62241"
+  },
+  "trecento/works/la-manfredina/ensemble.mp3": {
+    "bytes": 865637,
+    "sha256": "21fa134f3a997f8573eaa93d4a22b9c50de524c1410cc20a84cf938b8d41c362"
+  },
+  "trecento/works/la-manfredina/la-manfredina-ensemble.mid": {
+    "bytes": 2532,
+    "sha256": "6e1558b304eb2d00bca63cee542fc89361ffd4f2f44c0372aecf3c0762e35141"
+  },
+  "trecento/works/la-manfredina/la-manfredina-melody.mid": {
+    "bytes": 1004,
+    "sha256": "cedeaa5adac5944c2f599a4a762106882e9ff3cc1d2f58d712220e97f62ae141"
+  },
+  "trecento/works/la-manfredina/la-manfredina.json": {
+    "bytes": 2567,
+    "sha256": "c3cceeb496762fb23cb21f7534e8295ff30144312ce0bbe63ff4bd0f376c8762"
+  },
+  "trecento/works/la-manfredina/la-manfredina.musicxml": {
+    "bytes": 13032,
+    "sha256": "32793ab8706b7e19236e7dcda14035f10906e8db463459d0c728e3cb19178a81"
+  },
+  "trecento/works/la-manfredina/work-context.json": {
+    "bytes": 1097,
+    "sha256": "7daf74172ad870492033c481e4ab65ea45dc01f84da8424b4f406a3c875d7397"
+  },
+  "trecento/works/la-rotta/ensemble.mp3": {
+    "bytes": 449350,
+    "sha256": "b4445ffd63bcb9e254ead4890b4b8f6d182d9eacb5b30083afad39bc6d1325fc"
+  },
+  "trecento/works/la-rotta/la-rotta-ensemble.mid": {
+    "bytes": 2892,
+    "sha256": "a1332dd3e67177a655c46fc6d7cc894d8394fc0c8ac5077081cdbfab7c121583"
+  },
+  "trecento/works/la-rotta/la-rotta-melody.mid": {
+    "bytes": 1203,
+    "sha256": "42139b2940e272293390bd625ecdbe78078fd8c32bf53505df1e3e86f69c83a0"
+  },
+  "trecento/works/la-rotta/la-rotta.json": {
+    "bytes": 2728,
+    "sha256": "35e44d482f440c64d327905aa13b0f0e134610d4e3ab94811c290284bdd7b4a0"
+  },
+  "trecento/works/la-rotta/la-rotta.musicxml": {
+    "bytes": 16541,
+    "sha256": "3f8b2c3fa8fe826987007f658ab0b8decc52fe47b2b3035ecb4e036578cbcc81"
+  },
+  "trecento/works/la-rotta/work-context.json": {
+    "bytes": 1111,
+    "sha256": "6e028efd14649381847fef58749536b22e1e54ce4de401f810f77450b4c2fb51"
+  },
+  "trecento/works/lamento-di-tristano/ensemble.mp3": {
+    "bytes": 865637,
+    "sha256": "079eea9939fa6c1b5f119f78d5d48dd79d587c03279a0f977e7a664a04230a20"
+  },
+  "trecento/works/lamento-di-tristano/lamento-di-tristano-ensemble.mid": {
+    "bytes": 2617,
+    "sha256": "a158f93d80ea4c3e4135426e07c0755a5c8523f2bcfed58f3ddc16706a5fb187"
+  },
+  "trecento/works/lamento-di-tristano/lamento-di-tristano-melody.mid": {
+    "bytes": 1107,
+    "sha256": "1a82772cb201845a69f365e332eff71aaa30898f9aafb03c2c207109f8fb6f9d"
+  },
+  "trecento/works/lamento-di-tristano/lamento-di-tristano.json": {
+    "bytes": 2624,
+    "sha256": "b3a4633967a3f608ae5edd0b5e368f8cc82e18186baf2acca22edad4cfbdb618"
+  },
+  "trecento/works/lamento-di-tristano/lamento-di-tristano.musicxml": {
+    "bytes": 14740,
+    "sha256": "d29cd7378810f871611069ec9ae72ac38e5b6ceebc2ba1c72deb37e45607bf6c"
+  },
+  "trecento/works/lamento-di-tristano/work-context.json": {
+    "bytes": 1109,
+    "sha256": "75e586cee367486015329eed4d151cdd20b30f05f66abcd5599be1801eece8ef"
+  },
+  "trecento/works/rotta-della-manfredina/ensemble.mp3": {
+    "bytes": 449350,
+    "sha256": "5e30711b6fe3a8c46e05d4688451a396e2a158ee2d78c81bc4472d0b1a473367"
+  },
+  "trecento/works/rotta-della-manfredina/rotta-della-manfredina-ensemble.mid": {
+    "bytes": 2982,
+    "sha256": "467560d06fe496d87a80ba0256832871a78d3c2fd446612d6b9405a50b650c4f"
+  },
+  "trecento/works/rotta-della-manfredina/rotta-della-manfredina-melody.mid": {
+    "bytes": 1241,
+    "sha256": "bf5c953b4b7403ba3341849bf43ff4d34d1252458ebc456effdbaa1ba4b2f456"
+  },
+  "trecento/works/rotta-della-manfredina/rotta-della-manfredina.json": {
+    "bytes": 2783,
+    "sha256": "d239e0a2fe66d7ab5cf064e2edb5646067cb55d074fd487198293c58a3baf6dc"
+  },
+  "trecento/works/rotta-della-manfredina/rotta-della-manfredina.musicxml": {
+    "bytes": 17387,
+    "sha256": "2957163f698357d460bb32b658f90d28c801043565908a00b4d07d396e1a6dfc"
+  },
+  "trecento/works/rotta-della-manfredina/work-context.json": {
+    "bytes": 1307,
+    "sha256": "6e374b464ad9b2d11dc078213ebd259f60c5cbe8955d9fd27c93a2300044fbb8"
+  },
+  "trecento/works/saltarello-i/ensemble.mp3": {
+    "bytes": 522911,
+    "sha256": "c587c38effbec720dc1fdc887f25d48be4ee892df5fca61a06725aaf263dfb17"
+  },
+  "trecento/works/saltarello-i/saltarello-i-ensemble.mid": {
+    "bytes": 3524,
+    "sha256": "2325642fc1e0711eb2f80494bdaec56d439eb1ca8030b04ae14318b329536a3e"
+  },
+  "trecento/works/saltarello-i/saltarello-i-melody.mid": {
+    "bytes": 1287,
+    "sha256": "4632491fd495c22f2bb169cf3f5a38b4d2980f1b1b1353a3421f95f0ae5ed2db"
+  },
+  "trecento/works/saltarello-i/saltarello-i.json": {
+    "bytes": 3087,
+    "sha256": "e63b8c19ca450f9087d3a36b5d00c20e708d2f48876cf33a506f4bd190fe4a1b"
+  },
+  "trecento/works/saltarello-i/saltarello-i.musicxml": {
+    "bytes": 19456,
+    "sha256": "135990e0c3ffee5ae8bcc9d5131cd6a4bd2e350343026c03126f17a5259171d2"
+  },
+  "trecento/works/saltarello-i/work-context.json": {
+    "bytes": 1095,
+    "sha256": "c5dedaa4881d91a9e8ad04f2c48a738bc72945bbfcdb9cfe2bb18be8863f8a43"
+  },
+  "trecento/works/saltarello-ii/ensemble.mp3": {
+    "bytes": 486130,
+    "sha256": "fefab815f1a308089f0b873441a428e6e89f3bd0513d13dd0fa8e15463202833"
+  },
+  "trecento/works/saltarello-ii/saltarello-ii-ensemble.mid": {
+    "bytes": 3852,
+    "sha256": "e8d0d4a9cd7fbd144e61e3ff64e7322a882d20c2459abe4c2cfaab0cd16689ca"
+  },
+  "trecento/works/saltarello-ii/saltarello-ii-melody.mid": {
+    "bytes": 1004,
+    "sha256": "45a18a23e84e7d4d0ccee4dd06e88ee8126ee1fb0903c5442765f7f765ea8a6d"
+  },
+  "trecento/works/saltarello-ii/saltarello-ii.json": {
+    "bytes": 3391,
+    "sha256": "50e0350841206257c84c03cf388ce0777f87add72149306cdd3147a7d5bb30cb"
+  },
+  "trecento/works/saltarello-ii/saltarello-ii.musicxml": {
+    "bytes": 15324,
+    "sha256": "5d2566d2fbe7722e25696016440dbf9cbac1a747aae7a66f8d15cc9e4493df3e"
+  },
+  "trecento/works/saltarello-ii/work-context.json": {
+    "bytes": 1101,
+    "sha256": "973d436ebdc464c86e5e3517df99ee1743e6d543c1eeae06f3f75d037758c852"
+  },
+  "trecento/works/saltarello-iii/ensemble.mp3": {
+    "bytes": 577663,
+    "sha256": "f26e331e73a3534b4b8afcf33d4d860d16bf5bd35ceb76cda5d261b8069b6320"
+  },
+  "trecento/works/saltarello-iii/saltarello-iii-ensemble.mid": {
+    "bytes": 3564,
+    "sha256": "ce4e08f01ba2e24df410bd6be0815f76957783d285eb334bc5df30dcf0346f55"
+  },
+  "trecento/works/saltarello-iii/saltarello-iii-melody.mid": {
+    "bytes": 1309,
+    "sha256": "534b87ed7d5ebc9821e3b0c07cdfe8628e5b3ddee1c689139aa4a1a33a3f0e08"
+  },
+  "trecento/works/saltarello-iii/saltarello-iii.json": {
+    "bytes": 3104,
+    "sha256": "f88a9de23c1ea89b8c430434600d988335c7e79fe246a4a98911390a8967fc6e"
+  },
+  "trecento/works/saltarello-iii/saltarello-iii.musicxml": {
+    "bytes": 19733,
+    "sha256": "f7aca65021c79736a50578b3f0a4684990410eeadd39b365c95859828a7e20ba"
+  },
+  "trecento/works/saltarello-iii/work-context.json": {
+    "bytes": 1288,
+    "sha256": "4255e465d45d95b92ede8ee97233ec108c0dd5431192ba8a870c3580e862e7be"
+  },
+  "trecento/works/saltarello-iv/ensemble.mp3": {
+    "bytes": 490728,
+    "sha256": "1641b577b166acb4bec98a625aeff660b2fa48f17e961578414f97758b79051b"
+  },
+  "trecento/works/saltarello-iv/saltarello-iv-ensemble.mid": {
+    "bytes": 4122,
+    "sha256": "d6ecc8f92604678af9cbdb7e0b17a956eaba18f1619d0997527b5927f46842f6"
+  },
+  "trecento/works/saltarello-iv/saltarello-iv-melody.mid": {
+    "bytes": 1139,
+    "sha256": "271d34ebae9cd4d8fc8fc5405430dcf2da3678f36bc881047b8a87c92f3fd6f1"
+  },
+  "trecento/works/saltarello-iv/saltarello-iv.json": {
+    "bytes": 3521,
+    "sha256": "6f28becf8f9d5d997af847e59cec644268b0464be4d169f652cc5eb36fb29298"
+  },
+  "trecento/works/saltarello-iv/saltarello-iv.musicxml": {
+    "bytes": 18234,
+    "sha256": "9ea279be271124dbdb30d75a78eaaab3e2787bf7acc8c5683caf45a641ef6532"
+  },
+  "trecento/works/saltarello-iv/work-context.json": {
+    "bytes": 1101,
+    "sha256": "617f747682513dcf7b95e4043219b2775065a37949c44751dbd51744d91e9427"
+  },
+  "trecento/works/trotto/ensemble.mp3": {
+    "bytes": 564706,
+    "sha256": "ba694811fd082ba84f17e90d858e25c63c62fc091d6731992848410017955098"
+  },
+  "trecento/works/trotto/trotto-ensemble.mid": {
+    "bytes": 2717,
+    "sha256": "be22d6947f02fb06d0e7dc3a75579f7dae6de1ada9d3371a4a199da8f8104f71"
+  },
+  "trecento/works/trotto/trotto-melody.mid": {
+    "bytes": 1257,
+    "sha256": "f9c9917d832ac82a7d4c2c6fb1484d46287c169bf313db0b0223666064e16132"
+  },
+  "trecento/works/trotto/trotto.json": {
+    "bytes": 2625,
+    "sha256": "80b00262b28b705cb40edec747b48ab6dd06c3510b612254d9af1f31c7f4dedb"
+  },
+  "trecento/works/trotto/trotto.musicxml": {
+    "bytes": 17634,
+    "sha256": "476aca73a593a8b34eb3fbdeaf4238498cc33914b9a8f06f7816eba5766b2f8c"
+  },
+  "trecento/works/trotto/work-context.json": {
+    "bytes": 1087,
+    "sha256": "516a30bba43717bb9e0d43fd566e30ad637f1cce79e4b107ff11d4b0178e9e96"
+  },
+  "viriditas/RIGHTS.md": {
+    "bytes": 2507,
+    "sha256": "b7355db117c711a27c20b69e1abd58bcf5dae4f5e27162a7115332c543c658eb"
+  },
+  "viriditas/catalog.json": {
+    "bytes": 40642,
+    "sha256": "6ecb0066d8ff1a0df7a979c1c8270a00ba5037726e4316a40774da06d6791ec2"
+  },
+  "viriditas/index.html": {
+    "bytes": 47118,
+    "sha256": "284a56e6a2c348f276721c5735c99efcab85ec79dbac506660e1b81b6bf5fe72"
+  },
+  "viriditas/sources.json": {
+    "bytes": 7678,
+    "sha256": "ae94fae7ee67c11520f0623a53b426f4f0166a6ea50593fac4836a0095fe1d65"
+  },
+  "viriditas/suno-state.json": {
+    "bytes": 11379,
+    "sha256": "a49f61599bd745c77aa9227a92e21420101a0d70b12ddc4c94276215f5aceabe"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/guide.mp3": {
+    "bytes": 1732276,
+    "sha256": "f4b8772266b88295b62fec16f5639e1d5bab96360b92a76e120f277c96ea97ae"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/lyrics.txt": {
+    "bytes": 176,
+    "sha256": "6400988fdb9f1fa706ebb981bd575bddc2cb31acc9f22711ddc04cf319fff5fd"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/melody.mid": {
+    "bytes": 2942,
+    "sha256": "454f7ac8438667ff4ec6a803cd2158365396e2df7710d42b0985ab4104238355"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/original-lyrics.txt": {
+    "bytes": 179,
+    "sha256": "69ae5d41a95528622182a7720cd88f0310cdf7780a7d5767dc34be40bfdccb10"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/score.json": {
+    "bytes": 19899,
+    "sha256": "a8b3a4907f8d669a6f0efe16f7c0cd58c665cf3b8b0881fb54a282c17bffc6f9"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/score.musicxml": {
+    "bytes": 76369,
+    "sha256": "e6cb06788957eeb125a0baf22ec86eecd590b19c7b34a25eaf156e5709b9edab"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/source-audit.json": {
+    "bytes": 987,
+    "sha256": "0bf3e871eef00369c515f1a377103aa824e0ba20cca11a39882a351d558ac694"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/suno-package.json": {
+    "bytes": 4255,
+    "sha256": "86f77648d9bd1884239bcc197016a3b2bc7582b9f533c33556d50705d3120ad2"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/translation-tr.txt": {
+    "bytes": 201,
+    "sha256": "81e0934149a26043218276f64c143c9f23bd56d999ef6576b7477456f0216afb"
+  },
+  "viriditas/works/alleluia-o-virga-mediatrix/work-context.json": {
+    "bytes": 1851,
+    "sha256": "05851be09e041606549f76032518a0ffc9c3e5aeff28b14bd1b0038fc5c587c9"
+  },
+  "viriditas/works/caritas-abundat/guide.mp3": {
+    "bytes": 1173987,
+    "sha256": "9725bcc8c104082ea8c5ec1b37894333127ed9aab4751eef2a05fc201fde3580"
+  },
+  "viriditas/works/caritas-abundat/lyrics.txt": {
+    "bytes": 127,
+    "sha256": "905839595af546cdb64b4ccb4ba6616c0da01e314568abe8b4b2f9b3bf081e29"
+  },
+  "viriditas/works/caritas-abundat/melody.mid": {
+    "bytes": 2083,
+    "sha256": "c6f1c8b354a80c44e09498b9be66887e8fb72653ca2371eb2ee2a9fa13aaab8a"
+  },
+  "viriditas/works/caritas-abundat/original-lyrics.txt": {
+    "bytes": 129,
+    "sha256": "81a086761813102a401c7d1c72a16cd6a59462ae9067162f2cd34ca21ede6f6e"
+  },
+  "viriditas/works/caritas-abundat/score.json": {
+    "bytes": 13780,
+    "sha256": "c0602f29993dc22b67a92a7ebeec66d10bcf2f55db31c63b8b8cbfbfdfcbfe5b"
+  },
+  "viriditas/works/caritas-abundat/score.musicxml": {
+    "bytes": 51325,
+    "sha256": "5ebff2e6761a7a7caa51e6efcb0872e12b70b5bd55ce00b5aa55b845ec822cf9"
+  },
+  "viriditas/works/caritas-abundat/source-audit.json": {
+    "bytes": 946,
+    "sha256": "adb4ab48cd5b513c96f8a3daa4a37621e0c2b60211ce2dfa9a1d0b40f0567389"
+  },
+  "viriditas/works/caritas-abundat/suno-package.json": {
+    "bytes": 1407,
+    "sha256": "df5af9960a2a97c52e2d167f02b477dbb780ac11792cf8c291d28ebd0f630a39"
+  },
+  "viriditas/works/caritas-abundat/translation-tr.txt": {
+    "bytes": 178,
+    "sha256": "6ab56df7cb2d2f96b7465f6e9364d6570ef650decd4ec23b575592ea2764dffb"
+  },
+  "viriditas/works/caritas-abundat/work-context.json": {
+    "bytes": 1720,
+    "sha256": "c48176bab343faa4cfd4a6960518a304570b9224ec22d53d555ac41f02f28983"
+  },
+  "viriditas/works/o-aeterne-deus/guide.mp3": {
+    "bytes": 1306271,
+    "sha256": "767d7358acb4a23632a0aebddfffdde805c64a049786f2753ea7ec63a76f8279"
+  },
+  "viriditas/works/o-aeterne-deus/lyrics.txt": {
+    "bytes": 297,
+    "sha256": "ec7433210adfe60e49da2274032a331a028113e7f0a550995d0a55c7b74f4a31"
+  },
+  "viriditas/works/o-aeterne-deus/melody.mid": {
+    "bytes": 2229,
+    "sha256": "cf115ca9f1f923029c41f323f84dd5dc72895ed348a36c65aa35753f1fa40b20"
+  },
+  "viriditas/works/o-aeterne-deus/original-lyrics.txt": {
+    "bytes": 301,
+    "sha256": "b587b03cc3c92b00eb0053276e49d1c3f10fa21ecd330e79f388610f9d93149e"
+  },
+  "viriditas/works/o-aeterne-deus/score.json": {
+    "bytes": 16796,
+    "sha256": "2e71addacc829463454a052ffbc61876e42b61892a9b0b20a479e49f2f3d5406"
+  },
+  "viriditas/works/o-aeterne-deus/score.musicxml": {
+    "bytes": 58218,
+    "sha256": "197b16996ab9ddf23a94829b15c9462a368f51adca8b92064945a67a747fadcc"
+  },
+  "viriditas/works/o-aeterne-deus/source-audit.json": {
+    "bytes": 991,
+    "sha256": "18664d9c922efed6be5b2fa89a4e74f6e1f900b07e1b5d96d3e988aeeca8eedf"
+  },
+  "viriditas/works/o-aeterne-deus/suno-package.json": {
+    "bytes": 1404,
+    "sha256": "5191cc2d6845eda226bea733bcfbe7a7053540c3059a7d41931795cb2e49918c"
+  },
+  "viriditas/works/o-aeterne-deus/translation-tr.txt": {
+    "bytes": 319,
+    "sha256": "6e620e125756b0711d9b6f54d0e2f9cd8ff8ea8a56287464a0f164583ca01677"
+  },
+  "viriditas/works/o-aeterne-deus/work-context.json": {
+    "bytes": 2036,
+    "sha256": "53990eccffaaa5dbfbd3cbf269f021108b3f4e541be2fe1edcc8224113dc1f08"
+  },
+  "viriditas/works/o-cruor-sanguinis/guide.mp3": {
+    "bytes": 880267,
+    "sha256": "4a44bc59229cdbf6086f79e64f5f6fe675d249d1e68b632e6a5e228b86a7da12"
+  },
+  "viriditas/works/o-cruor-sanguinis/lyrics.txt": {
+    "bytes": 191,
+    "sha256": "c4133dba65433593fa48af306ac287f4ea8335d5aceca370cde962ac9e829366"
+  },
+  "viriditas/works/o-cruor-sanguinis/melody.mid": {
+    "bytes": 1704,
+    "sha256": "7bb0d4104199e87090956c89cab2b4ed586b3b32e9fe787a834a98271779e505"
+  },
+  "viriditas/works/o-cruor-sanguinis/original-lyrics.txt": {
+    "bytes": 185,
+    "sha256": "58a0d6e2619f913eabebce01a01ad792c3c97934eef46e603c2786a921367abf"
+  },
+  "viriditas/works/o-cruor-sanguinis/score.json": {
+    "bytes": 11696,
+    "sha256": "ce4f4b8d1b04053da6970ee6e90caffa8c2df6c83d360adbcd9317f6200310bf"
+  },
+  "viriditas/works/o-cruor-sanguinis/score.musicxml": {
+    "bytes": 40282,
+    "sha256": "526c3bd296f25ffef9abfa6de67dd7291366a30aefda7153fb0ca3f316e442c7"
+  },
+  "viriditas/works/o-cruor-sanguinis/source-audit.json": {
+    "bytes": 990,
+    "sha256": "ad00f63d879a71554b61729ff684f44ffcf0664990a6382812cf90f34e527e6c"
+  },
+  "viriditas/works/o-cruor-sanguinis/suno-package.json": {
+    "bytes": 4285,
+    "sha256": "23c9489c04ac6169abea416b6c71558580f9fe7c51e63d8424c0d3b9197ff56a"
+  },
+  "viriditas/works/o-cruor-sanguinis/translation-tr.txt": {
+    "bytes": 209,
+    "sha256": "b2caed37e6ad7eac4b929bab798c8c5d112b2549bcd68ad26792be038abefaa8"
+  },
+  "viriditas/works/o-cruor-sanguinis/work-context.json": {
+    "bytes": 1816,
+    "sha256": "bb79a5afe9654556ca9ca9e2c3aecc727e9ab8c867911e62cec877d16928f10b"
+  },
+  "viriditas/works/o-frondens-virga/guide.mp3": {
+    "bytes": 1078066,
+    "sha256": "51a852223ccaa54314dbba6a94e57b36ad4f71f6083294452389a30d6832263a"
+  },
+  "viriditas/works/o-frondens-virga/lyrics.txt": {
+    "bytes": 186,
+    "sha256": "a64e3cb9a044afbb9a33a99b870383594ad3491b3df0a76b9e52705353c3ab81"
+  },
+  "viriditas/works/o-frondens-virga/melody.mid": {
+    "bytes": 1958,
+    "sha256": "d50a2cda860cf01da69e55f732c6903706657ccb97db985f830957db1bb010b2"
+  },
+  "viriditas/works/o-frondens-virga/original-lyrics.txt": {
+    "bytes": 181,
+    "sha256": "1632958e4eaa73f7f089a0ea555ebb8d8f6b46f4e0702eae7f9058c25b0310ed"
+  },
+  "viriditas/works/o-frondens-virga/score.json": {
+    "bytes": 13491,
+    "sha256": "c151c998f14f4e5b1be0216d00c1f04408ddb8b83cf14ffba814c962970aa7e5"
+  },
+  "viriditas/works/o-frondens-virga/score.musicxml": {
+    "bytes": 48234,
+    "sha256": "37ed7c5a516dbcabe038174389219094ba058ae4d51ce53e29211fd186aea376"
+  },
+  "viriditas/works/o-frondens-virga/source-audit.json": {
+    "bytes": 990,
+    "sha256": "5ff643c593d410e2a94b3b16e853dcae0d38ac5a307bd427474719d100db2f3e"
+  },
+  "viriditas/works/o-frondens-virga/suno-package.json": {
+    "bytes": 1395,
+    "sha256": "0073f28241c615fc452742c8167cfa37791a0d970c4e41e9522de4d2720dc006"
+  },
+  "viriditas/works/o-frondens-virga/translation-tr.txt": {
+    "bytes": 202,
+    "sha256": "6df0708e622f063c175af3388318d74679717b3af3607f5ef56d93d754fcfcf9"
+  },
+  "viriditas/works/o-frondens-virga/work-context.json": {
+    "bytes": 1783,
+    "sha256": "02a95d8a5587bfc02646acab10c928391fa9eddc0da79ad93671dd170a72a9f7"
+  },
+  "viriditas/works/o-pastor-animarum/guide.mp3": {
+    "bytes": 831992,
+    "sha256": "6472093552707032fd090fb6e05a86582f6493712c81a858ffbcf46bc23530f1"
+  },
+  "viriditas/works/o-pastor-animarum/lyrics.txt": {
+    "bytes": 144,
+    "sha256": "58d5ee2b38cd9ed5f1303c39cbf73e36903023106bb7fb4d1da5edec862eddec"
+  },
+  "viriditas/works/o-pastor-animarum/melody.mid": {
+    "bytes": 1598,
+    "sha256": "f35a2e62e1e5648e498bd2dfadf039fb3d0c69768a681d381e8e1468bc0be37e"
+  },
+  "viriditas/works/o-pastor-animarum/original-lyrics.txt": {
+    "bytes": 147,
+    "sha256": "8d469bee752f68678692e6b315157939752028599ff96b29d364bccb10a17567"
+  },
+  "viriditas/works/o-pastor-animarum/score.json": {
+    "bytes": 10634,
+    "sha256": "4d751e9117e231611cf083d035dbcf4629456180d01f24d8d63f55e7a50753be"
+  },
+  "viriditas/works/o-pastor-animarum/score.musicxml": {
+    "bytes": 37029,
+    "sha256": "d568ed4b1e45a2651728682e6980979755ee359514200d1489d17200fd04922f"
+  },
+  "viriditas/works/o-pastor-animarum/source-audit.json": {
+    "bytes": 982,
+    "sha256": "d32c4bf3f837eaaf335206921e01d96c55336158781672627ab085fb205517ae"
+  },
+  "viriditas/works/o-pastor-animarum/suno-package.json": {
+    "bytes": 1411,
+    "sha256": "11b7321ebea5eeccbccb5c68d7eae7304ee77b3e381af61380ff710be25131ed"
+  },
+  "viriditas/works/o-pastor-animarum/translation-tr.txt": {
+    "bytes": 162,
+    "sha256": "d8bcbbc78873bd41d99a62fdbc296d25123d12e4801c1d7cc3b52a514428288e"
+  },
+  "viriditas/works/o-pastor-animarum/work-context.json": {
+    "bytes": 1748,
+    "sha256": "90c93349c979fc2821c7f3f84d1761a98426ad847c85003c5e83d0a7baf8b584"
+  },
+  "viriditas/works/o-quam-mirabilis/guide.mp3": {
+    "bytes": 1762056,
+    "sha256": "e9c81556ab05aaf3fd4486714ce969bb0bc7f1f5abc4f10de83bc77c34ae5d8a"
+  },
+  "viriditas/works/o-quam-mirabilis/lyrics.txt": {
+    "bytes": 248,
+    "sha256": "612bf2c0add6cf922054e8415dbde224edb7383d9ea53227f6993db6e0c57cc7"
+  },
+  "viriditas/works/o-quam-mirabilis/melody.mid": {
+    "bytes": 2859,
+    "sha256": "7881db8f0aeb02f1b82782c6555e6eaf689d6af864e5745cb2cc263f17904409"
+  },
+  "viriditas/works/o-quam-mirabilis/original-lyrics.txt": {
+    "bytes": 248,
+    "sha256": "a7c162ba73567ee4b4a5c286e3b9650fcfa366241d7df4a1be55b4bd7fdbd211"
+  },
+  "viriditas/works/o-quam-mirabilis/score.json": {
+    "bytes": 20881,
+    "sha256": "bbfce81c513cf273f41ef0e34791de52e0e1b75a4f5c8afbfa251111a31e57e9"
+  },
+  "viriditas/works/o-quam-mirabilis/score.musicxml": {
+    "bytes": 77279,
+    "sha256": "a803d5532570d4c0e68bffd6c4e6fd8e7d7b78905d2aa770c16ce290a80444af"
+  },
+  "viriditas/works/o-quam-mirabilis/source-audit.json": {
+    "bytes": 951,
+    "sha256": "136d3108d520c1c1383d06e4a6b1e251f6a9f0b8aa0c717d499d73f6e2c6dc6c"
+  },
+  "viriditas/works/o-quam-mirabilis/suno-package.json": {
+    "bytes": 2515,
+    "sha256": "7fb3c5e7f9e7397808085dbd825a9cd76056b4c1a8f7146f448f3bd82022e1b0"
+  },
+  "viriditas/works/o-quam-mirabilis/translation-tr.txt": {
+    "bytes": 299,
+    "sha256": "c144ef836aa93dc04b8d31a7da661efecee0380937712a512998dbf247e4271c"
+  },
+  "viriditas/works/o-quam-mirabilis/work-context.json": {
+    "bytes": 1981,
+    "sha256": "7e3c83e5b7cbba7322eedba09463766160a6f72f64b473e6020ac84483c9e6fc"
+  },
+  "viriditas/works/o-rubor-sanguinis/guide.mp3": {
+    "bytes": 916002,
+    "sha256": "74a55c106afa5e2446804fd6a1a1d6c0807250d18bd2e78112b9d17aa08d4449"
+  },
+  "viriditas/works/o-rubor-sanguinis/lyrics.txt": {
+    "bytes": 126,
+    "sha256": "84ad3561ad0adb0c7b08ec7e1f563300ccb0d7663b6018e4857aaa659a457a65"
+  },
+  "viriditas/works/o-rubor-sanguinis/melody.mid": {
+    "bytes": 1741,
+    "sha256": "2d4b7b8b875ce0606276b19a81f88489663d1f75d22d80f012d429c3a97cc363"
+  },
+  "viriditas/works/o-rubor-sanguinis/original-lyrics.txt": {
+    "bytes": 128,
+    "sha256": "4c130c7360d3b21089fac732a36dc5f6d9f8c93e071184fd0c8529b56d7d2712"
+  },
+  "viriditas/works/o-rubor-sanguinis/score.json": {
+    "bytes": 11207,
+    "sha256": "3c5cce2385b2833117d82e6b90e7a054e0600d425df0dc46288912512b588f6d"
+  },
+  "viriditas/works/o-rubor-sanguinis/score.musicxml": {
+    "bytes": 40955,
+    "sha256": "d368ba76b215c2b90501357ecb8ae21e52882ee751e24a294380c07ceb1b8d50"
+  },
+  "viriditas/works/o-rubor-sanguinis/source-audit.json": {
+    "bytes": 956,
+    "sha256": "5f9961d48093ed2966aa01ee715ffa7946f34d9aacb7b57541518a90a8cad478"
+  },
+  "viriditas/works/o-rubor-sanguinis/suno-package.json": {
+    "bytes": 1413,
+    "sha256": "8fa40ea4b90967e30d8041e6f6e9743813a12886cc1e8f28bf1244644ae8dfe0"
+  },
+  "viriditas/works/o-rubor-sanguinis/translation-tr.txt": {
+    "bytes": 174,
+    "sha256": "5ed3fb0123154977397599c1f73c90209e4f8fb69cd00f14700f80612c5fdd47"
+  },
+  "viriditas/works/o-rubor-sanguinis/work-context.json": {
+    "bytes": 1723,
+    "sha256": "21d219b9d790164361fc53a2c516900ab0099608d13b60c9249c22e36f461283"
+  },
+  "viriditas/works/o-virga-ac-diadema/guide.mp3": {
+    "bytes": 3250095,
+    "sha256": "766da840e31b240a36498b7f3af71c3f8d06feddf6e25e2be509b00a6f13cfb0"
+  },
+  "viriditas/works/o-virga-ac-diadema/lyrics.txt": {
+    "bytes": 916,
+    "sha256": "4ae1d2cb138f2b7f1bef8894d3c53ad80cec1f6e4e19c02e8e2dce60d9b97b2d"
+  },
+  "viriditas/works/o-virga-ac-diadema/melody.mid": {
+    "bytes": 4655,
+    "sha256": "71d9dc17500764015fd8d0ce29bb9a3ef6a9e0d275da85e2401f5a05d9068c5c"
+  },
+  "viriditas/works/o-virga-ac-diadema/original-lyrics.txt": {
+    "bytes": 1316,
+    "sha256": "aaf6be3c4bf37d119516734cace4a8ad7be1b754ed7802d5f1a11f4b10437fe2"
+  },
+  "viriditas/works/o-virga-ac-diadema/score.json": {
+    "bytes": 40824,
+    "sha256": "c13382a872e40860c2fc888c57fe252c099f58dfb89d2e7b6ca2644e09f3a2e9"
+  },
+  "viriditas/works/o-virga-ac-diadema/score.musicxml": {
+    "bytes": 141730,
+    "sha256": "c2563dc70c33bf7cae0706d4ff24db259c5499559876ade3e05b0429a59bf069"
+  },
+  "viriditas/works/o-virga-ac-diadema/source-audit.json": {
+    "bytes": 980,
+    "sha256": "39df718687a9918bffa90f33dd2c4b15fd508a384ccf2aa6a44f815b9c903b3c"
+  },
+  "viriditas/works/o-virga-ac-diadema/suno-package.json": {
+    "bytes": 1416,
+    "sha256": "8cd2e55be1221db167a8170d92921830db4523a66243fb5e1fd89582551cce30"
+  },
+  "viriditas/works/o-virga-ac-diadema/translation-tr.txt": {
+    "bytes": 1633,
+    "sha256": "eefa6410c7cf3221e8ac3b504e092479e4eec3b9197e2fb5b6fb88d3fc9b320f"
+  },
+  "viriditas/works/o-virga-ac-diadema/work-context.json": {
+    "bytes": 4873,
+    "sha256": "11735780a828a2801dfaf49aec81919669257bd6b1bddd144a17f45efa38045a"
+  },
+  "viriditas/works/o-virtus-sapientiae/guide.mp3": {
+    "bytes": 1168031,
+    "sha256": "3dc6e4719cee4ad5bb9c76b07d8d18ea237c191dc3726179714e3e51a11d3b62"
+  },
+  "viriditas/works/o-virtus-sapientiae/lyrics.txt": {
+    "bytes": 228,
+    "sha256": "48c96ae34d2b00a76f5bc91ff81bfa247b3d064b1de43bd3383e12bce803731b"
+  },
+  "viriditas/works/o-virtus-sapientiae/melody.mid": {
+    "bytes": 2044,
+    "sha256": "e99c6c61030617282204d217c75b6c4ad5aec87dc7e116f28db683a73dc37edb"
+  },
+  "viriditas/works/o-virtus-sapientiae/o-virtus-sapientiae.mid": {
+    "bytes": 1935,
+    "sha256": "c85bc575b8d7952361ac107b142fe18e51e4bdd653f9f8c52f2952556882960c"
+  },
+  "viriditas/works/o-virtus-sapientiae/o-virtus-sapientiae.musicxml": {
+    "bytes": 51660,
+    "sha256": "bdc12edc8286019ea5a396c811828ce990b93aff4df363ad995798e8caaabe9b"
+  },
+  "viriditas/works/o-virtus-sapientiae/original-lyrics.txt": {
+    "bytes": 232,
+    "sha256": "7b4cc6dbc7f0d34ab44c2667226f919823356ba85d2e9c3ae218d33ade5cb3ec"
+  },
+  "viriditas/works/o-virtus-sapientiae/score.json": {
+    "bytes": 14837,
+    "sha256": "760ee5c494fadf0740d4b55e711187abd8b9018635dd00d45ec483a102a6a2b8"
+  },
+  "viriditas/works/o-virtus-sapientiae/score.musicxml": {
+    "bytes": 51769,
+    "sha256": "b559e5ca3e3946942998b55e020a711b6cb4ab0cc87b7d9c6491e3718ee26cab"
+  },
+  "viriditas/works/o-virtus-sapientiae/source-audit.json": {
+    "bytes": 956,
+    "sha256": "2ad207b1cf1df5f41f70b9ceb2512afa14b381d5b59520606120b398032ddc3c"
+  },
+  "viriditas/works/o-virtus-sapientiae/suno-package.json": {
+    "bytes": 1399,
+    "sha256": "0bc9998261e3d656f54855bc7cfa35eabdc6ed689a4532c94688febec138b61f"
+  },
+  "viriditas/works/o-virtus-sapientiae/translation-tr.txt": {
+    "bytes": 275,
+    "sha256": "6c7ab832e6bb735f501fbb7ffe720852d22e0936fda05a3208fe39a5a6c2f91f"
+  },
+  "viriditas/works/o-virtus-sapientiae/work-context.json": {
+    "bytes": 1938,
+    "sha256": "edc202005d3e2a2e0f4bbb67947801d403b774da6abf818e815c6ba054247e07"
+  },
+  "work-context.json": {
+    "bytes": 103453,
+    "sha256": "74e1b3c4041c671d248fdc9efa743aa36fbc312cddc68e9f38bba56ed8ddc133"
+  }
+}

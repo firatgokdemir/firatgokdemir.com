@@ -1,0 +1,1075 @@
+{
+  "collection": "rosa",
+  "date": "2026-12-12",
+  "review_status": "provisional",
+  "works": [
+    {
+      "id": "csm-007",
+      "title": "Santa Maria amar",
+      "order": 1,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-007/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-007/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-007/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-007/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-007/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-007/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-007/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/cb036683-d308-4017-ab94-71d250704164",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/80476759-7b16-4f1d-9493-f3e3534d303e",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "fdab174a437ac17fc123ffcf16e42b148035c8ed2e47fb9f9828e58cf72fc9a2",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Santa Maria amar devemos muit' e rogar que a ssa graça ponna sobre nos, por que errar non nos faça, nen peccar, o demo sen vergonna.\n\nPorende vos contarey un miragre que achei que por hu' abadessa fez a Madre do gran Rei, ca, per com' eu apres' ei, eraxe sua essa. Mas o demo enarrar a foi, por que emprennar s' ouve dun de Bolonna, ome que de racadar avia e de guardar seu feit' e sa besonna.\n\nSanta Maria amar devemos muit' e rogar que a ssa graça ponna sobre nos, por que errar non nos faça, nen peccar, o demo sen vergonna.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 14r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-014R.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 14r"
+          },
+          {
+            "label": "Yazmayı aç · f. 14v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-014V.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 14v"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=388",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 14r",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-007",
+        "collection": "rosa",
+        "title": "Santa Maria amar",
+        "translation_tr": "Meryem’i çok sevmeli ve ona yakarmalıyız;\nlütfunu üzerimize koysun diye:\nöyle ki utanmaz şeytan\nbizi yanlışa ve günaha sürüklemesin.\n\nBu yüzden size öğrendiğim bir mucizeyi anlatacağım:\nyüce Kral’ın Annesi bunu bir başrahibe için yaptı;\nöğrendiğime göre bu kadın ona bağlıydı.\nAma şeytan onu aldatmaya gitti;\nbaşrahibe, işlerini ve ihtiyaçlarını\nyönetip gözeten Bolonyalı bir adamdan gebe kaldı.\n\nMeryem’i çok sevmeli ve ona yakarmalıyız;\nlütfunu üzerimize koysun diye:\nöyle ki utanmaz şeytan\nbizi yanlışa ve günaha sürüklemesin.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "47d6003c16ce7e9b235214bae719f2db63e228c38dbcb2accf7f2a96f5385a63",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-023",
+      "title": "Como Deus fez vyno d'agua",
+      "order": 2,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-023/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-023/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-023/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-023/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-023/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-023/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-023/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/44187427-954b-444b-97a4-062d966777a5",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/cd31bef4-c723-42e5-9092-1d2bcd02a207",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "d844931a86bd7ffa20e0ee45f75509e001f725f5c366cffcd8ee09f290a44506",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Como Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.\n\nDesto direi un miragre que fez en Bretanna Santa Maria por huma dona mui sen sanna, en que muito bon costum'e muita bõa manna Deus posera, que quis dela seer seu vezyno.\n\nComo Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 35r a",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-35r.jpg/full/3128,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 35r a"
+          },
+          {
+            "label": "Yazmayı aç · f. 35v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-35v.jpg/full/3000,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 35v"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=23",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=338",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 35r a",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=23",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-023",
+        "collection": "rosa",
+        "title": "Como Deus fez vyno d'agua",
+        "translation_tr": "Tanrı, ziyafet yöneticisinin önünde suyu şaraba çevirdiği gibi,\nAnnesi de daha sonra şarabı çoğalttı.\n\nBununla ilgili, Meryem’in Bretonya’da yaptığı bir mucizeyi anlatacağım:\nöfkeden uzak bir kadın için yaptı bunu.\nTanrı o kadına çok iyi huylar ve erdemler vermiş,\nonun yakını olmayı dilemişti.\n\nTanrı, ziyafet yöneticisinin önünde suyu şaraba çevirdiği gibi,\nAnnesi de daha sonra şarabı çoğalttı.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "af6c67b43433f890fc4ccb4dbf97d4c2ee60ce66c3be73190530950e03c782d6",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-024",
+      "title": "Madre de Deus, non pod' errar",
+      "order": 3,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-024/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-024/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-024/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-024/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-024/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-024/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-024/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/45c3feaf-37c6-4fe0-b46b-01b447f276bb",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/e457a375-33cb-45af-a4c0-340e017498bd",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "5c38fb5b0ac795ca644ed8aa4136f5b118ec5163c16499eabfe1b57deb74d823",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Madre de Deus, non pod' errar quen en ti á fiança.\n\nNon pod' errar nen falecer quen loar te sab' e temer. Dest' un miragre retraer quero, que foi en França.\n\nMadre de Deus, non pod' errar quen en ti á fiança.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 36 ar",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-36r.jpg/full/3080,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 36 ar"
+          },
+          {
+            "label": "Yazmayı aç · f. 36v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-36v.jpg/full/3072,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 36v"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=339",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 36 ar",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-024",
+        "collection": "rosa",
+        "title": "Madre de Deus, non pod' errar",
+        "translation_tr": "Ey Tanrı’nın Annesi,\nsana güvenen kişi yanılmaz.\n\nSeni övmeyi ve senden saygıyla çekinmeyi bilen\nne yanılır ne de umduğundan yoksun kalır.\nBununla ilgili, Fransa’da gerçekleşmiş\nbir mucizeyi anlatmak istiyorum.\n\nEy Tanrı’nın Annesi,\nsana güvenen kişi yanılmaz.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "bd178eb3a909dd7d68a7e606e40af626946ddc5d861ef31c516d4002abf84ae2",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-026",
+      "title": "Non é gran cousa",
+      "order": 4,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-026/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-026/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-026/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-026/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-026/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-026/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-026/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/6bf3af5a-d2df-4d0d-ae56-010fd538ec4d",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/2df72ccd-d9a7-46db-a6d3-800bd2b1a398",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "ca50c97d44aa03aafe0cc902f3eab4ce4ce553b3cdb58a0e0259d450f2ba5e8c",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Non é gran cousa se sabe bon joyzo dar a Madre do que o mundo tod' á de joigar.\n\nMui gran razon é que sábia dereito quen Deus troux' en seu corp' e de seu peito mamentou, e del despeito nunca foi fillar; poren de sen me sospeito que a quis avondar.\n\nNon é gran cousa se sabe bon joyzo dar a Madre do que o mundo tod' á de joigar.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 39v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-39v.jpg/full/3080,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 39v"
+          },
+          {
+            "label": "Yazmayı aç · f. 40v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-40v.jpg/full/3008,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 40v"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=26",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=341",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 39v",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=26",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-026",
+        "collection": "rosa",
+        "title": "Non é gran cousa",
+        "translation_tr": "Bütün dünyayı yargılayacak olanın Annesinin\nadil hüküm vermeyi bilmesi şaşılacak bir şey değildir.\n\nTanrı’yı bedeninde taşıyan ve göğsünden emziren,\nona hiçbir zaman gücendirici davranmayan kadının\nadaleti bilmesi pek yerindedir.\nBu yüzden Tanrı’nın onu\nbol bilgelikle donatmak istediğine inanıyorum.\n\nBütün dünyayı yargılayacak olanın Annesinin\nadil hüküm vermeyi bilmesi şaşılacak bir şey değildir.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "59c26f0dd69f68bc4eff6bdfbb9dada12d63f1b553eeaad2f7910304a847ca89",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-029",
+      "title": "Nas mentes sempre teer",
+      "order": 5,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-029/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-029/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-029/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-029/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-029/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-029/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-029/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/6dda4d42-bafc-40e6-983b-d3121e4d58c8",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/413a04a0-1e2d-432f-8a9d-5cc34a47f0cd",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "MIDI kaynaklı çalgılı adaydan vokal cover; özgün ezgi sadakati doğrulanmadı.",
+      "source_score_sha256": "7c8b6d0c8193dee2d493baf6cad18844c573bce3faa3a500b433d3cd7642b0e3",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Nas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.\n\nPer quant' eu dizer oý a muitos que foron y, na santa Gessemani foron achadas figuras da Madre de Deus, assi que non foron de pinturas.\n\nNas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 43v a",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-43v.jpg/full/2960,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 43v a"
+          },
+          {
+            "label": "Yazmayı aç · f. 44r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-44r.jpg/full/3216,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 44r"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=344",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 43v a",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-029",
+        "collection": "rosa",
+        "title": "Nas mentes sempre teer",
+        "translation_tr": "Bakire’nin suretlerini her zaman\nzihnimizde tutmalıyız;\nçünkü sert taşlar bile\nonları kabul etti.\n\nOraya giden birçok kişiden duyduğuma göre,\nkutsal Getsemani’de\nTanrı’nın Annesinin suretleri bulunmuş;\nöyle suretler ki\nboyayla yapılmış değillerdi.\n\nBakire’nin suretlerini her zaman\nzihnimizde tutmalıyız;\nçünkü sert taşlar bile\nonları kabul etti.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "6de0bd001b2aec7b622f9e3875a9d28e4bf9b619dd587b92bef742980beb9c1b",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-032",
+      "title": "Quen loar podia",
+      "order": 6,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-032/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-032/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-032/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-032/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-032/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-032/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-032/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/740edbf4-2c19-4633-a18e-8c5bf2d9243c",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/0e8969fb-669b-4856-a5f8-9a04db0bc283",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "fdb2bd80c4d12068a5f565f4f282e3348c2582919112c63e542a7811dd9ab26b",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Quen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.\n\nDest' un gran miragre vos contarei ora, que santa Maria fez, que por nos ora, dun que al, fora a ssa missa, oraçon nunca per ren outra sabia dizer mal nen ben.\n\nQuen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 47r a",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-47r.jpg/full/3200,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 47r a"
+          },
+          {
+            "label": "Yazmayı aç · f. 47v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-47v.jpg/full/3056,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 47v"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=348",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 47r a",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-032",
+        "collection": "rosa",
+        "title": "Quen loar podia",
+        "translation_tr": "Dünyayı yaratanın Annesini,\nonun arzu ettiği gibi övebilen kişi\nsağlam bir anlayışa sahip olurdu.\n\nŞimdi size, bizim için dua eden\nMeryem’in yaptığı büyük bir mucizeyi anlatacağım:\nbildiği tek ayin dışında\nbaşka hiçbir duayı, iyi ya da kötü,\nsöylemeyi bilmeyen biriyle ilgilidir.\n\nDünyayı yaratanın Annesini,\nonun arzu ettiği gibi övebilen kişi\nsağlam bir anlayışa sahip olurdu.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "905ce8726430c1cb48456b640f8ae03f55ee0eb367e5b228a15043b8dcd8760a",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-035",
+      "title": "O que a Santa Maria",
+      "order": 7,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-035/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-035/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-035/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-035/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-035/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-035/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-035/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/9a5a6100-0113-45b2-8aa7-8c5e2e940295",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/a4e000b5-b6db-4c49-b364-2f7da6d65cdc",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "6a02f2e8227beb94a0e23d72fc013671bbfa1e9e59de2d97e4c399986ca1582f",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "O que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.\n\nCa muit' é ome sen siso quen lle de dar algu' é greu, ca o ben que nos avemos, Deus por ela nolo deu. E por esto non lle damos ren do nosso, mas do seu, onde quen llo toller cuida gran sobervia vay fazer.\n\nO que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 50v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-50v.jpg/full/3008,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 50v"
+          },
+          {
+            "label": "Yazmayı aç · f. 51r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-51r.jpg/full/3192,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 51r"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=351",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 50v",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-035",
+        "collection": "rosa",
+        "title": "O que a Santa Maria",
+        "translation_tr": "Meryem’e bir şey veren ya da adayan kişi,\nsonra onu geri almak isterse\nbaşına kötülük gelmesi adildir.\n\nOna bir şey vermeyi ağır bulan kişi akılsızdır;\nçünkü sahip olduğumuz iyilikleri\nTanrı bize onun aracılığıyla verdi.\nBu yüzden ona kendi malımızdan değil,\nonun olan şeyden veriyoruz.\nOnu geri almayı düşünen kişi\nbüyük bir kibir göstermiş olur.\n\nMeryem’e bir şey veren ya da adayan kişi,\nsonra onu geri almak isterse\nbaşına kötülük gelmesi adildir.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "924ddbf2508277315d17a75d1ea901cfa74b0b53d2ac972dbd70fdace60df246",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-043",
+      "title": "Porque é Santa Maria",
+      "order": 8,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-043/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-043/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-043/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-043/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-043/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-043/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-043/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/29284248-de79-4c7e-9bf7-e83bb5ec914c",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/ec4a9779-e3da-4bd6-8e0a-a791064f5cd3",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "7e16866374065623c6a7e7988a8ee8008df81287218be7c25da95442f3f08dd2",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Porque é Santa Maria leal e mui verdadeira, poren muito ll'avorrece da paravla mentireira.\n\nE porend' un ome bõo que en Darouca morava, de ssa moller, que avia bõa e que muit' amava, non podia aver fillos, e porende se queixava muit' end' el; mas dissell' ela: «Eu vos porrei en carreira\n\nPorque é Santa Maria leal e mui verdadeira, poren muito ll'avorrece da paravla mentireira.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 62r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-62r.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 62r"
+          },
+          {
+            "label": "Yazmayı aç · f. 63r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-63r.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 63r"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=359",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 62r",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-043",
+        "collection": "rosa",
+        "title": "Porque é Santa Maria",
+        "translation_tr": "Meryem sadık ve pek doğru sözlü olduğu için,\nyalan sözü çok sevmez.\n\nDaroca’da yaşayan iyi bir adam vardı;\niyi ve çok sevdiği karısından\nçocuk sahibi olamıyor,\nbu yüzden çok yakınıyordu.\nKadın ona şöyle dedi:\n“Size bir yol göstereceğim…”\n\nMeryem sadık ve pek doğru sözlü olduğu için,\nyalan sözü çok sevmez.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "3b643c8fddbc3e0d7359a6845e57fd7cbabe223d8c8d20ad33917331a471eb95",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-047",
+      "title": "Virgen Santa Maria",
+      "order": 9,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-047/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-047/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-047/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-047/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-047/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-047/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-047/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/620bf87f-8872-4050-a5fd-ae2a20cdc856",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/efabe2f7-b029-4ae3-9034-da7fbdc141fa",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "9b14dbc1e4d94ac7e886cbcbc6eecf11bbe9ddfd7fc5107367b32302a1ad3cb3",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Virgen Santa Maria, guardanos, se te praz, da gran sabedoria que eno demo jaz.\n\nCa ele noit' e dia punna de nos meter per que façamos erro, porque a Deus perder ajamo, lo teu Fillo, que quis por nos sofrer na cruz paxon e morte, que ouvessemos paz.\n\nVirgen Santa Maria, guardanos, se te praz, da gran sabedoria que eno demo jaz.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 69r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-69r.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 69r"
+          },
+          {
+            "label": "Yazmayı aç · f. 70r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-70r.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 70r"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=47",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=363",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 69r",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=47",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-047",
+        "collection": "rosa",
+        "title": "Virgen Santa Maria",
+        "translation_tr": "Kutsal Bakire Meryem,\ndilersen bizi koru;\nşeytanda bulunan\no büyük kurnazlıktan koru.\n\nÇünkü o, gece gündüz bizi yanlışa sürüklemeye çalışır;\nTanrı’yı, senin Oğlunu yitirelim diye.\nOğlun, bizim için çarmıhta\nacı çekmeyi ve ölmeyi kabul etti;\nböylece biz esenliğe kavuşalım diye.\n\nKutsal Bakire Meryem,\ndilersen bizi koru;\nşeytanda bulunan\no büyük kurnazlıktan koru.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "36a2b9856bd77ffb4006334fef3f760225281b248916894761bb85373ec1c845",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    },
+    {
+      "id": "csm-050",
+      "title": "Non deve null' ome",
+      "order": 10,
+      "collection": "rosa",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "kind": "Nakarat ve ilk kıta çalışma okuması",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Tek sesli nota rehberi",
+          "path": "rosa/works/csm-050/guide.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Kaynak ezgi MIDI",
+          "path": "rosa/works/csm-050/melody.mid"
+        },
+        {
+          "label": "Kaynak ezgi MusicXML",
+          "path": "rosa/works/csm-050/score.musicxml"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "rosa/works/csm-050/score.json"
+        },
+        {
+          "label": "Galiçyaca-Portekizce çalışma metni",
+          "path": "rosa/works/csm-050/lyrics.txt"
+        },
+        {
+          "label": "Suno üretim paketi",
+          "path": "rosa/works/csm-050/suno-package.json"
+        },
+        {
+          "label": "Kaynak ve kapsam",
+          "path": "rosa/works/csm-050/source-audit.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/b20ada49-740a-413d-94ed-497c5c739c20",
+          "label": "Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/98bb1133-28f4-43ea-b75a-999e2db540f7",
+          "label": "Suno adayı 2"
+        }
+      ],
+      "suno_note": "Tarihsel metne yeni ezgili Suno yorumu; kaynak notalarının icrası değildir.",
+      "source_score_sha256": "3a330ae9be710f56f7ab35abee5ee1e82bee3968d01b23ecd7fb2ecc9db321e7",
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "Non deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.\n\nE dultar non deve, por quanto vos direi, porque, se non foss' esto, non viramos Rei que corpos e almas nos julgass', eu o sei, como JesoCristo nos verrá joigar.\n\nNon deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 73v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-73v.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 73v"
+          },
+          {
+            "label": "Yazmayı aç · f. 74v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-74v.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 74v"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=50",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=367",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 73v",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=50",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-050",
+        "collection": "rosa",
+        "title": "Non deve null' ome",
+        "translation_tr": "Tanrı’nın Bakire’de insan bedenine büründüğünden\nhiç kimse hiçbir biçimde kuşku duymamalıdır.\n\nSize söyleyeceklerim yüzünden de kuşku duymamalıdır:\nbu olmasaydı, bedenlerimizi ve ruhlarımızı\nyargılayacak bir Kralımız olmazdı.\nBiliyorum ki İsa Mesih gelip bizi yargılayacaktır.\n\nTanrı’nın Bakire’de insan bedenine büründüğünden\nhiç kimse hiçbir biçimde kuşku duymamalıdır.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "1059edaa3c8f01304869c74143f04f949cd52eecfdf6a1ee3d16569113bf08a4",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    }
+  ],
+  "bonus": [
+    {
+      "id": "csm-042",
+      "order": 11,
+      "csm_number": 42,
+      "title": "A Virgen mui groriosa",
+      "status": "provisional_reading",
+      "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+      "source_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=42",
+      "source_score_sha256": "770d9128b1966d816c488b2d9da866964df6bfb3d49d47db7f5f1cf1f8cb32ae",
+      "pitch_events": 155,
+      "duration_seconds": 77.75002267573696,
+      "player_file": "works/csm-042/guide.mp3",
+      "render": {
+        "sample_rate": 22050,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_seconds": 77.75002267573696,
+        "peak_pcm": 19520,
+        "synthesis": "additive, three partials, no samples, no vocals"
+      },
+      "suno_candidates": [
+        {
+          "id": "0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+          "duration_seconds": 119.56,
+          "created_at": "2026-12-12T10:07:11Z",
+          "label": "Aday 1"
+        },
+        {
+          "id": "160a3bcd-7937-47e2-88c0-e324a3eb6ea4",
+          "status": "complete",
+          "error": null,
+          "song_url": "https://suno.com/song/160a3bcd-7937-47e2-88c0-e324a3eb6ea4",
+          "duration_seconds": 119.76,
+          "created_at": "2026-12-12T10:07:11Z",
+          "label": "Aday 2"
+        }
+      ],
+      "selection_role": "bonus",
+      "generation_route": "new_setting_of_historical_text",
+      "automatic_listening": {
+        "provider": "Suno music agent",
+        "audio_id": "0f226fd9-c9d1-4889-9c3d-dae1b52da020",
+        "listen_id": "6fb19e03-9980-4cfc-9db8-70aefffb4975",
+        "status": "complete",
+        "answer": "A single female voice sings alone melodically over classical-guitar accompaniment. It sounds acoustic, with no audible percussion or modern electronic sounds. The sung language sounds Catalan rather than clearly Galician-Portuguese; the track ends cleanly. This is only an impression from the sound, not a judgment of historical pronunciation or melody fidelity.\n```json\n{\"vocals\":\"Single female voice, monophonic\",\"instruments\":\"Classical guitar\",\"percussion\":\"None audible\",\"apparent_language\":\"Sounds Catalan; not clearly Galician-Portuguese\",\"ending\":\"Clean\",\"cautions\":\"Language identification is approximate; no inference about medieval pronunciation or melody fidelity.\"}\n```",
+        "human_review": false
+      },
+      "historical_fidelity_verified": false,
+      "context": {
+        "language": "Galiçyaca-Portekizce",
+        "lang": "gl",
+        "text_kind": "vocal",
+        "original": "A Virgen mui groriosa, Reinna espirital, dos que ama é ceosa, ca non quer que façan mal.\n\nDest' un miragre fremoso, ond' averedes sabor, vos direy, que fez a Virgen, Madre de Nostro Sennor, per que tirou de gran falla a un mui falss' amador, que amiúde cambiava seus amores dun en al.\n\nA Virgen mui groriosa, Reinna espirital, dos que ama é ceosa, ca non quer que façan mal.",
+        "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · f. 60r",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-60r.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 60r"
+          },
+          {
+            "label": "Yazmayı aç · f. 60v",
+            "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-60v.jpg/full/3744,/0/default.jpg",
+            "kind": "facsimile",
+            "locator": "f. 60v"
+          },
+          {
+            "label": "Oxford · eser ve metin kaydı",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=42",
+            "kind": "catalog"
+          },
+          {
+            "label": "Oxford · yazma konumu",
+            "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=358",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 60r",
+        "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=42",
+        "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+        "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+        "id": "csm-042",
+        "collection": "rosa",
+        "title": "A Virgen mui groriosa",
+        "translation_tr": "Pek yüce Bakire, ruhsal Kraliçe,\nsevdiği kişileri kıskançlıkla gözetir;\nçünkü onların kötülük yapmasını istemez.\n\nSize hoşunuza gidecek güzel bir mucize anlatacağım:\nRabbimizin Annesi Bakire bunu yaptı.\nSevdiklerini sık sık birinden ötekine değiştiren,\nçok vefasız bir âşığı\nbüyük bir hatadan kurtardı.\n\nPek yüce Bakire, ruhsal Kraliçe,\nsevdiği kişileri kıskançlıkla gözetir;\nçünkü onların kötülük yapmasını istemez.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "9eb1f066ef73ad055908a3b57960225492ac0a3b9e4dae25823d0fb6103f49fd",
+        "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+      }
+    }
+  ]
+}

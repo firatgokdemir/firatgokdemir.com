@@ -1,0 +1,43 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Stella splendens in monte ut solis radium,\nmiraculis serrato, exaudi populum.\n\nConcurrunt universi gaudentes populi,\ndivites et egeni, grandes et parvuli,\nipsum ingrediuntur, ut cernunt oculi,\net inde revertuntur graciis repleti.\n\nStella splendens in monte ut solis radium,\nmiraculis serrato, exaudi populum.",
+  "text_scope": "Nakarat + ilk kıta + nakarat; sonraki kıtalar dahil değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXIIr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_12.html",
+      "kind": "facsimile",
+      "locator": "XXIIr"
+    },
+    {
+      "label": "Yazmayı aç · XXIIv",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_91.html",
+      "kind": "facsimile",
+      "locator": "XXIIv"
+    },
+    {
+      "label": "Yazmayı aç · XXIIIr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+      "kind": "facsimile",
+      "locator": "XXIIIr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXIIr, XXIIv, XXIIIr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "stella-splendens",
+  "collection": "mortem",
+  "title": "Stella splendens",
+  "translation_tr": "Dağda güneş ışını gibi parlayan yıldız,\nmucizelerle dolu bu sarp dağda halkının sesini işit.\n\nBütün halklar sevinçle buraya akın eder:\nzenginler ve yoksullar, büyükler ve küçükler.\nGözlerin gördüğü gibi içeri girerler\nve oradan lütufla dolmuş olarak dönerler.\n\nDağda güneş ışını gibi parlayan yıldız,\nmucizelerle dolu bu sarp dağda halkının sesini işit.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "987e0574a8c215aaec74d884314d02fe20a4d358e64683ef03b0477f2ec58bdf"
+}

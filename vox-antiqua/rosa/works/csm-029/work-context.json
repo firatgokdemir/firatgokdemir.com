@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "Nas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.\n\nPer quant' eu dizer oý a muitos que foron y, na santa Gessemani foron achadas figuras da Madre de Deus, assi que non foron de pinturas.\n\nNas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 43v a",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-43v.jpg/full/2960,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 43v a"
+    },
+    {
+      "label": "Yazmayı aç · f. 44r",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-44r.jpg/full/3216,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 44r"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=344",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 43v a",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-029",
+  "collection": "rosa",
+  "title": "Nas mentes sempre teer",
+  "translation_tr": "Bakire’nin suretlerini her zaman\nzihnimizde tutmalıyız;\nçünkü sert taşlar bile\nonları kabul etti.\n\nOraya giden birçok kişiden duyduğuma göre,\nkutsal Getsemani’de\nTanrı’nın Annesinin suretleri bulunmuş;\nöyle suretler ki\nboyayla yapılmış değillerdi.\n\nBakire’nin suretlerini her zaman\nzihnimizde tutmalıyız;\nçünkü sert taşlar bile\nonları kabul etti.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "6de0bd001b2aec7b622f9e3875a9d28e4bf9b619dd587b92bef742980beb9c1b",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

@@ -1,0 +1,36 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Alleluia!\nO virga mediatrix,\nsancta viscera tua\nmortem superaverunt\net venter tuus omnes creaturas\nilluminavit\nin pulchro flore de suavissima integritate\nclausi pudoris tui\norto.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · R 473vb",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450581",
+      "kind": "facsimile",
+      "locator": "R 473vb"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2014/10/alleluia-o-virga-mediatrix-alleluia-verse.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=15517",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "R 473vb",
+  "text_source": "https://www.hildegard-society.org/2014/10/alleluia-o-virga-mediatrix-alleluia-verse.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "alleluia-o-virga-mediatrix",
+  "collection": "viriditas",
+  "title": "Alleluia! O virga mediatrix",
+  "translation_tr": "Alleluia!\nEy aracılık eden dal,\nkutsal rahmin ölümü yendi;\nrahmin bütün yaratılmışları aydınlattı:\nkorunmuş iffetinin en tatlı bütünlüğünden doğan\ngüzel çiçek aracılığıyla.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "e60214266af4512077fd9cf9ad0e382902e15397df07e21ece6fa5fc07c03991"
+}

@@ -1,0 +1,31 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Laudemus virginem mater est.\nEt eius filius Ihesus est.\n\nPlangamus scelera acriter.\nSperantes in Ihesum iugiter.",
+  "text_scope": "Projede kullanılan iki kısa kıta.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXIIIr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+      "kind": "facsimile",
+      "locator": "XXIIIr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXIIIr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "laudemus-virginem",
+  "collection": "mortem",
+  "title": "Laudemus virginem",
+  "translation_tr": "Bakireyi övelim; o bir annedir.\nVe onun oğlu İsa’dır.\n\nGünahlarımız için içtenlikle yas tutalım;\nsürekli İsa’ya umut bağlayalım.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "7d90ad5bc9007b1decc6c4178c21f5442ce091b26e2b5c974ae63000e570fb33"
+}

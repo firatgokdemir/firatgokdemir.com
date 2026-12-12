@@ -1,0 +1,714 @@
+{
+  "collection": "mortem",
+  "date": "2026-12-12",
+  "review_status": "provisional",
+  "works": [
+    {
+      "id": "o-virgo-splendens",
+      "title": "O virgo splendens",
+      "order": 1,
+      "collection": "mortem",
+      "scope": "Kaynak transkripsiyondaki ana ezginin tamamı; serbest ölçü, tek ses. Kanon girişleri yoktur.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/o-virgo-splendens/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/o-virgo-splendens/o-virgo-splendens-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/o-virgo-splendens/o-virgo-splendens.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/o-virgo-splendens/o-virgo-splendens-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/o-virgo-splendens/o-virgo-splendens.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "4448e6750b187fc41b2167e3e4309c9227c8ff8259955dc22749ab123cded751",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "O Virgo splendens hic in monte celso,\nmiraculis serrato fulgentibus ubique,\nquem fideles conscendunt universi.\nEya pietatis oculo placato,\ncerne ligatos fune peccatorum,\nne infernorum ictibus graventur,\nsed cum beatis tua prece vocentur.",
+        "text_scope": "İlahinin yedi satırlık çalışma metni.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXIv",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_90.html",
+            "kind": "facsimile",
+            "locator": "XXIv"
+          },
+          {
+            "label": "Yazmayı aç · XXIIr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_12.html",
+            "kind": "facsimile",
+            "locator": "XXIIr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXIv, XXIIr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "o-virgo-splendens",
+        "collection": "mortem",
+        "title": "O virgo splendens",
+        "translation_tr": "Ey bu yüksek, her yanı mucizelerle parlayan sarp dağda ışıldayan Bakire,\nbütün imanlıların tırmandığı bu yerde,\nmerhametli ve yumuşak bir bakışla\n günahların ipiyle bağlanmış olanlara bak;\ncehennemin darbeleri altında ezilmesinler,\nduan sayesinde kutluların arasına çağrılsınlar.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "d6a8c013aa699eb3d1881e9552535172f12e45574445f1a68f7983f9a9050976"
+      }
+    },
+    {
+      "id": "stella-splendens",
+      "title": "Stella splendens",
+      "order": 2,
+      "collection": "mortem",
+      "scope": "Çok sesli eserin yalnızca birinci ses ana ezgisi; nakarat ve ilk kıta, ikinci ses yok.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/stella-splendens/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/stella-splendens/stella-splendens-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/stella-splendens/stella-splendens.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/stella-splendens/stella-splendens-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/stella-splendens/stella-splendens.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "2e52d25ea8cf837f888a25ba654802408e16fbe6798ed7bbcd27ffd2628840b9",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Stella splendens in monte ut solis radium,\nmiraculis serrato, exaudi populum.\n\nConcurrunt universi gaudentes populi,\ndivites et egeni, grandes et parvuli,\nipsum ingrediuntur, ut cernunt oculi,\net inde revertuntur graciis repleti.\n\nStella splendens in monte ut solis radium,\nmiraculis serrato, exaudi populum.",
+        "text_scope": "Nakarat + ilk kıta + nakarat; sonraki kıtalar dahil değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXIIr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_12.html",
+            "kind": "facsimile",
+            "locator": "XXIIr"
+          },
+          {
+            "label": "Yazmayı aç · XXIIv",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_91.html",
+            "kind": "facsimile",
+            "locator": "XXIIv"
+          },
+          {
+            "label": "Yazmayı aç · XXIIIr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+            "kind": "facsimile",
+            "locator": "XXIIIr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXIIr, XXIIv, XXIIIr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "stella-splendens",
+        "collection": "mortem",
+        "title": "Stella splendens",
+        "translation_tr": "Dağda güneş ışını gibi parlayan yıldız,\nmucizelerle dolu bu sarp dağda halkının sesini işit.\n\nBütün halklar sevinçle buraya akın eder:\nzenginler ve yoksullar, büyükler ve küçükler.\nGözlerin gördüğü gibi içeri girerler\nve oradan lütufla dolmuş olarak dönerler.\n\nDağda güneş ışını gibi parlayan yıldız,\nmucizelerle dolu bu sarp dağda halkının sesini işit.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "987e0574a8c215aaec74d884314d02fe20a4d358e64683ef03b0477f2ec58bdf"
+      }
+    },
+    {
+      "id": "laudemus-virginem",
+      "title": "Laudemus virginem",
+      "order": 3,
+      "collection": "mortem",
+      "scope": "Kanonun ana ezgi çizgisi, iki metin kıtası için iki çevrim; kanon girişleri yok.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/laudemus-virginem/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/laudemus-virginem/laudemus-virginem-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/laudemus-virginem/laudemus-virginem.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/laudemus-virginem/laudemus-virginem-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/laudemus-virginem/laudemus-virginem.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "cdb5550010bca89a180aa7ef19cdd5cb69d3cc1eeb02d827b36500c2e88272df",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Laudemus virginem mater est.\nEt eius filius Ihesus est.\n\nPlangamus scelera acriter.\nSperantes in Ihesum iugiter.",
+        "text_scope": "Projede kullanılan iki kısa kıta.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXIIIr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+            "kind": "facsimile",
+            "locator": "XXIIIr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXIIIr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "laudemus-virginem",
+        "collection": "mortem",
+        "title": "Laudemus virginem",
+        "translation_tr": "Bakireyi övelim; o bir annedir.\nVe onun oğlu İsa’dır.\n\nGünahlarımız için içtenlikle yas tutalım;\nsürekli İsa’ya umut bağlayalım.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "7d90ad5bc9007b1decc6c4178c21f5442ce091b26e2b5c974ae63000e570fb33"
+      }
+    },
+    {
+      "id": "splendens-ceptigera",
+      "title": "Splendens ceptigera",
+      "order": 4,
+      "collection": "mortem",
+      "scope": "Kanonun ana ezgi çizgisi, iki metin kıtası için iki çevrim; kanon girişleri yok.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/splendens-ceptigera/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/splendens-ceptigera/splendens-ceptigera-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/splendens-ceptigera/splendens-ceptigera.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/splendens-ceptigera/splendens-ceptigera-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/splendens-ceptigera/splendens-ceptigera.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "617b419067a0b5bd82cbdde530dc4b078f61a59fe32f26f57928077ce98574f5",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Splendens ceptigera,\nnostri sis advocata,\nvirgo puerpera.\n\nTundentes pectora,\ncrimina confitentes,\nsimus altissimo.",
+        "text_scope": "Projede kullanılan iki kısa kıta.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXIIIr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+            "kind": "facsimile",
+            "locator": "XXIIIr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXIIIr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "splendens-ceptigera",
+        "collection": "mortem",
+        "title": "Splendens ceptigera",
+        "translation_tr": "Ey ışıldayan, asa taşıyan,\nbizim savunucumuz ol,\ney doğum yapmış Bakire.\n\nGöğsümüzü döverek,\nsuçlarımızı itiraf ederek\nYüceler Yücesi’ne ait olalım.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "3abd03db41524ed504f5fdff51310229d55194d95bd316b632249a7b6ac3ca4f"
+      }
+    },
+    {
+      "id": "los-set-gotxs",
+      "title": "Los set gotxs",
+      "order": 5,
+      "collection": "mortem",
+      "scope": "Başlangıcın iki ezgi cümlesi ve 3/4 Ave Maria bölümü; bir kıtanın müzik çevrimi. Tüm metin kıtaları değil.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/los-set-gotxs/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/los-set-gotxs/los-set-gotxs-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/los-set-gotxs/los-set-gotxs.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/los-set-gotxs/los-set-gotxs-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/los-set-gotxs/los-set-gotxs.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "21569819b00d2c8b56911c4101286978b10472ab15ff2683740302eb7c500e27",
+      "context": {
+        "language": "Katalanca ve Latince",
+        "lang": "ca",
+        "text_kind": "vocal",
+        "original": "Los set gotxs recomptarem\net devotament xantant,\nhumilment saludarem\nla dolça verge Maria.\n\nAve Maria, gracia plena,\nDominus tecum, Virgo serena.",
+        "text_scope": "Giriş ve Ave Maria nakaratı; yedi sevincin bütün kıtaları değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXIIIv",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_14.html",
+            "kind": "facsimile",
+            "locator": "XXIIIv"
+          },
+          {
+            "label": "Yazmayı aç · XXIVr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_132.html",
+            "kind": "facsimile",
+            "locator": "XXIVr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXIIIv, XXIVr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "los-set-gotxs",
+        "collection": "mortem",
+        "title": "Los set gotxs",
+        "translation_tr": "Yedi sevinci bir bir anacağız;\nadanmışlıkla şarkı söyleyerek\ntatlı Bakire Meryem’i\nalçakgönüllülükle selamlayacağız.\n\nSelam sana Meryem, lütufla dolu olan;\nRab seninledir, ey huzur saçan Bakire.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "6bb101ffdfbd0f744f597edb47182c90cb580a7ae1afe18813ec6cc54c26b575"
+      }
+    },
+    {
+      "id": "cuncti-simus",
+      "title": "Cuncti simus concanentes",
+      "order": 6,
+      "collection": "mortem",
+      "scope": "Ana ezgi, açılış nakaratı ve ilk kıtanın müzik çevrimi; tüm kıtalar değil.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/cuncti-simus/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/cuncti-simus/cuncti-simus-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/cuncti-simus/cuncti-simus.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/cuncti-simus/cuncti-simus-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/cuncti-simus/cuncti-simus.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "8f589e144ef1f64d9276b5b8e16f07b642358c168f93bc069178ae191d0c64f7",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Cuncti simus concanentes: Ave Maria.\n\nVirgo sola existente en affuit angelus,\nGabriel est appellatus atque missus celitus.\nClara facieque dixit: Ave Maria.\n\nCuncti simus concanentes: Ave Maria.",
+        "text_scope": "Nakarat + ilk kıta + nakarat; sonraki kıtalar dahil değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXIVr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_132.html",
+            "kind": "facsimile",
+            "locator": "XXIVr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXIVr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "cuncti-simus",
+        "collection": "mortem",
+        "title": "Cuncti simus concanentes",
+        "translation_tr": "Hep birlikte söyleyelim: Selam sana Meryem.\n\nBakire tek başınayken, işte bir melek göründü;\nadı Cebrail’di, gökten gönderilmişti.\nAydınlık bir yüzle şöyle dedi: Selam sana Meryem.\n\nHep birlikte söyleyelim: Selam sana Meryem.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "b72727f9e21a39786397a49f0a5ab7633c4a162d92d547f0da288d7f8b0f4d0e"
+      }
+    },
+    {
+      "id": "polorum-regina",
+      "title": "Polorum regina",
+      "order": 7,
+      "collection": "mortem",
+      "scope": "Tek sesli ana ezgi; nakarat ve ilk kıta çevrimi, tüm kıtalar değil.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/polorum-regina/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/polorum-regina/polorum-regina-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/polorum-regina/polorum-regina.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/polorum-regina/polorum-regina-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/polorum-regina/polorum-regina.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "f40ec9e50fa84330d7c7680535dceb344206665e93c77dfa237c62e6c96dbc6f",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Polorum regina omnium nostra.\nStella matutina, dele scelera.\n\nAnte partum virgo Deo gravida.\nAnte partum virgo Deo gravida.\nSemper permansisti inviolata.\n\nStella matutina, dele scelera.",
+        "text_scope": "Nakarat, ilk kıta ve kapanış nakaratı; sonraki kıtalar dahil değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXIVv",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_59.html",
+            "kind": "facsimile",
+            "locator": "XXIVv"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXIVv",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "polorum-regina",
+        "collection": "mortem",
+        "title": "Polorum regina",
+        "translation_tr": "Ey göklerin kraliçesi, hepimizin kraliçesi;\nsabah yıldızı, günahlarımızı sil.\n\nDoğumdan önce de bakireydin, Tanrı’yı rahminde taşıyordun.\nDoğumdan önce de bakireydin, Tanrı’yı rahminde taşıyordun.\nHer zaman dokunulmamış olarak kaldın.\n\nSabah yıldızı, günahlarımızı sil.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "f9e1960ab75dd6839f2a8bd2a9ab71ea1d2c044765623704d37cf7bcbf3855d9"
+      }
+    },
+    {
+      "id": "mariam-matrem",
+      "title": "Mariam matrem virginem",
+      "order": 8,
+      "collection": "mortem",
+      "scope": "Çok sesli eserin yalnızca birinci ses ana ezgisi: nakarat ve bir kıtanın müzik çevrimi. İkinci ve üçüncü ses yoktur.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/mariam-matrem/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/mariam-matrem/mariam-matrem-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/mariam-matrem/mariam-matrem.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/mariam-matrem/mariam-matrem-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/mariam-matrem/mariam-matrem.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "68dc6be609d11865eb31e1040ecac948f5f904a3c52cca57eb5e2802f0e3fde0",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Mariam matrem virginem attollite,\nIhesum Christum extollite concorditer.\n\nMaria seculi asilum, defende nos.\nIhesu totum refugium, exaudi nos.\nIam estis nos totaliter diffugium,\ntotum mundi confugium realiter.",
+        "text_scope": "Nakarat ve ilk kıta çalışma metni; sonraki kıtalar dahil değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXVr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_92.html",
+            "kind": "facsimile",
+            "locator": "XXVr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXVr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "mariam-matrem",
+        "collection": "mortem",
+        "title": "Mariam matrem virginem",
+        "translation_tr": "Bakire anne Meryem’i yüceltin;\nİsa Mesih’i hep bir ağızdan övün.\n\nEy dünyanın sığınağı Meryem, bizi koru.\nEy bütün sığınışların karşılığı İsa, bizi işit.\nArtık siz bizim eksiksiz sığınağımızsınız;\ngerçekten bütün dünyanın sığınacağı yersiniz.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "5264bf20bfc58058c07c9e30b64b921eee284fd8b7e44f491f29428ee6c933c7"
+      }
+    },
+    {
+      "id": "imperayritz",
+      "title": "Imperaytritz de la ciutat joyosa",
+      "order": 9,
+      "collection": "mortem",
+      "scope": "İki metinli çok sesli eserin yalnızca üst sesinin ilk kıta müzik çevrimi; tenor sesi eklenmedi. Tarihsel yazım modern çalışma metni olarak normalleştirildi.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/imperayritz/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/imperayritz/imperayritz-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/imperayritz/imperayritz.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/imperayritz/imperayritz-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/imperayritz/imperayritz.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "d62485de669865b22890b0525e02cbb9465167945d380e9abe5b1f4e0219756b",
+      "context": {
+        "language": "Ortaçağ Oksitancası / Katalancası",
+        "lang": "oc",
+        "text_kind": "vocal",
+        "original": "Imperaytritz de la ciutat joyosa,\nde paradis amb tot gaug eternal,\nneta de crims de virtutz habundosa,\nmayre de Déu per obra divinal.\nVerges plasent amb fas angelical,\naxi com sotz a Déu molt graciosa,\nplaçaus estar als fidels piadosa,\npreyan per lor al rey celestial.",
+        "text_scope": "Üst sesin ilk kıtası; ikinci sesin metni ve sonraki kıtalar dahil değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXVv",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_15.html",
+            "kind": "facsimile",
+            "locator": "XXVv"
+          },
+          {
+            "label": "Yazmayı aç · XXVIr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_133.html",
+            "kind": "facsimile",
+            "locator": "XXVIr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXVv, XXVIr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "imperayritz",
+        "collection": "mortem",
+        "title": "Imperaytritz de la ciutat joyosa",
+        "translation_tr": "Sevinçli şehrin imparatoriçesi,\nsonsuz sevincin bulunduğu cennetin hükümdarı;\nsuçtan arınmış, erdemlerle dolu,\ntanrısal kudretle Tanrı’nın annesi olmuş olan.\nMelek yüzlü, hoşnutluk veren Bakire,\nTanrı katında böylesine sevgili olduğun gibi,\ninanlılara merhamet göstermeyi de dile;\nonlar için göksel Kral’a yakar.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "81e42700d2d8c7f0170322e359f97ccf553ff0ad9eda2f6d507b00601274469d"
+      }
+    },
+    {
+      "id": "ad-mortem-festinamus",
+      "title": "Ad mortem festinamus",
+      "order": 10,
+      "collection": "mortem",
+      "scope": "Pilot: başlangıç nakaratı, ilk kıtanın iki cümlesi ve kapanışı, ardından yazmadaki Iterum ad mortem işaretinin açık nakarat dönüşü. Tüm kıtaların icrası değildir.",
+      "kind": "Kapsamı belirtilmiş çalışma",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "mortem/works/ad-mortem-festinamus/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "mortem/works/ad-mortem-festinamus/ad-mortem-festinamus.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "0967fad6e276fa2fdddc27f4a5b862034dda7349074af7165efcfe39dbc5499e",
+      "context": {
+        "language": "Latince",
+        "lang": "la",
+        "text_kind": "vocal",
+        "original": "Ad mortem festinamus,\npeccare desistamus.\nPeccare desistamus.\n\nScribere proposui de contemptu mundano,\nut degentes seculi non mulcentur in vano.\nIam est hora surgere a sompno mortis pravo,\na sompno mortis pravo.\n\nAd mortem festinamus,\npeccare desistamus.\nPeccare desistamus.",
+        "text_scope": "Pilot kayıttaki nakarat + Scribere proposui kıtası + nakarat; bütün kıtalar değildir.",
+        "source_links": [
+          {
+            "label": "Yazmayı aç · XXVIv",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_93.html",
+            "kind": "facsimile",
+            "locator": "XXVIv"
+          },
+          {
+            "label": "Yazmayı aç · XXVIIr",
+            "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_94.html",
+            "kind": "facsimile",
+            "locator": "XXVIIr"
+          },
+          {
+            "label": "Metinlerin karşılaştırma kaynağı",
+            "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+            "kind": "text_reference"
+          }
+        ],
+        "manuscript_reference": "Montserrat, MS 1; XXVIv, XXVIIr",
+        "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+        "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+        "id": "ad-mortem-festinamus",
+        "collection": "mortem",
+        "title": "Ad mortem festinamus",
+        "translation_tr": "Ölüme doğru acele ediyoruz;\ngünah işlemekten vazgeçelim.\nGünah işlemekten vazgeçelim.\n\nDünyaya bağlanışı küçümsemek üzerine yazmaya karar verdim;\ndünyada yaşayanlar boş şeylerle oyalanmasın diye.\nArtık ölümün uğursuz uykusundan kalkma vaktidir;\nölümün uğursuz uykusundan.\n\nÖlüme doğru acele ediyoruz;\ngünah işlemekten vazgeçelim.\nGünah işlemekten vazgeçelim.",
+        "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+        "translation_status": "editorial_AI_assisted_meaning_translation",
+        "philological_review_complete": false,
+        "original_sha256": "b94a2862e1288ad8c667948b95362ed3478faa12076c98c4910322f26eb1b0b0"
+      }
+    }
+  ],
+  "bonus": []
+}

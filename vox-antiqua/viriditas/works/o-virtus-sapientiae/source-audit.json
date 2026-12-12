@@ -1,0 +1,23 @@
+{
+  "id": "o-virtus-sapientiae",
+  "title": "O virtus Sapientiae",
+  "gregobase_id": 15513,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15513",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=15513",
+  "source_sha256": "57e32ddcb6405ef719abdb264e38629d8f1333f737e25c45a421dfd595213688",
+  "input_file": "research/inputs/o-virtus-sapientiae.gabc",
+  "header": {
+    "name": "O virtus sapientiae",
+    "office-part": "Varia",
+    "transcriber": "Tran Dinh"
+  },
+  "manuscript_location": "R 466rb",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 1,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 170,
+  "main_chant_pitched_events": 170,
+  "auxiliary_psalm_tone_removed": false
+}

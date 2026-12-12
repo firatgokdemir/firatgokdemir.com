@@ -1,0 +1,156 @@
+{
+  "source_ids": [
+    "BNF-FR844",
+    "AUBRY-1907"
+  ],
+  "printed_pages": [
+    21,
+    22
+  ],
+  "scope": "Belirtilen Aubry sayfalarındaki bütün gövdeler ve basılı sonlar; geçici tam edisyon okuması.",
+  "reading_kind": "full_edition_reading",
+  "review_status": "provisional",
+  "critical_review_complete": false,
+  "source_score_sha256": "1cce20c8e13cd59971cbb2f226b58934bab2f3f05a0b76ee4a422ccc1e4de198",
+  "source_reading": {
+    "edition": "Aubry 1907",
+    "printed_pages": [
+      21,
+      22
+    ],
+    "pdf_page_indices": [
+      31,
+      32
+    ],
+    "clef": "tenor C clef",
+    "clef_map": {},
+    "input_pitch_mode": "actual_written_pitch",
+    "staff_grid": "Actual written pitches, already resolved from the printed clefs",
+    "staff_grid_sections": {
+      "I-pickup": [
+        "F3:2/3 G3:1/3"
+      ],
+      "I": [
+        "F3:1 E3:1 D3:1",
+        "F3:1/3 E3:2/3 F3:2/3 G3:1/3 A3:1",
+        "G3:1 F3:1 E3:1/3 D3:2/3",
+        "F3:2 R:1"
+      ],
+      "II-pickup": [
+        "F3:1"
+      ],
+      "II": [
+        "F3:1/3 E3:2/3 F3:1 D3:1",
+        "F3:1/3 E3:2/3 F3:1 G3:1",
+        "A3:2 B3:1",
+        "C4:2 F3:1",
+        "G3:2 F3:1/3 E3:2/3",
+        "D3:2 R:1"
+      ],
+      "III": [
+        "D4:3",
+        "C4:2 B3:1/3 A3:2/3",
+        "G3:3",
+        "G3:2 R:1",
+        "C4:1 C4:1/3 B3:2/3 C4:1",
+        "D4:1 C4:1 B3:1",
+        "A3:2 B3:1",
+        "G3:1 R:1 R:1"
+      ],
+      "IV-pickup": [
+        "Bb3:1"
+      ],
+      "IV": [
+        "Bb3:2 A3:1",
+        "Bb3:2 A3:1/3 G3:2/3",
+        "F3:2 G3:1",
+        "F3:2 R:1",
+        "D4:1 E4:1 D4:1",
+        "C4:1/3 B3:2/3 A3:2",
+        "C4:1 C4:1/3 Bb3:2/3 C4:1/3 D4:2/3",
+        "Bb3:2 A3:1",
+        "G3:2 R:1"
+      ],
+      "ouvert": [
+        "F3:1 F3:1/3 E3:2/3 F3:1",
+        "G3:1 F3:2",
+        "C3:1 F3:2",
+        "F3:3"
+      ],
+      "clos": [
+        "F3:1 F3:1/3 E3:2/3 F3:1/3 G3:2/3",
+        "F3:1/3 E3:2/3 D3:2",
+        "D3:3"
+      ]
+    },
+    "staff_shift_diatonic": 0,
+    "written_sections": {
+      "I-pickup": [
+        "F3:2/3 G3:1/3"
+      ],
+      "I": [
+        "F3:1 E3:1 D3:1",
+        "F3:1/3 E3:2/3 F3:2/3 G3:1/3 A3:1",
+        "G3:1 F3:1 E3:1/3 D3:2/3",
+        "F3:2 R:1"
+      ],
+      "II-pickup": [
+        "F3:1"
+      ],
+      "II": [
+        "F3:1/3 E3:2/3 F3:1 D3:1",
+        "F3:1/3 E3:2/3 F3:1 G3:1",
+        "A3:2 B3:1",
+        "C4:2 F3:1",
+        "G3:2 F3:1/3 E3:2/3",
+        "D3:2 R:1"
+      ],
+      "III": [
+        "D4:3",
+        "C4:2 B3:1/3 A3:2/3",
+        "G3:3",
+        "G3:2 R:1",
+        "C4:1 C4:1/3 B3:2/3 C4:1",
+        "D4:1 C4:1 B3:1",
+        "A3:2 B3:1",
+        "G3:1 R:1 R:1"
+      ],
+      "IV-pickup": [
+        "Bb3:1"
+      ],
+      "IV": [
+        "Bb3:2 A3:1",
+        "Bb3:2 A3:1/3 G3:2/3",
+        "F3:2 G3:1",
+        "F3:2 R:1",
+        "D4:1 E4:1 D4:1",
+        "C4:1/3 B3:2/3 A3:2",
+        "C4:1 C4:1/3 Bb3:2/3 C4:1/3 D4:2/3",
+        "Bb3:2 A3:1",
+        "G3:2 R:1"
+      ],
+      "ouvert": [
+        "F3:1 F3:1/3 E3:2/3 F3:1",
+        "G3:1 F3:2",
+        "C3:1 F3:2",
+        "F3:3"
+      ],
+      "clos": [
+        "F3:1 F3:1/3 E3:2/3 F3:1/3 G3:2/3",
+        "F3:1/3 E3:2/3 D3:2",
+        "D3:3"
+      ]
+    },
+    "transposition_semitones": 12,
+    "critical_review_complete": false,
+    "reading_kind": "full_edition_reading",
+    "key_policy": "B-flat signature in IV; printed B-natural in IV bar 6; signature restored next bar",
+    "editorial_decisions": [
+      "Four puncta; the notated I, II and IV pickups are separate one-quarter partial measures and occur on both passes. Preceding cadences are not shortened.",
+      "Literal Aubry rhythm retained, including C-quarter/F-half in the ouvert and IV bar 6 A-half. Modern comparison notation distributes those durations differently.",
+      "IV B-natural is scoped to its printed bar; the following B returns to the B-flat signature. This accidental policy remains provisional pending manuscript collation."
+    ],
+    "previous_study_sha256": "a43d7929570dfc0a2cc3c450e48ad5e5f8bfc5b079c5c12cb7f6bbbab32aea44"
+  },
+  "external_service_calls": 0
+}

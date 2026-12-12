@@ -1,0 +1,43 @@
+{
+  "csm_number": 24,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "F Ionian",
+  "refrain_source_chunks": 1,
+  "refrain_text_boundary_similarity": 1.0,
+  "source_chunk_pitch_counts": [
+    24,
+    26,
+    24
+  ],
+  "initial_pitch_fixture": [
+    "A4",
+    "Bb4",
+    "A4",
+    "G4",
+    "F4",
+    "F4",
+    "G4",
+    "A4",
+    "E4",
+    "D4",
+    "C4",
+    "E4"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/093small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob017small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+  "oxford_refrain": "Madre de Deus, non pod’ errar/quen en ti á fiança.",
+  "manuscript_locations": "T24 ,  E24 ,  To17",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

@@ -1,0 +1,136 @@
+{
+  "checked_on": "2026-12-10",
+  "sources": [
+    {
+      "id": "BL-ADD29987",
+      "title": "Add MS 29987",
+      "publisher": "British Library Archives and Manuscripts Catalogue",
+      "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+      "access": "Catalogue read 2026-12-10; individual manuscript notation not critically transcribed",
+      "supports": "Italian collection and named dances; catalogue dates aggregate contents to 14th–16th centuries",
+      "limits": "A manuscript date range is not an exact composition date. BL folio numbering and the available facsimile index differ by one leaf."
+    },
+    {
+      "id": "SPIELLEUT-FACSIMILE",
+      "title": "Facsimiles: London British Library Add. 29987",
+      "publisher": "Spielleut.de, host of facsimiles supplied with British Library permission",
+      "url": "https://www.spielleut.de/facs_29987.htm",
+      "access": "Index read; new manuscript leaves not independently checked note by note",
+      "redistribute": false,
+      "limits": "Images explicitly reserved to British Library; not copied into deliverable."
+    },
+    {
+      "id": "SPIELLEUT-EDITIONS",
+      "title": "Musik des Mittelalters — working notation PDFs",
+      "publisher": "Spielleut.de",
+      "url": "https://www.spielleut.de/musik.htm",
+      "access": "Saltarello I–IV and Manfredina PDFs visually inspected as comparison aids; Lamento and Trotto PDFs retrieved",
+      "redistribute": false,
+      "limits": "Modern editions can differ in numbering, register and rhythm. These PDFs are not distributed; no third-party MP3 was used."
+    },
+    {
+      "id": "APEMUTAM-INDEX",
+      "title": "Danses et estampies: Additional 29987",
+      "publisher": "APEMUTAM, instruments médiévaux",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/estampit.html",
+      "access": "Creator-hosted edition index read; MIDI files fetched directly",
+      "limits": "Modern arranged MIDI files; licence not established. Only the selected monophonic lead-note facts are re-encoded, not accompaniment, timbres or performance audio. Commercial edition review remains open."
+    },
+    {
+      "id": "LATROBE-LAMENTO",
+      "title": "Lamento di Tristano",
+      "publisher": "La Trobe University Medieval Music Database",
+      "url": "https://www.lib.latrobe.edu.au/MMDB/anon/H0010007.HTM",
+      "access": "Record read; bibliography and facsimile citations read, publications themselves not independently reviewed",
+      "supports": "Anonymous work and manuscript association; secondary bibliography only for historical edition comparison"
+    },
+    {
+      "id": "APEMUTAM-SALT1",
+      "title": "Salt1 — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/Salt1.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "b0a481afd0739029479ee0edba526264e765dd3e6da3d4be97381429952b3b1f",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    },
+    {
+      "id": "APEMUTAM-SALT2",
+      "title": "Salt2 — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/Salt2.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "f3e7268d51b84efdfcd75ab55f830013cef5cd16d1780cbaf8e0522032873f78",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    },
+    {
+      "id": "APEMUTAM-SALT3",
+      "title": "Salt3 — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/Salt3.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "60016c2e35d97da0e70b5dfb2f06bee24b34cc3e68e817419005095848269557",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    },
+    {
+      "id": "APEMUTAM-SALT4",
+      "title": "Salt4 — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/Salt4.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "19efcb97f8094aff5d08fda3939c6f7656a7b826ec3bca41e1b6c4b0a7dd686f",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    },
+    {
+      "id": "APEMUTAM-LAMENTO",
+      "title": "lamento — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/lamento.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "eaa35ff9113f48d1ea89bdfae0d2b6ac13d80b316fffec4dcf893480ea780d23",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    },
+    {
+      "id": "APEMUTAM-MANFREDINA",
+      "title": "manfredina — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/manfredina.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "dae64b073a2c572fe631b2f1c65d488c888d2efafa408598b4d3d72c69dd8f08",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    },
+    {
+      "id": "APEMUTAM-TROTTO",
+      "title": "trotto — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/trotto.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "d245a812c4f3334e3b74c6d5c7b9f44b121d4c8dee12bf67f28a2b58e62b44d3",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    },
+    {
+      "id": "APEMUTAM-GHAETTA",
+      "title": "ghaetta — modern digital working reading",
+      "publisher": "APEMUTAM",
+      "url": "https://www.apemutam.org/instrumentsmedievaux/PartMed/estampit/ghaetta.mid",
+      "access": "MIDI parsed locally; not used as an audio recording",
+      "sha256": "e2933b0a5a64a924703292030e9c3e1fe4a28462720b240efa288d7192bcc904",
+      "redistribute": false,
+      "license": "Not established; raw source file is excluded from project ZIP",
+      "limitations": "48-quarter-note opening excerpt of one lead track only; nominal duration reconstructed from note onsets. Other voices, source velocity, instruments and articulation discarded."
+    }
+  ]
+}

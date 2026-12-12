@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "Como Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.\n\nDesto direi un miragre que fez en Bretanna Santa Maria por huma dona mui sen sanna, en que muito bon costum'e muita bõa manna Deus posera, que quis dela seer seu vezyno.\n\nComo Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 35r a",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-35r.jpg/full/3128,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 35r a"
+    },
+    {
+      "label": "Yazmayı aç · f. 35v",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-35v.jpg/full/3000,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 35v"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=23",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=338",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 35r a",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=23",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-023",
+  "collection": "rosa",
+  "title": "Como Deus fez vyno d'agua",
+  "translation_tr": "Tanrı, ziyafet yöneticisinin önünde suyu şaraba çevirdiği gibi,\nAnnesi de daha sonra şarabı çoğalttı.\n\nBununla ilgili, Meryem’in Bretonya’da yaptığı bir mucizeyi anlatacağım:\nöfkeden uzak bir kadın için yaptı bunu.\nTanrı o kadına çok iyi huylar ve erdemler vermiş,\nonun yakını olmayı dilemişti.\n\nTanrı, ziyafet yöneticisinin önünde suyu şaraba çevirdiği gibi,\nAnnesi de daha sonra şarabı çoğalttı.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "af6c67b43433f890fc4ccb4dbf97d4c2ee60ce66c3be73190530950e03c782d6",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

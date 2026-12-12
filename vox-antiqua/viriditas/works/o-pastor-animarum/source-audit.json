@@ -1,0 +1,23 @@
+{
+  "id": "o-pastor-animarum",
+  "title": "O pastor animarum",
+  "gregobase_id": 19095,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=19095",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=19095",
+  "source_sha256": "440e981cdd4e7feb584a0e7c0ca93096121c4d11f014c42af98692f1686d5981",
+  "input_file": "research/inputs/o-pastor-animarum.gabc",
+  "header": {
+    "name": "O pastor animarum",
+    "office-part": "Antiphona",
+    "transcriber": "Christopher Tatum"
+  },
+  "manuscript_location": "R 466va (GregoBase: fol.466v)",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 6,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 121,
+  "main_chant_pitched_events": 121,
+  "auxiliary_psalm_tone_removed": false
+}

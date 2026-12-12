@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-12",
+  "title": "VIRIDITAS — Almanya / Ren",
+  "composer": "Hildegard von Bingen (1098–1179)",
+  "country_label": "modern geographic label, not medieval nationality",
+  "licence_claim": "GregoBase declares all chant transcriptions CC0; underlying edition/manuscript review remains separate",
+  "licence_url": "https://gregobase.selapa.net/?page_id=2",
+  "attribution_crosscheck": "https://www.hildegard-society.org/p/music.html",
+  "works": [
+    {
+      "id": "o-virtus-sapientiae",
+      "title": "O virtus Sapientiae",
+      "gregobase_id": 15513,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15513",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=15513",
+      "source_sha256": "57e32ddcb6405ef719abdb264e38629d8f1333f737e25c45a421dfd595213688",
+      "input_file": "research/inputs/o-virtus-sapientiae.gabc",
+      "header": {
+        "name": "O virtus sapientiae",
+        "office-part": "Varia",
+        "transcriber": "Tran Dinh"
+      },
+      "manuscript_location": "R 466rb",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 1
+    },
+    {
+      "id": "caritas-abundat",
+      "title": "Caritas abundat",
+      "gregobase_id": 15514,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15514",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=15514",
+      "source_sha256": "a9b69bf15f8ff47359120229be0046513b5d40282e782b8ec075da856775ffc1",
+      "input_file": "research/inputs/caritas-abundat.gabc",
+      "header": {
+        "name": "Caritas abundat",
+        "office-part": "Varia",
+        "transcriber": "Tran Dinh"
+      },
+      "manuscript_location": "D 157r; R 466v",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 2
+    },
+    {
+      "id": "o-frondens-virga",
+      "title": "O frondens virga",
+      "gregobase_id": 3258,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=3258",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=3258",
+      "source_sha256": "dbbb7a82c3e681279efe1989cb7514bd5d6d15dc5d25e8120d07f739e66cdf76",
+      "input_file": "research/inputs/o-frondens-virga.gabc",
+      "header": {
+        "name": "O frondens virga",
+        "office-part": "Antiphona",
+        "transcriber": "Sr. Maria Ruth",
+        "commentary": "Hildegard von Bingen"
+      },
+      "manuscript_location": "D 155r",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 3
+    },
+    {
+      "id": "o-quam-mirabilis",
+      "title": "O quam mirabilis est",
+      "gregobase_id": 15523,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15523",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=15523",
+      "source_sha256": "4db0021ab4e0b1d2352c339e0742fc6d8f50aa60fc95de62a9bfc900c86e14a1",
+      "input_file": "research/inputs/o-quam-mirabilis.gabc",
+      "header": {
+        "name": "O quam mirabilis",
+        "office-part": "Varia",
+        "transcriber": "Tran Dinh"
+      },
+      "manuscript_location": "R 466rb-va",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 4
+    },
+    {
+      "id": "o-aeterne-deus",
+      "title": "O aeterne Deus",
+      "gregobase_id": 3257,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=3257",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=3257",
+      "source_sha256": "d8f931a1e8264a2b2d710ae060c8d4ee499120ab8900f9867767e1d13390c539",
+      "input_file": "research/inputs/o-aeterne-deus.gabc",
+      "header": {
+        "name": "O aeterne Deus",
+        "office-part": "Antiphona",
+        "transcriber": "Sr. Maria Ruth",
+        "commentary": "Hildegard von Bingen"
+      },
+      "manuscript_location": "D 153r; R 466rb",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 5
+    },
+    {
+      "id": "o-pastor-animarum",
+      "title": "O pastor animarum",
+      "gregobase_id": 19095,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=19095",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=19095",
+      "source_sha256": "440e981cdd4e7feb584a0e7c0ca93096121c4d11f014c42af98692f1686d5981",
+      "input_file": "research/inputs/o-pastor-animarum.gabc",
+      "header": {
+        "name": "O pastor animarum",
+        "office-part": "Antiphona",
+        "transcriber": "Christopher Tatum"
+      },
+      "manuscript_location": "R 466va (GregoBase: fol.466v)",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 6
+    },
+    {
+      "id": "o-cruor-sanguinis",
+      "title": "O cruor sanguinis",
+      "gregobase_id": 20428,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=20428",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=20428",
+      "source_sha256": "2bedd38b0f1717970415606975fb43506550cdc48ede81dfb272945a4189e0cc",
+      "input_file": "research/inputs/o-cruor-sanguinis.gabc",
+      "header": {
+        "name": "O Cruor Sanguinis - Hildegard",
+        "office-part": "Antiphona",
+        "mode": "d",
+        "transcriber": "Christopher Jasper"
+      },
+      "manuscript_location": "R 466va",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 7
+    },
+    {
+      "id": "o-virga-ac-diadema",
+      "title": "O virga ac diadema",
+      "gregobase_id": 15522,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15522",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=15522",
+      "source_sha256": "6708808f3312e9d8a35ca771577d8976b16454a742f6e44532347025cea15b21",
+      "input_file": "research/inputs/o-virga-ac-diadema.gabc",
+      "header": {
+        "name": "O virga ac diadema",
+        "office-part": "Varia",
+        "transcriber": "Tran Dinh"
+      },
+      "manuscript_location": "D 156r-v (incomplete); R 473vb-474r",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 8
+    },
+    {
+      "id": "o-rubor-sanguinis",
+      "title": "O rubor sanguinis",
+      "gregobase_id": 15515,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15515",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=15515",
+      "source_sha256": "954030e66b9d99e97d867596218663bd365767bd149b7fc34ba7271a745edbfd",
+      "input_file": "research/inputs/o-rubor-sanguinis.gabc",
+      "header": {
+        "name": "O rubor sanguinis",
+        "office-part": "Varia",
+        "transcriber": "Tran Dinh"
+      },
+      "manuscript_location": "D 167r; R 471vb",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 9
+    },
+    {
+      "id": "alleluia-o-virga-mediatrix",
+      "title": "Alleluia! O virga mediatrix",
+      "gregobase_id": 15517,
+      "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15517",
+      "source_page": "https://gregobase.selapa.net/chant.php?id=15517",
+      "source_sha256": "688c8e9bbe36bb8e31d4c575d8c8ec0d93ad43c143ded58528da87565be2bd93",
+      "input_file": "research/inputs/alleluia-o-virga-mediatrix.gabc",
+      "header": {
+        "name": "Alleluia, O virga mediatrix",
+        "office-part": "Varia",
+        "transcriber": "Tran Dinh"
+      },
+      "manuscript_location": "R 473vb",
+      "reading_status": "provisional",
+      "critical_review_complete": false,
+      "order": 10
+    }
+  ],
+  "service_calls": 0,
+  "paid_generation_authorized": false
+}

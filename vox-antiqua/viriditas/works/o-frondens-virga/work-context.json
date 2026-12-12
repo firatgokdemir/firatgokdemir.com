@@ -1,0 +1,36 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "O frondens virga,\nin tua nobilitate stans\nsicut aurora procedit:\nnunc gaude et letare\net nos debiles dignare\na mala consuetudine liberare\natque manum tuam porrige\nad erigendum nos.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · D 155r",
+      "url": "https://data.idemdatabase.org/IE9129581/representation?fl_pid=FL9131010",
+      "kind": "facsimile",
+      "locator": "D 155r"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2014/10/o-frondens-virga-antiphon.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=3258",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "D 155r",
+  "text_source": "https://www.hildegard-society.org/2014/10/o-frondens-virga-antiphon.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "o-frondens-virga",
+  "collection": "viriditas",
+  "title": "O frondens virga",
+  "translation_tr": "Ey yeşeren dal,\nasaletinin içinde dimdik durup\nşafak gibi beliren!\nŞimdi sevin ve mutlu ol;\nbiz güçsüzleri\nkötü alışkanlıklardan kurtarmaya lütfet,\nbizi ayağa kaldırmak için\nelini uzat.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "f55ebf6d04470dd0ef09ed6e26495eefc028d4fbccd2621e3ba3bda16b0c2989"
+}

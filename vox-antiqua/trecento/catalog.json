@@ -1,0 +1,695 @@
+{
+  "collection": "trecento",
+  "date": "2026-12-12",
+  "review_status": "provisional",
+  "works": [
+    {
+      "id": "saltarello-i",
+      "title": "Saltarello I",
+      "order": 1,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/saltarello-i/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/saltarello-i/saltarello-i-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/saltarello-i/saltarello-i.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/saltarello-i/saltarello-i-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/saltarello-i/saltarello-i.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "e63b8c19ca450f9087d3a36b5d00c20e708d2f48876cf33a506f4bd190fe4a1b",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 62",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62.pdf",
+            "kind": "facsimile",
+            "locator": "62"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "saltarello-i",
+        "collection": "trecento",
+        "title": "Saltarello I",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "saltarello-ii",
+      "title": "Saltarello II",
+      "order": 2,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/saltarello-ii/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/saltarello-ii/saltarello-ii-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/saltarello-ii/saltarello-ii.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/saltarello-ii/saltarello-ii-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/saltarello-ii/saltarello-ii.json"
+        }
+      ],
+      "suno_candidates": [
+        {
+          "url": "https://suno.com/song/e5d84ebf-59ce-4626-a6ae-85d06dbe4039",
+          "label": "Eski Suno adayı 1"
+        },
+        {
+          "url": "https://suno.com/song/7c6245d4-049c-497e-9d2e-6aa1f57cab24",
+          "label": "Eski Suno adayı 2"
+        }
+      ],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "50e0350841206257c84c03cf388ce0777f87add72149306cdd3147a7d5bb30cb",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62v",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 62v",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62v.pdf",
+            "kind": "facsimile",
+            "locator": "62v"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "saltarello-ii",
+        "collection": "trecento",
+        "title": "Saltarello II",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "saltarello-iii",
+      "title": "Saltarello III",
+      "order": 3,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/saltarello-iii/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/saltarello-iii/saltarello-iii-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/saltarello-iii/saltarello-iii.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/saltarello-iii/saltarello-iii-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/saltarello-iii/saltarello-iii.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "f88a9de23c1ea89b8c430434600d988335c7e79fe246a4a98911390a8967fc6e",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62v, 63",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 62v",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62v.pdf",
+            "kind": "facsimile",
+            "locator": "62v"
+          },
+          {
+            "label": "Tıpkıbasımı aç · f. 63",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+            "kind": "facsimile",
+            "locator": "63"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "saltarello-iii",
+        "collection": "trecento",
+        "title": "Saltarello III",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "saltarello-iv",
+      "title": "Saltarello IV",
+      "order": 4,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/saltarello-iv/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/saltarello-iv/saltarello-iv-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/saltarello-iv/saltarello-iv.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/saltarello-iv/saltarello-iv-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/saltarello-iv/saltarello-iv.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "6f28becf8f9d5d997af847e59cec644268b0464be4d169f652cc5eb36fb29298",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63v",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 63v",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63v.pdf",
+            "kind": "facsimile",
+            "locator": "63v"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "saltarello-iv",
+        "collection": "trecento",
+        "title": "Saltarello IV",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "lamento-di-tristano",
+      "title": "Lamento di Tristano",
+      "order": 5,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/lamento-di-tristano/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/lamento-di-tristano/lamento-di-tristano-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/lamento-di-tristano/lamento-di-tristano.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/lamento-di-tristano/lamento-di-tristano-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/lamento-di-tristano/lamento-di-tristano.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "b3a4633967a3f608ae5edd0b5e368f8cc82e18186baf2acca22edad4cfbdb618",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 63",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+            "kind": "facsimile",
+            "locator": "63"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "lamento-di-tristano",
+        "collection": "trecento",
+        "title": "Lamento di Tristano",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-rotta",
+      "title": "La Rotta del Lamento di Tristano",
+      "order": 6,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/la-rotta/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/la-rotta/la-rotta-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/la-rotta/la-rotta.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/la-rotta/la-rotta-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/la-rotta/la-rotta.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "35e44d482f440c64d327905aa13b0f0e134610d4e3ab94811c290284bdd7b4a0",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 63",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+            "kind": "facsimile",
+            "locator": "63"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "la-rotta",
+        "collection": "trecento",
+        "title": "La Rotta del Lamento di Tristano",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "la-manfredina",
+      "title": "La Manfredina",
+      "order": 7,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/la-manfredina/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/la-manfredina/la-manfredina-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/la-manfredina/la-manfredina.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/la-manfredina/la-manfredina-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/la-manfredina/la-manfredina.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "c3cceeb496762fb23cb21f7534e8295ff30144312ce0bbe63ff4bd0f376c8762",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 63",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+            "kind": "facsimile",
+            "locator": "63"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "la-manfredina",
+        "collection": "trecento",
+        "title": "La Manfredina",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "rotta-della-manfredina",
+      "title": "La Rotta della Manfredina",
+      "order": 8,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/rotta-della-manfredina/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/rotta-della-manfredina/rotta-della-manfredina-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/rotta-della-manfredina/rotta-della-manfredina.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/rotta-della-manfredina/rotta-della-manfredina-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/rotta-della-manfredina/rotta-della-manfredina.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "d239e0a2fe66d7ab5cf064e2edb5646067cb55d074fd487198293c58a3baf6dc",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63, 63v",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 63",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+            "kind": "facsimile",
+            "locator": "63"
+          },
+          {
+            "label": "Tıpkıbasımı aç · f. 63v",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63v.pdf",
+            "kind": "facsimile",
+            "locator": "63v"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "rotta-della-manfredina",
+        "collection": "trecento",
+        "title": "La Rotta della Manfredina",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "trotto",
+      "title": "Trotto",
+      "order": 9,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/trotto/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/trotto/trotto-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/trotto/trotto.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/trotto/trotto-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/trotto/trotto.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "80b00262b28b705cb40edec747b48ab6dd06c3510b612254d9af1f31c7f4dedb",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62v",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 62v",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62v.pdf",
+            "kind": "facsimile",
+            "locator": "62v"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "trotto",
+        "collection": "trecento",
+        "title": "Trotto",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "ghaetta",
+      "title": "Ghaetta",
+      "order": 10,
+      "collection": "trecento",
+      "scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+      "kind": "Çalışma kesiti",
+      "review_status": "provisional",
+      "audio": [
+        {
+          "label": "Modern çalgılı çalışma",
+          "path": "trecento/works/ghaetta/ensemble.mp3"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Ezgi MIDI",
+          "path": "trecento/works/ghaetta/ghaetta-melody.mid"
+        },
+        {
+          "label": "MusicXML",
+          "path": "trecento/works/ghaetta/ghaetta.musicxml"
+        },
+        {
+          "label": "Çalgılı MIDI",
+          "path": "trecento/works/ghaetta/ghaetta-ensemble.mid"
+        },
+        {
+          "label": "Çalışma notası",
+          "path": "trecento/works/ghaetta/ghaetta.json"
+        }
+      ],
+      "suno_candidates": [],
+      "suno_note": "Bu adaylar eski kısa referanstan üretildi; yeni tam okumanın onaylı icrası değildir.",
+      "source_score_sha256": "1f68b3771bd1f806856f887b69cc068bd93ae392ab292437c4158d945b944f2a",
+      "context": {
+        "text_kind": "instrumental",
+        "original": "",
+        "language": null,
+        "lang": null,
+        "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+        "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 55v, 56",
+        "source_links": [
+          {
+            "label": "Tıpkıbasımı aç · f. 55v",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol55v.pdf",
+            "kind": "facsimile",
+            "locator": "55v"
+          },
+          {
+            "label": "Tıpkıbasımı aç · f. 56",
+            "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol56.pdf",
+            "kind": "facsimile",
+            "locator": "56"
+          },
+          {
+            "label": "British Library · Add MS 29987",
+            "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+            "kind": "manuscript_catalog"
+          }
+        ],
+        "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+        "id": "ghaetta",
+        "collection": "trecento",
+        "title": "Ghaetta",
+        "translation_tr": "",
+        "translation_attribution": null,
+        "translation_status": "not_applicable",
+        "philological_review_complete": false,
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "bonus": []
+}

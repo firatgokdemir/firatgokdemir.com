@@ -1,0 +1,31 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Cuncti simus concanentes: Ave Maria.\n\nVirgo sola existente en affuit angelus,\nGabriel est appellatus atque missus celitus.\nClara facieque dixit: Ave Maria.\n\nCuncti simus concanentes: Ave Maria.",
+  "text_scope": "Nakarat + ilk kıta + nakarat; sonraki kıtalar dahil değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXIVr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_132.html",
+      "kind": "facsimile",
+      "locator": "XXIVr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXIVr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "cuncti-simus",
+  "collection": "mortem",
+  "title": "Cuncti simus concanentes",
+  "translation_tr": "Hep birlikte söyleyelim: Selam sana Meryem.\n\nBakire tek başınayken, işte bir melek göründü;\nadı Cebrail’di, gökten gönderilmişti.\nAydınlık bir yüzle şöyle dedi: Selam sana Meryem.\n\nHep birlikte söyleyelim: Selam sana Meryem.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "b72727f9e21a39786397a49f0a5ab7633c4a162d92d547f0da288d7f8b0f4d0e"
+}

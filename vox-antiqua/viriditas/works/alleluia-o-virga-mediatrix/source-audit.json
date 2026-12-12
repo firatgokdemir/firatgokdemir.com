@@ -1,0 +1,23 @@
+{
+  "id": "alleluia-o-virga-mediatrix",
+  "title": "Alleluia! O virga mediatrix",
+  "gregobase_id": 15517,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15517",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=15517",
+  "source_sha256": "688c8e9bbe36bb8e31d4c575d8c8ec0d93ad43c143ded58528da87565be2bd93",
+  "input_file": "research/inputs/alleluia-o-virga-mediatrix.gabc",
+  "header": {
+    "name": "Alleluia, O virga mediatrix",
+    "office-part": "Varia",
+    "transcriber": "Tran Dinh"
+  },
+  "manuscript_location": "R 473vb",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 10,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 269,
+  "main_chant_pitched_events": 269,
+  "auxiliary_psalm_tone_removed": false
+}

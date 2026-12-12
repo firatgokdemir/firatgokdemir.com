@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-FULL",
+    "CERV-FACSIMILE-INDEX",
+    "WURSTEN-TEXTS"
+  ],
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "Ali Corbin ABC okumasından tarihsel ana ezginin elle yeniden kodlandığı geçici çalışma referansı. Modern ölçüleme ve kaynak tempoları korunur; A4=440 Hz ve örneksiz sentetik tını editoryaldir. Yazmayla nota nota bağımsız kritik kontrol tamamlanmadı. Çok sesli eşlik ve kanon girişleri eklenmedi. Çok sesli eserin yalnızca birinci ses ana ezgisi: nakarat ve bir kıtanın müzik çevrimi. İkinci ve üçüncü ses yoktur.",
+  "work_id": "mariam-matrem",
+  "title": "Mariam matrem virginem",
+  "meter": [
+    4,
+    4
+  ],
+  "quarter_bpm": 150,
+  "sections": {
+    "reference": [
+      "R:1 D4:3",
+      "F4:2 G4:2",
+      "A4:2 C5:1/2 B4:1 A4:1/2",
+      "A4:1/2 G4:1/2 F4:1/2 E4:1/2 E4:1/2 D4:1 C4:1/2",
+      "D4:3 E4:1",
+      "G4:1/2 F4:1 E4:1 F4:1 D4:1/2",
+      "C4:3 D4:1",
+      "F4:2 G4:2",
+      "A4:2 C5:1/2 B4:1 A4:1/2",
+      "A4:1/2 G4:1/2 F4:1/2 E4:1/2 E4:1/2 D4:1 C4:1/2",
+      "D4:3 E4:1",
+      "F4:1/2 E4:1 D4:1/2 C#4:2",
+      "D4:3 A4:1",
+      "D5:2 A4:1 B4:1",
+      "C5:1 B4:2 A4:1",
+      "A4:2 G4:2",
+      "A4:3 A4:1",
+      "C5:2 D5:1/2 C5:1/2 B4:1/2 C5:1/2",
+      "A4:3 A4:1",
+      "D5:2 A4:1 B4:1",
+      "C5:1 B4:2 A4:1",
+      "A4:2 G4:2",
+      "A4:3 A4:1",
+      "C5:2 D5:1/2 C5:1/2 B4:1/2 C5:1/2",
+      "A4:2 G4:2",
+      "F4:2 G4:2",
+      "A4:2 C5:1/2 B4:1 A4:1/2",
+      "A4:1/2 G4:1/2 F4:1/2 E4:1/2 E4:1/2 D4:1 C4:1/2",
+      "D4:3 E4:1",
+      "G4:1/2 F4:1 E4:1 F4:1 D4:1/2",
+      "C4:3 D4:1",
+      "F4:2 G4:2",
+      "A4:2 C5:1/2 B4:1 A4:1/2",
+      "A4:1/2 G4:1/2 F4:1/2 E4:1/2 E4:1/2 D4:1 C4:1/2",
+      "D4:3 E4:1",
+      "F4:1/2 E4:1 D4:1/2 C#4:2",
+      "D4:4"
+    ]
+  },
+  "form": [
+    "reference"
+  ],
+  "upload_form": [
+    "reference"
+  ],
+  "reference_scope": "Çok sesli eserin yalnızca birinci ses ana ezgisi: nakarat ve bir kıtanın müzik çevrimi. İkinci ve üçüncü ses yoktur.",
+  "comparison_tune_number": 8,
+  "comparison_bar_limit": null
+}

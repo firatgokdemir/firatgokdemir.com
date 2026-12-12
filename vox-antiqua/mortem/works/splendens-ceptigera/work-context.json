@@ -1,0 +1,31 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Splendens ceptigera,\nnostri sis advocata,\nvirgo puerpera.\n\nTundentes pectora,\ncrimina confitentes,\nsimus altissimo.",
+  "text_scope": "Projede kullanılan iki kısa kıta.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXIIIr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+      "kind": "facsimile",
+      "locator": "XXIIIr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXIIIr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "splendens-ceptigera",
+  "collection": "mortem",
+  "title": "Splendens ceptigera",
+  "translation_tr": "Ey ışıldayan, asa taşıyan,\nbizim savunucumuz ol,\ney doğum yapmış Bakire.\n\nGöğsümüzü döverek,\nsuçlarımızı itiraf ederek\nYüceler Yücesi’ne ait olalım.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "3abd03db41524ed504f5fdff51310229d55194d95bd316b632249a7b6ac3ca4f"
+}

@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "Madre de Deus, non pod' errar quen en ti á fiança.\n\nNon pod' errar nen falecer quen loar te sab' e temer. Dest' un miragre retraer quero, que foi en França.\n\nMadre de Deus, non pod' errar quen en ti á fiança.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 36 ar",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-36r.jpg/full/3080,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 36 ar"
+    },
+    {
+      "label": "Yazmayı aç · f. 36v",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-36v.jpg/full/3072,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 36v"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=339",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 36 ar",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-024",
+  "collection": "rosa",
+  "title": "Madre de Deus, non pod' errar",
+  "translation_tr": "Ey Tanrı’nın Annesi,\nsana güvenen kişi yanılmaz.\n\nSeni övmeyi ve senden saygıyla çekinmeyi bilen\nne yanılır ne de umduğundan yoksun kalır.\nBununla ilgili, Fransa’da gerçekleşmiş\nbir mucizeyi anlatmak istiyorum.\n\nEy Tanrı’nın Annesi,\nsana güvenen kişi yanılmaz.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "bd178eb3a909dd7d68a7e606e40af626946ddc5d861ef31c516d4002abf84ae2",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

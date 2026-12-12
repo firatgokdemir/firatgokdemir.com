@@ -1,0 +1,36 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "O quam mirabilis est\nprescientia divini pectoris\nque prescivit omnem creaturam.\nNam cum Deus inspexit faciem hominis\nquem formavit,\nomnia opera sua in eadem forma\nhominis integra aspexit.\nO quam mirabilis est inspiratio\nque hominem sic suscitavit.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · R 466rb",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+      "kind": "facsimile",
+      "locator": "R 466rb"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2014/07/o-quam-mirabilis-est-antiphon.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=15523",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "R 466rb-va",
+  "text_source": "https://www.hildegard-society.org/2014/07/o-quam-mirabilis-est-antiphon.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "o-quam-mirabilis",
+  "collection": "viriditas",
+  "title": "O quam mirabilis est",
+  "translation_tr": "Tanrısal yüreğin öngörüsü ne şaşırtıcıdır;\nher yaratılmışı önceden bilen o öngörü!\nÇünkü Tanrı, biçim verdiği insanın yüzüne baktığında,\nbütün eserlerini insanın aynı suretinde\nbir bütün olarak gördü.\nİnsanı böyle canlandıran\nesin ne şaşırtıcıdır!",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "893d45149f3a55090a96c198b12a4daba718c9486f81380882cb7fee3250afe0"
+}

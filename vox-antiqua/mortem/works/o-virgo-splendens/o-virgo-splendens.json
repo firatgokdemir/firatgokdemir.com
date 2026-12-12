@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-FULL",
+    "CERV-FACSIMILE-INDEX",
+    "WURSTEN-TEXTS"
+  ],
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "Tam ana ezgi Ali Corbin çalışma okumasından aktarıldı; eighth=180, dolayısıyla quarter=90 ve A4=440 editoryal tercihlerdir. Serbest ölçü korunur; kaynak cümle çizgileri zorunlu düzenli ölçü yapılmaz. Bağımsız yazma/edisyon karşılaştırması açıktır. Suno ya da tüm sesli kanon performansı değildir.",
+  "work_id": "o-virgo-splendens",
+  "title": "O virgo splendens",
+  "meter": null,
+  "quarter_bpm": 90,
+  "sections": {
+    "complete_melody": [
+      "F4:1/2 G4:1/2 F4:1/2 A4:1/2 G4:1/2 A4:1/2 F4:1/2 G4:1/2 F4:1/2 F4:1/2 D4:1/2 E4:1/2 D4:1/2 C4:1/2 D4:1/2 D4:3/2",
+      "D4:1/2 C4:1/2 D4:1/2 F4:1/2 G4:1/2 F4:1/2 A4:1/2 G4:1/2 A4:1/2 F4:1/2 A4:1/2 G4:1/2 A4:1/2 C5:1/2 A4:1/2 A4:3/2",
+      "B4:1/2 C5:1/2 A4:1/2 A4:1/2 G4:1/2 A4:1/2 C5:1/2 D5:1/2 A4:1/2 A4:1/2 F4:1/2 E4:1/2 D4:1/2 C4:1/2 D4:1/2 D4:3/2",
+      "G4:1/2 F4:1/2 D4:1/2 F4:1/2 G4:1/2 F4:1/2 E4:1/2 D4:1/2 F4:1/2 D4:1/2 A4:1/2 G4:1/2 F4:1/2 G4:1/2 A4:1/2 A4:3/2",
+      "G4:1/2 A4:1/2 A4:1/2 C5:1/2 B4:1/2 C5:1/2 C5:1/2 D5:1/2 A4:1/2 F4:1/2 D4:1/2 E4:1/2 F4:1/2 G4:1/2 D4:1/2 D4:3/2",
+      "E4:1/2 D4:1/2 D4:1/2 C4:1/2 D4:1/2 C4:1/2 E4:1/2 D4:1/2 D4:1/2 A4:1/2 A4:1/2 G4:1/2 A4:1/2 G4:1/2 A4:1/2 A4:3/2",
+      "C4:1/2 D4:1/2 F4:1/2 G4:1/2 F4:1/2 E4:1/2 C4:1/2 D4:1/2 D4:1/2 D4:1/2 F4:1/2 G4:1/2 F4:1/2 E4:1/2 D4:1/2 D4:3/2",
+      "G4:1/2 F4:1/2 A4:1/2 G4:1/2 A4:1/2 B4:1/2 C5:1/2 A4:1/2 F4:1/2 A4:1/2 A4:1/2 G4:1/2 A4:1/2 C5:1/2 D5:1/2 A4:3/2",
+      "D5:1/2 C5:1/2 C5:1/2 B4:1/2 A4:1/2 G4:1/2 A4:1/2 A4:1/2 F4:1/2 F4:1/2 G4:1/2 F4:1/2 F4:1/2 A4:1/2 G4:1/2 A4:3/2",
+      "G4:1/2 A4:1/2 A4:1/2 B4:1/2 C5:1/2 D5:1/2 A4:1/2 F4:1/2 F4:1/2 D4:1/2 C4:1/2 D4:1/2 F4:1/2 F4:1/2 E4:1/2 D4:3/2",
+      "G4:1/2 F4:1/2 D4:1/2 D4:1/2 E4:1/2 D4:1/2 D4:1/2 D4:1/2 F4:1/2 A4:1/2 A4:1/2 G4:1/2 F4:1/2 D4:1/2 C4:1/2 D4:3/2",
+      "C4:1/2 D4:1/2 F4:1/2 F4:1/2 G4:1/2 F4:1/2 A4:1/2 F4:1/2 A4:1/2 C5:1/2 A4:1/2 B4:1/2 A4:1/2 B4:1/2 C5:1/2 A4:3/2 G4:1/2 A4:1/2 F4:1/2 F4:1/2 E4:1/2 F4:1/2 D4:1/2 A4:1/2 D4:1/2 C4:1/2 D4:1/2 E4:1/2 D4:1/2 D4:1/2 C4:1/2 D4:3/2"
+    ]
+  },
+  "form": [
+    "complete_melody"
+  ],
+  "upload_form": [
+    "complete_melody"
+  ],
+  "reference_scope": "Kaynak transkripsiyondaki ana ezginin tamamı; serbest ölçü, tek ses. Kanon girişleri yoktur.",
+  "comparison_tune_number": 1,
+  "comparison_bar_limit": null,
+  "external_submission_allowed": false
+}

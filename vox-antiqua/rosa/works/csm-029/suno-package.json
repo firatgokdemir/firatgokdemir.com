@@ -1,0 +1,39 @@
+{
+  "title": "Nas mentes sempre teer",
+  "lyrics": "Nas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.\n\nPer quant' eu dizer oý a muitos que foron y, na santa Gessemani foron achadas figuras da Madre de Deus, assi que non foron de pinturas.\n\nNas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.",
+  "style_prompt": "Thirteenth-century Iberian court cantiga, sung in medieval Galician-Portuguese, clear Iberian vowels, modal monophonic melody, intimate acoustic court performance. A meditation on images preserved in stone; female solo, spare vielle drone, contemplative. Preserve the reference pitch contour and refrain/first-stanza/refrain order if using a reference. Rhythm and instrumentation are editorial. No modern pop harmony, drum kit, cinematic trailer sound or invented new lyrics. Sing the supplied medieval Galician-Portuguese text over the source melody. Preserve phrase order and cadence pitches.",
+  "local_reference": "guide.wav",
+  "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "language": "Medieval Galician-Portuguese",
+  "history": "Alfonso X court circle, 13th-century Castile and Leon; individual authorship unresolved",
+  "method": "provisional_pitch_guide",
+  "generated": true,
+  "melody_fidelity_verified": false,
+  "rights_review_complete": false,
+  "generation_route": "midi_guided_seed_then_vocal_cover",
+  "source_melody_used": true,
+  "source_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "local_reference_used": false,
+  "generated_candidates": [
+    {
+      "id": "6dda4d42-bafc-40e6-983b-d3121e4d58c8",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/6dda4d42-bafc-40e6-983b-d3121e4d58c8",
+      "duration_seconds": 119.56,
+      "created_at": "2026-12-12T10:07:09Z",
+      "label": "Aday 1"
+    },
+    {
+      "id": "413a04a0-1e2d-432f-8a9d-5cc34a47f0cd",
+      "status": "complete",
+      "error": null,
+      "song_url": "https://suno.com/song/413a04a0-1e2d-432f-8a9d-5cc34a47f0cd",
+      "duration_seconds": 120,
+      "created_at": "2026-12-12T10:07:09Z",
+      "label": "Aday 2"
+    }
+  ],
+  "historical_pronunciation_verified": false,
+  "downloaded": false
+}

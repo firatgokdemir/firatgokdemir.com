@@ -1,0 +1,24 @@
+{
+  "id": "o-frondens-virga",
+  "title": "O frondens virga",
+  "gregobase_id": 3258,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=3258",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=3258",
+  "source_sha256": "dbbb7a82c3e681279efe1989cb7514bd5d6d15dc5d25e8120d07f739e66cdf76",
+  "input_file": "research/inputs/o-frondens-virga.gabc",
+  "header": {
+    "name": "O frondens virga",
+    "office-part": "Antiphona",
+    "transcriber": "Sr. Maria Ruth",
+    "commentary": "Hildegard von Bingen"
+  },
+  "manuscript_location": "D 155r",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 3,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 171,
+  "main_chant_pitched_events": 161,
+  "auxiliary_psalm_tone_removed": true
+}

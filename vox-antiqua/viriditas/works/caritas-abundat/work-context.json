@@ -1,0 +1,36 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Karitas\nhabundat in omnia,\nde imis excellentissima\nsuper sidera\natque amantissima\nin omnia,\nquia summo regi osculum pacis\ndedit.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · R466v",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/zoom/450567",
+      "kind": "facsimile",
+      "locator": "R466v"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2014/11/karitas-habundat-antiphon.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=15514",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "D 157r; R 466v",
+  "text_source": "https://www.hildegard-society.org/2014/11/karitas-habundat-antiphon.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "caritas-abundat",
+  "collection": "viriditas",
+  "title": "Caritas abundat",
+  "translation_tr": "Sevgi her şeye taşar;\nderinliklerden yıldızların üstüne kadar yükselen,\nher şeye karşı sevgiyle dolu olan;\nçünkü en yüce Kral’a\nbarış öpücüğünü o verdi.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "466cc645967a3859ef383ffa72989d49aae620c2d8cfc12c94ff3b76da47ae55"
+}

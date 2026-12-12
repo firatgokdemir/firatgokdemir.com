@@ -1,0 +1,12 @@
+# ROSA — kaynak, hak ve kapsam
+
+12 Aralık 2026. Tarihsel repertuvar: Alfonso X saray çevresinde 13. yüzyılda derlenen Cantigas de Santa Maria. Dil Galiçyaca-Portekizcedir. Kralın bütün eserlerin bireysel bestecisi olduğu iddia edilmez.
+
+- Tarihsel söz ve ezgiler ile modern transkripsiyon, çeviri, düzenleme, tarama ve mevcut icra kaydı hakları ayrı değerlendirilir.
+- Katalog kimlikleri, nakaratlar ve yazma konumları: Stephen Parkinson ve Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0. https://csm.mml.ox.ac.uk/ ; https://creativecommons.org/licenses/by/4.0/ . Yapılan değişiklik: seçilmiş kayıtlar özetlendi, dil/boşluk ve sıra çalışma amacıyla işlendi. Yeni kritik edisyon PDF'leri ve modern çeviriler yeniden yayımlanmadı.
+- Çalışma melodik perde dizisi ve kıta metni için Ali Corbin'in açık erişimli ABC kodlaması incelendi: https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc . Açık yeniden dağıtım lisansı doğrulanamadı; ham ABC dosyası teslimlere konmadı. Modern ritim, tempo ve süs süreleri alınmadı; notalar eşit sürelerle yeni çalışma kılavuzuna çevrildi. Bu işlem bütün modern edisyon haklarının temiz olduğu yönünde bir onay değildir. Ticari yayından önce edisyon ve yazma incelemesi açık.
+- Bağımsız tarihsel kontrol kaynakları: Toledo yazması BNE MSS/10069 https://bdh-rd.bne.es/viewer.vm?id=0000018650 ; eski Valmar 1889 edisyonu bibliyografyası https://literaturabrasileira.ufsc.br/documentos?id=237694 ; yazma/faksimile rehberi https://www.pbm.com/~lindahl/cantigas/ . Bütün notaların bu yazmalarla bağımsız kollasyonu tamamlanmadı.
+- Yerel WAV/MP3 kılavuzları matematiksel sentezdir; üçüncü taraf icra kaydı veya örnek bankası kullanılmadı. MIDI/MusicXML, bu kaynak çalışma okumasını verir; Suno kaydının notası değildir. Ritim ve çalgılama modern editoryal tercihlerdir. Metin-hece hizalaması ve tarihsel telaffuz onaylanmadı.
+- Ana seçkinin dokuz eseri tarihsel metne yeni Suno ezgisidir. CSM 29, kaynak MIDI → Suno çalgılı aday → sabit sözlü cover zincirinden gelir; bu da birebir sadakat kanıtı değildir. Bonus CSM 42 de yeni ezgili yorumdur. Kapsam nakarat + ilk kıta + nakarat; bütün şiirler değil.
+- Suno sonuçları çalışma adayıdır; Pro üyeliği veya servis kabulü ticari hak ve tarihsel doğruluk onayı sayılmaz. Yayın yapılmadı, Suno MP3/WAV indirmesi yapılmadı. Mevcut sesler Suno bağlantılarından dinlenir.
+- Kapak bu proje için üretilmiş çağdaş yapay zekâ illüstrasyonudur; tarihsel belge veya yazma tıpkıbasımı değildir.

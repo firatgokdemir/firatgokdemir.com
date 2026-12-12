@@ -1,0 +1,30 @@
+{
+  "text_kind": "instrumental",
+  "original": "",
+  "language": null,
+  "lang": null,
+  "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+  "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63",
+  "source_links": [
+    {
+      "label": "Tıpkıbasımı aç · f. 63",
+      "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+      "kind": "facsimile",
+      "locator": "63"
+    },
+    {
+      "label": "British Library · Add MS 29987",
+      "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+  "id": "lamento-di-tristano",
+  "collection": "trecento",
+  "title": "Lamento di Tristano",
+  "translation_tr": "",
+  "translation_attribution": null,
+  "translation_status": "not_applicable",
+  "philological_review_complete": false,
+  "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

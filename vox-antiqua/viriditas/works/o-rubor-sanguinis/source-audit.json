@@ -1,0 +1,23 @@
+{
+  "id": "o-rubor-sanguinis",
+  "title": "O rubor sanguinis",
+  "gregobase_id": 15515,
+  "gabc_url": "https://gregobase.selapa.net/download.php?format=gabc&id=15515",
+  "source_page": "https://gregobase.selapa.net/chant.php?id=15515",
+  "source_sha256": "954030e66b9d99e97d867596218663bd365767bd149b7fc34ba7271a745edbfd",
+  "input_file": "research/inputs/o-rubor-sanguinis.gabc",
+  "header": {
+    "name": "O rubor sanguinis",
+    "office-part": "Varia",
+    "transcriber": "Tran Dinh"
+  },
+  "manuscript_location": "D 167r; R 471vb",
+  "reading_status": "provisional",
+  "critical_review_complete": false,
+  "order": 9,
+  "scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "written_to_playback_transposition": 12,
+  "full_gabc_pitched_events": 137,
+  "main_chant_pitched_events": 137,
+  "auxiliary_psalm_tone_removed": false
+}

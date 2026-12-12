@@ -1,0 +1,45 @@
+{
+  "csm_number": 26,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "D Aeolian",
+  "source_chunk_pitch_counts": [
+    17,
+    17,
+    16,
+    16,
+    17,
+    18
+  ],
+  "initial_pitch_fixture": [
+    "G4",
+    "G4",
+    "E4",
+    "G4",
+    "G4",
+    "A4",
+    "G4",
+    "F4",
+    "E4",
+    "D4",
+    "E4",
+    "C4"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/097small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob023small.gif",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob024small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=26",
+  "oxford_refrain": "Non é gran cousa se sabe | bon joizo dar/ a madre do que o mundo/ tod’ á de joigar.",
+  "manuscript_locations": "T26 ,  E26 ,  To24",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

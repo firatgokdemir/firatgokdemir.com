@@ -1,0 +1,22 @@
+{
+  "title": "O pastor animarum",
+  "collection": "VIRIDITAS / Almanya",
+  "meaning_tr": "Ey ruhların çobanı",
+  "style_prompt": "12th-century Rhineland sacred monophonic chant, solo female voice, Latin, unmetered modal phrasing, no percussion, no functional chord progression. The shepherd of souls and healing; grounded modal contour, intimate pleading delivery. The attached guide is a modern editorial realization; retain its main chant melody only if the service accepts it. No invented refrain or generic psalm-tone ending.",
+  "source_lyrics_file": "lyrics.txt",
+  "local_reference": "guide.wav",
+  "guide_duration_seconds": 69.24997732426304,
+  "source_scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "uploaded": false,
+  "generated": false,
+  "automatic_paid_calls": false,
+  "melody_fidelity_verified": false,
+  "previous_pilot_status": "not_attempted",
+  "note": "Hazırlık ve kayıtlı servis sonucu birlikte gösterilir. Suno kabulü tarihsel sadakat veya yayın onayı değildir; yeniden derleme servis çağrısı yapmaz.",
+  "upload_attempted": true,
+  "reference_upload_status": "error",
+  "reference_audio_id": "afe6304d-f689-4e2f-b63d-0f4b4cd5303f",
+  "generation_attempted": false,
+  "generated_candidates": [],
+  "generation_status": "reference_rejected"
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "work_id": "trotto",
+  "title": "Trotto",
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "BL-ADD29987",
+    "APEMUTAM-TROTTO"
+  ],
+  "meter": [
+    4,
+    4
+  ],
+  "section_meters": {
+    "phrase_004": [
+      12,
+      4
+    ],
+    "phrase_006": [
+      8,
+      4
+    ]
+  },
+  "quarter_bpm": 188,
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "APEMUTAM modern MIDI okumasının tek ana ezgi kanalı yeniden kodlandı. Eşlik kanalları, sesler ve dinamikler alınmadı. Kısa MIDI gate boşlukları sonraki nota başlangıcına uzatılarak nominal ritim elde edildi; nota başlangıçları ve perdeleri korunur. Son sınırda kesme, tempo, A4=440 Hz, artırılmış ölçü gruplaması ve yeni sentez editoryaldir. Yazmayla eleştirel karşılaştırma tamamlanmadı. Saltarello numaraları bu modern kaynağa göredir.",
+  "reference_scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+  "sections": {
+    "phrase_001": [
+      "A4:1 A4:1/2 E5:1/2 A4:1/2 E5:1/2 E5:1"
+    ],
+    "phrase_002": [
+      "D5:1/2 C5:1/2 B4:1/2 C5:1/2 A4:1/2 G4:1/2 A4:1/2 B4:1/2"
+    ],
+    "phrase_003": [
+      "A4:1/2 B4:1/2 G4:3/2 A4:1 B4:1/2"
+    ],
+    "phrase_004": [
+      "C5:1/2 B4:1/2 A4:1/2 B4:1 F#4:1/2 B4:3/2 A4:1 A4:1/2 E5:1/2 A4:1/2 E5:1/2 E5:1 D5:1/2 C5:1/2 B4:1/2 C5:1/2 A4:1/2 G4:1/2 A4:1/2"
+    ],
+    "phrase_005": [
+      "B4:1/2 A4:1/2 B4:1/2 G4:3/2 D5:1"
+    ],
+    "phrase_006": [
+      "E5:1/2 D5:1 C5:1/2 B4:1/4 A4:1/4 B4:1/2 G4:1/2 A4:3/2 D5:1/4 C5:1/4 B4:1/2 C5:1/2 D5:1 E5:1/2"
+    ],
+    "phrase_007": [
+      "D5:1/4 C5:1/4 B4:1/2 C5:1/2 A4:1/2 G4:1/2 A4:1/2 B4:1/2 A4:1/2"
+    ],
+    "phrase_008": [
+      "B4:1/2 G4:3/2 A4:1 B4:1/2 C5:1/2"
+    ],
+    "phrase_009": [
+      "B4:1/2 A4:1/2 B4:1 F#4:1/2 B4:3/2"
+    ]
+  },
+  "form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009"
+  ],
+  "upload_form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009"
+  ],
+  "source_import": {
+    "source_file_sha256": "d245a812c4f3334e3b74c6d5c7b9f44b121d4c8dee12bf67f28a2b58e62b44d3",
+    "source_track": 1,
+    "source_ppq": 192,
+    "source_split_quarters": 0,
+    "source_first_note_tick": 0,
+    "source_data_only": true,
+    "third_party_recording_used": false
+  }
+}

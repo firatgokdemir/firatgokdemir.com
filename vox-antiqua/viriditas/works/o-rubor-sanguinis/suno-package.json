@@ -1,0 +1,22 @@
+{
+  "title": "O rubor sanguinis",
+  "collection": "VIRIDITAS / Almanya",
+  "meaning_tr": "Ey kanın kızıllığı",
+  "style_prompt": "12th-century Rhineland sacred monophonic chant, solo female voice, Latin, unmetered modal phrasing, no percussion, no functional chord progression. The red of martyrdom and the unwithering flower; solemn poise and concentrated melisma. The attached guide is a modern editorial realization; retain its main chant melody only if the service accepts it. No invented refrain or generic psalm-tone ending.",
+  "source_lyrics_file": "lyrics.txt",
+  "local_reference": "guide.wav",
+  "guide_duration_seconds": 76.24997732426304,
+  "source_scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "uploaded": true,
+  "generated": false,
+  "automatic_paid_calls": false,
+  "melody_fidelity_verified": false,
+  "previous_pilot_status": "not_attempted",
+  "note": "Hazırlık ve kayıtlı servis sonucu birlikte gösterilir. Suno kabulü tarihsel sadakat veya yayın onayı değildir; yeniden derleme servis çağrısı yapmaz.",
+  "upload_attempted": true,
+  "reference_upload_status": "complete",
+  "reference_audio_id": "588ec313-09db-4bb6-9a9d-92a1320d8686",
+  "generation_attempted": true,
+  "generated_candidates": [],
+  "generation_status": "lyrics_rejected"
+}

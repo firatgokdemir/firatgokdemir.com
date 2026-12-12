@@ -1,0 +1,36 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "O rubor sanguinis,\nqui de excelso illo fluxisti\nquod divinitas tetigit: tu flos es\nquem hyems de flatu serpentis\nnumquam lesit.",
+  "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · R 471vb",
+      "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/zoom/450577",
+      "kind": "facsimile",
+      "locator": "R 471vb"
+    },
+    {
+      "label": "Latince metin ve eser kaydı",
+      "url": "https://www.hildegard-society.org/2018/08/o-rubor-sanguinis-antiphon.html",
+      "kind": "text_edition"
+    },
+    {
+      "label": "Nota transkripsiyonu · GregoBase",
+      "url": "https://gregobase.selapa.net/chant.php?id=15515",
+      "kind": "modern_transcription"
+    }
+  ],
+  "manuscript_reference": "D 167r; R 471vb",
+  "text_source": "https://www.hildegard-society.org/2018/08/o-rubor-sanguinis-antiphon.html",
+  "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+  "id": "o-rubor-sanguinis",
+  "collection": "viriditas",
+  "title": "O rubor sanguinis",
+  "translation_tr": "Ey tanrısallığın dokunduğu o yücelikten\nakıp gelen kanın kızıllığı!\nSen öyle bir çiçeksin ki\nyılanın soluğundan doğan kış\nseni hiçbir zaman incitmedi.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "d190eb36b323c63bbbb03b98cbcf94ec4e70e2b98584d36d0a672f4fb1f88720"
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "csm-007",
+    "csm_number": 7,
+    "title": "Santa Maria amar",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T7 ,  E7 ,  To6",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/069small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob006small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob007small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-023",
+    "csm_number": 23,
+    "title": "Como Deus fez vyno d'agua",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=23",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T23 ,  E23 ,  To23",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/092small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob022small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob023small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-024",
+    "csm_number": 24,
+    "title": "Madre de Deus, non pod' errar",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T24 ,  E24 ,  To17",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/093small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob017small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-026",
+    "csm_number": 26,
+    "title": "Non é gran cousa",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=26",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T26 ,  E26 ,  To24",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/097small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob023small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob024small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-029",
+    "csm_number": 29,
+    "title": "Nas mentes sempre teer",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T29 ,  E29 ,  To29",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/103small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob027small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob028small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-032",
+    "csm_number": 32,
+    "title": "Quen loar podia",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T32 ,  E32 ,  To34",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/107small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob033small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-035",
+    "csm_number": 35,
+    "title": "O que a Santa Maria",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T35 ,  E35 ,  To92",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/111small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob081small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob082small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-043",
+    "csm_number": 43,
+    "title": "Porque é Santa Maria",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T43 ,  E43 ,  To56",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/126small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob053small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob054small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-047",
+    "csm_number": 47,
+    "title": "Virgen Santa Maria",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=47",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T47 ,  E47 ,  To61",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/134small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob057small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob058small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-050",
+    "csm_number": 50,
+    "title": "Non deve null' ome",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=50",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T50 ,  E50 ,  To60",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/139small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob057small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  },
+  {
+    "id": "csm-042",
+    "csm_number": 42,
+    "title": "A Virgen mui groriosa",
+    "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=42",
+    "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0",
+    "catalog_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_abc_url": "https://alijc.github.io/music/Cantigas-de-Santa-Maria.abc",
+    "transcription_attribution": "Ali Corbin",
+    "source_abc_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+    "modern_edition_redistribution_license": "Not verified; original ABC file excluded",
+    "manuscript_locations": "T42 ,  E42 ,  To57",
+    "facsimile_links": [
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/123small.html",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob054small.gif",
+      "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob055small.gif"
+    ],
+    "scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+    "note": "Only historical melody pitch data and Galician-Portuguese text used; no modern English translations copied. Manuscript/philological/music performance review incomplete."
+  }
+]

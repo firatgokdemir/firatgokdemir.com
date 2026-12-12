@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "work_id": "saltarello-i",
+  "title": "Saltarello I",
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "BL-ADD29987",
+    "APEMUTAM-SALT1"
+  ],
+  "meter": [
+    6,
+    8
+  ],
+  "section_meters": {},
+  "quarter_bpm": 200,
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "APEMUTAM modern MIDI okumasının tek ana ezgi kanalı yeniden kodlandı. Eşlik kanalları, sesler ve dinamikler alınmadı. Kısa MIDI gate boşlukları sonraki nota başlangıcına uzatılarak nominal ritim elde edildi; nota başlangıçları ve perdeleri korunur. Son sınırda kesme, tempo, A4=440 Hz, artırılmış ölçü gruplaması ve yeni sentez editoryaldir. Yazmayla eleştirel karşılaştırma tamamlanmadı. Saltarello numaraları bu modern kaynağa göredir.",
+  "reference_scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+  "sections": {
+    "phrase_001": [
+      "A4:1 A4:1/2 G4:1/4 A4:1/4 G4:1/2 A4:1/2"
+    ],
+    "phrase_002": [
+      "D4:1 A4:1/2 D4:1/2 A4:1/2 D4:1/2"
+    ],
+    "phrase_003": [
+      "A4:1/2 G4:1/2 A4:1/2 F4:1/2 E4:1/2 F4:1/2"
+    ],
+    "phrase_004": [
+      "G4:1 A4:1/2 G4:1/2 A4:1/2 F4:1/2"
+    ],
+    "phrase_005": [
+      "G4:1 A4:1/2 G4:1/2 F4:1/2 G4:1/2"
+    ],
+    "phrase_006": [
+      "F4:1 E4:1/2 F4:1/2 E4:1/2 F4:1/2"
+    ],
+    "phrase_007": [
+      "C4:1 G4:1/2 C4:1/2 G4:1/2 C4:1/2"
+    ],
+    "phrase_008": [
+      "A4:1/2 G4:1/2 A4:1/2 F4:1/4 G4:1/4 F4:1/2 G4:1/2"
+    ],
+    "phrase_009": [
+      "A4:1/2 G4:1/2 A4:1/2 E4:3/2"
+    ],
+    "phrase_010": [
+      "F4:1 E4:1/2 D4:1/2 C4:1/2 D4:1/2"
+    ],
+    "phrase_011": [
+      "E4:3"
+    ],
+    "phrase_012": [
+      "G4:1/2 F4:1/2 G4:1/2 A4:1/2 G4:1/2 A4:1/2"
+    ],
+    "phrase_013": [
+      "F4:1/2 E4:1/2 F4:1/2 F4:1/2 E4:1/2 F4:1/2"
+    ],
+    "phrase_014": [
+      "G4:1 A4:1/2 G4:1/2 A4:1/2 F4:1/2"
+    ],
+    "phrase_015": [
+      "E4:1 F4:1/2 D4:1/2 C#4:1/2 D4:1/2"
+    ],
+    "phrase_016": [
+      "E4:1/2 D4:1/2 E4:1/2 C#4:1/2 B3:1/2 C#4:1/2"
+    ]
+  },
+  "form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009",
+    "phrase_010",
+    "phrase_011",
+    "phrase_012",
+    "phrase_013",
+    "phrase_014",
+    "phrase_015",
+    "phrase_016"
+  ],
+  "upload_form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009",
+    "phrase_010",
+    "phrase_011",
+    "phrase_012",
+    "phrase_013",
+    "phrase_014",
+    "phrase_015",
+    "phrase_016"
+  ],
+  "source_import": {
+    "source_file_sha256": "b0a481afd0739029479ee0edba526264e765dd3e6da3d4be97381429952b3b1f",
+    "source_track": 2,
+    "source_ppq": 192,
+    "source_split_quarters": 0,
+    "source_first_note_tick": 0,
+    "source_data_only": true,
+    "third_party_recording_used": false
+  }
+}

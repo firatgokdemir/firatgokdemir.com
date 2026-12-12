@@ -1,0 +1,22 @@
+{
+  "title": "O virtus Sapientiae",
+  "collection": "VIRIDITAS / Almanya",
+  "meaning_tr": "Ey Bilgeliğin kudreti",
+  "style_prompt": "12th-century Rhineland sacred monophonic chant, solo female voice, Latin, unmetered modal phrasing, no percussion, no functional chord progression. Wisdom and its three wings; expansive rising phrases, clear meditative return. The attached guide is a modern editorial realization; retain its main chant melody only if the service accepts it. No invented refrain or generic psalm-tone ending.",
+  "source_lyrics_file": "lyrics.txt",
+  "local_reference": "guide.wav",
+  "guide_duration_seconds": 97.24997732426304,
+  "source_scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "uploaded": false,
+  "generated": false,
+  "automatic_paid_calls": false,
+  "melody_fidelity_verified": false,
+  "previous_pilot_status": "reference_rejected",
+  "note": "Hazırlık ve kayıtlı servis sonucu birlikte gösterilir. Suno kabulü tarihsel sadakat veya yayın onayı değildir; yeniden derleme servis çağrısı yapmaz.",
+  "upload_attempted": true,
+  "reference_upload_status": "previous_reference_rejected",
+  "reference_audio_id": null,
+  "generation_attempted": false,
+  "generated_candidates": [],
+  "generation_status": "reference_rejected"
+}

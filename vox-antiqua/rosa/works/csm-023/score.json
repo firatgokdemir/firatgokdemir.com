@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "work_id": "csm-023",
+  "title": "Como Deus fez vyno d'agua",
+  "composer": "Alfonso X saray çevresi / Cantigas de Santa Maria",
+  "review_status": "provisional",
+  "source_ids": [
+    "CORBIN-ABC-CSM-23",
+    "OXFORD-CSM-23"
+  ],
+  "meter": null,
+  "quarter_bpm": 120,
+  "a4_hz": 440,
+  "sample_rate": 22050,
+  "midi_program": 73,
+  "midi_velocity": 74,
+  "editorial_note": "Çalışma perde çizgisi: Ali Corbin açık erişimli monofonik ABC kodlaması. Nota süreleri her olay için eşit birim olarak yeniden kuruldu; modern ABC ritimleri, tempo, dinamik veya süs süreleri kullanılmadı. Mensural ritim veya bağımsız yazma kontrolü iddiası yoktur. Modern kaynak yeniden dağıtım izni doğrulanmadı; ham ABC teslim dışında. Metin-hece hizalaması açık.",
+  "reference_scope": "Nakarat + ilk kıta + nakarat; bütün şiir değil.",
+  "sections": {
+    "verse-one": [
+      "A4:1 C5:1 C5:1 Bb4:1 D5:1 C5:1 C5:1 A4:1 C5:1 Bb4:1 A4:1 G4:1 F4:1 A4:1 A4:1 A4:1 C5:1 C5:1 Bb4:1 D5:1 C5:1 C5:1 A4:1 C5:1 Bb4:1 G4:1 E4:1 F4:1 F4:1 A4:1 C5:1 Bb4:1 G4:1 A4:1 C5:1 Bb4:1 A4:1 G4:1 F4:1 G4:1 E4:1 G4:1 A4:1 G4:1 G4:1 A4:1 C5:1 Bb4:1 G4:1 A4:1 C5:1 Bb4:1 A4:1 G4:1 F4:1 G4:1 E4:1 G4:1 A4:1 A4:1 G4:1 F4:1 F4:1"
+    ],
+    "refrain": [
+      "A4:1 C5:1 Bb4:1 G4:1 A4:1 C5:1 Bb4:1 A4:1 G4:1 F4:1 G4:1 E4:1 G4:1 A4:1 G4:1 G4:1 A4:1 C5:1 Bb4:1 G4:1 A4:1 C5:1 Bb4:1 A4:1 G4:1 F4:1 G4:1 E4:1 G4:1 A4:1 F4:1 F4:1"
+    ]
+  },
+  "form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "upload_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ]
+}

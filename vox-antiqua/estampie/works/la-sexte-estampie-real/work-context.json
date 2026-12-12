@@ -1,0 +1,37 @@
+{
+  "text_kind": "instrumental",
+  "original": "",
+  "language": null,
+  "lang": null,
+  "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+  "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · BnF français 844",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+      "kind": "facsimile"
+    },
+    {
+      "label": "Kaynak edisyon · Aubry 1907, s. 21, 22",
+      "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n31/mode/1up",
+      "kind": "edition"
+    },
+    {
+      "label": "DIAMM · yazma kaydı",
+      "url": "https://www.diamm.ac.uk/sources/890/",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "edition_printed_pages": [
+    21,
+    22
+  ],
+  "id": "la-sexte-estampie-real",
+  "collection": "estampie",
+  "title": "La Sexte Estampie Real",
+  "translation_tr": "",
+  "translation_attribution": null,
+  "translation_status": "not_applicable",
+  "philological_review_complete": false,
+  "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

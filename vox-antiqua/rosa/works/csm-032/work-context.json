@@ -1,0 +1,44 @@
+{
+  "language": "Galiçyaca-Portekizce",
+  "lang": "gl",
+  "text_kind": "vocal",
+  "original": "Quen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.\n\nDest' un gran miragre vos contarei ora, que santa Maria fez, que por nos ora, dun que al, fora a ssa missa, oraçon nunca per ren outra sabia dizer mal nen ben.\n\nQuen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.",
+  "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · f. 47r a",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-47r.jpg/full/3200,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 47r a"
+    },
+    {
+      "label": "Yazmayı aç · f. 47v",
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-47v.jpg/full/3056,/0/default.jpg",
+      "kind": "facsimile",
+      "locator": "f. 47v"
+    },
+    {
+      "label": "Oxford · eser ve metin kaydı",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+      "kind": "catalog"
+    },
+    {
+      "label": "Oxford · yazma konumu",
+      "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=348",
+      "kind": "manuscript_catalog"
+    }
+  ],
+  "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 47r a",
+  "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+  "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+  "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+  "id": "csm-032",
+  "collection": "rosa",
+  "title": "Quen loar podia",
+  "translation_tr": "Dünyayı yaratanın Annesini,\nonun arzu ettiği gibi övebilen kişi\nsağlam bir anlayışa sahip olurdu.\n\nŞimdi size, bizim için dua eden\nMeryem’in yaptığı büyük bir mucizeyi anlatacağım:\nbildiği tek ayin dışında\nbaşka hiçbir duayı, iyi ya da kötü,\nsöylemeyi bilmeyen biriyle ilgilidir.\n\nDünyayı yaratanın Annesini,\nonun arzu ettiği gibi övebilen kişi\nsağlam bir anlayışa sahip olurdu.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "905ce8726430c1cb48456b640f8ae03f55ee0eb367e5b228a15043b8dcd8760a",
+  "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+}

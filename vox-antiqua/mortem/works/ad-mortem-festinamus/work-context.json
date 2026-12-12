@@ -1,0 +1,37 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Ad mortem festinamus,\npeccare desistamus.\nPeccare desistamus.\n\nScribere proposui de contemptu mundano,\nut degentes seculi non mulcentur in vano.\nIam est hora surgere a sompno mortis pravo,\na sompno mortis pravo.\n\nAd mortem festinamus,\npeccare desistamus.\nPeccare desistamus.",
+  "text_scope": "Pilot kayıttaki nakarat + Scribere proposui kıtası + nakarat; bütün kıtalar değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXVIv",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_93.html",
+      "kind": "facsimile",
+      "locator": "XXVIv"
+    },
+    {
+      "label": "Yazmayı aç · XXVIIr",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_94.html",
+      "kind": "facsimile",
+      "locator": "XXVIIr"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXVIv, XXVIIr",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "ad-mortem-festinamus",
+  "collection": "mortem",
+  "title": "Ad mortem festinamus",
+  "translation_tr": "Ölüme doğru acele ediyoruz;\ngünah işlemekten vazgeçelim.\nGünah işlemekten vazgeçelim.\n\nDünyaya bağlanışı küçümsemek üzerine yazmaya karar verdim;\ndünyada yaşayanlar boş şeylerle oyalanmasın diye.\nArtık ölümün uğursuz uykusundan kalkma vaktidir;\nölümün uğursuz uykusundan.\n\nÖlüme doğru acele ediyoruz;\ngünah işlemekten vazgeçelim.\nGünah işlemekten vazgeçelim.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "b94a2862e1288ad8c667948b95362ed3478faa12076c98c4910322f26eb1b0b0"
+}

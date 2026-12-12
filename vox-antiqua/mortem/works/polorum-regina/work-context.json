@@ -1,0 +1,31 @@
+{
+  "language": "Latince",
+  "lang": "la",
+  "text_kind": "vocal",
+  "original": "Polorum regina omnium nostra.\nStella matutina, dele scelera.\n\nAnte partum virgo Deo gravida.\nAnte partum virgo Deo gravida.\nSemper permansisti inviolata.\n\nStella matutina, dele scelera.",
+  "text_scope": "Nakarat, ilk kıta ve kapanış nakaratı; sonraki kıtalar dahil değildir.",
+  "source_links": [
+    {
+      "label": "Yazmayı aç · XXIVv",
+      "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_59.html",
+      "kind": "facsimile",
+      "locator": "XXIVv"
+    },
+    {
+      "label": "Metinlerin karşılaştırma kaynağı",
+      "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "kind": "text_reference"
+    }
+  ],
+  "manuscript_reference": "Montserrat, MS 1; XXIVv",
+  "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+  "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+  "id": "polorum-regina",
+  "collection": "mortem",
+  "title": "Polorum regina",
+  "translation_tr": "Ey göklerin kraliçesi, hepimizin kraliçesi;\nsabah yıldızı, günahlarımızı sil.\n\nDoğumdan önce de bakireydin, Tanrı’yı rahminde taşıyordun.\nDoğumdan önce de bakireydin, Tanrı’yı rahminde taşıyordun.\nHer zaman dokunulmamış olarak kaldın.\n\nSabah yıldızı, günahlarımızı sil.",
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "original_sha256": "f9e1960ab75dd6839f2a8bd2a9ab71ea1d2c044765623704d37cf7bcbf3855d9"
+}

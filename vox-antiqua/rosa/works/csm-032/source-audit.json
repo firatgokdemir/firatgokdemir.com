@@ -1,0 +1,44 @@
+{
+  "csm_number": 32,
+  "abc_file_sha256": "4fc36fcd3c04d76fd46d23255fcbef17b149e960ca75f1fe2f4e3efe3490e1ff",
+  "abc_encoding": "latin1",
+  "key": "D Aeolian",
+  "source_chunk_pitch_counts": [
+    19,
+    12,
+    12,
+    12,
+    19,
+    12
+  ],
+  "initial_pitch_fixture": [
+    "E4",
+    "F4",
+    "G4",
+    "F4",
+    "E4",
+    "D4",
+    "D4",
+    "F4",
+    "A4",
+    "G4",
+    "F4",
+    "E4"
+  ],
+  "source_music_scope": "Notated refrain and first stanza only, no later text stanzas",
+  "editorial_form": [
+    "refrain",
+    "verse-one",
+    "refrain"
+  ],
+  "rhythm": "Every note/rest event one quarter at 120 BPM; source note lengths deliberately not imported",
+  "source_facsimile_links": [
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/E/107small.html",
+    "http://www.pbm.com/~lindahl/cantigas/facsimiles/To/bob033small.gif"
+  ],
+  "oxford_url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+  "oxford_refrain": "Quen loar podia/ com’ ela querria/ a madre de quen/ o mundo fez seria de bon sen.",
+  "manuscript_locations": "T32 ,  E32 ,  To34",
+  "critical_review_complete": false,
+  "modern_source_license": "Unspecified; original ABC omitted from distributed artifacts"
+}

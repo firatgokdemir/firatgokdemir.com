@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "work_id": "la-manfredina",
+  "title": "La Manfredina",
+  "composer": "Anonymous / Anonim",
+  "review_status": "provisional",
+  "source_ids": [
+    "BL-ADD29987",
+    "APEMUTAM-MANFREDINA"
+  ],
+  "meter": [
+    4,
+    4
+  ],
+  "section_meters": {},
+  "quarter_bpm": 120,
+  "a4_hz": 440,
+  "sample_rate": 44100,
+  "midi_program": 74,
+  "midi_velocity": 80,
+  "editorial_note": "APEMUTAM modern MIDI okumasının tek ana ezgi kanalı yeniden kodlandı. Eşlik kanalları, sesler ve dinamikler alınmadı. Kısa MIDI gate boşlukları sonraki nota başlangıcına uzatılarak nominal ritim elde edildi; nota başlangıçları ve perdeleri korunur. Son sınırda kesme, tempo, A4=440 Hz, artırılmış ölçü gruplaması ve yeni sentez editoryaldir. Yazmayla eleştirel karşılaştırma tamamlanmadı. Saltarello numaraları bu modern kaynağa göredir.",
+  "reference_scope": "Kaynak çalışma kaydındaki ana ezginin ilk 48 dörtlüklük kesiti. Tüm tarihsel eserin veya tüm tekrarların icrası değildir.",
+  "sections": {
+    "phrase_001": [
+      "A4:1 B4:1 C5:3/2 B4:1/2"
+    ],
+    "phrase_002": [
+      "C5:1 D5:1 C5:1/2 B4:1/2 A4:1/2 B4:1/2"
+    ],
+    "phrase_003": [
+      "G4:4"
+    ],
+    "phrase_004": [
+      "A4:1 B4:1 D5:1/2 C5:1/2 B4:1/2 C5:1/2"
+    ],
+    "phrase_005": [
+      "A4:1 C5:1 B4:1/2 A4:1/2 B4:1/2 G4:1/2"
+    ],
+    "phrase_006": [
+      "A4:4"
+    ],
+    "phrase_007": [
+      "A4:1 B4:1 C5:3/2 B4:1/2"
+    ],
+    "phrase_008": [
+      "C5:1 D5:1 C5:1/2 B4:1/2 A4:1/2 B4:1/2"
+    ],
+    "phrase_009": [
+      "G4:4"
+    ],
+    "phrase_010": [
+      "A4:1 G4:1 G4:1/2 F4:1/2 E4:1/2 F4:1/2"
+    ],
+    "phrase_011": [
+      "E4:1/2 D4:1/2 F4:1/2 E4:1/2 E4:1/2 D4:1/2 E4:1/2 C4:1/2"
+    ],
+    "phrase_012": [
+      "D4:4"
+    ]
+  },
+  "form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009",
+    "phrase_010",
+    "phrase_011",
+    "phrase_012"
+  ],
+  "upload_form": [
+    "phrase_001",
+    "phrase_002",
+    "phrase_003",
+    "phrase_004",
+    "phrase_005",
+    "phrase_006",
+    "phrase_007",
+    "phrase_008",
+    "phrase_009",
+    "phrase_010",
+    "phrase_011",
+    "phrase_012"
+  ],
+  "source_import": {
+    "source_file_sha256": "dae64b073a2c572fe631b2f1c65d488c888d2efafa408598b4d3d72c69dd8f08",
+    "source_track": 1,
+    "source_ppq": 192,
+    "source_split_quarters": 0,
+    "source_first_note_tick": 0,
+    "source_data_only": true,
+    "third_party_recording_used": false
+  }
+}

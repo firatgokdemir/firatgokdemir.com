@@ -139,6 +139,8 @@ a {
 
 .nav-links {
     gap: 30px;
+    /* Modern scrollspy: tarayıcı hangi bölümün görünür olduğunu kendi izler. */
+    scroll-target-group: auto;
 }
 
 .nav-links a {
@@ -162,13 +164,13 @@ a {
     transition: transform 160ms ease;
 }
 
-.nav-links a:hover,
-.nav-links a.is-active {
+/* :is() ile birleştir: desteklemeyen tarayıcıda yalnız bu kural düşer,
+   :target-current bilinmeyen sözde sınıf olarak tüm kuralı geçersiz kılmaz. */
+.nav-links a:is(:hover, .is-active, :target-current) {
     color: var(--paper);
 }
 
-.nav-links a:hover::after,
-.nav-links a.is-active::after {
+.nav-links a:is(:hover, .is-active, :target-current)::after {
     transform: scaleX(1);
 }
 

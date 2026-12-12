@@ -1,0 +1,848 @@
+{
+  "schema_version": 1,
+  "work_id": "o-aeterne-deus",
+  "title": "O aeterne Deus",
+  "composer": "Hildegard von Bingen (1098–1179)",
+  "review_status": "provisional",
+  "source_ids": [
+    "GREGOBASE-3257"
+  ],
+  "meter": null,
+  "quarter_bpm": 120,
+  "a4_hz": 440,
+  "sample_rate": 22050,
+  "midi_program": 73,
+  "midi_velocity": 74,
+  "editorial_note": "GregoBase CC0 beyanlı modern transkripsiyonun ana ilahi okuması. C5/F4 anahtar referansları, yazılı perdeye göre +12 yarım ses. Eşit nota birimleri, cümle sonu uzatmaları ve nefesler editoryaldir; neumların tarihsel süre karşılığı iddia edilmez. Ek Euouae mezmur sonu varsa ayrı kaydedildi ve besteye dahil edilmedi. Kritik yazma ve uzman icra kontrolü açık.",
+  "reference_scope": "Verilen GregoBase kodlamasındaki ana ilahinin tamamı; ek Euouae çıkarıldıysa denetim kaydında. Bütün litürjik tekrarlar veya kritik edisyon iddiası yok.",
+  "sections": {
+    "phrase-01": [
+      "E4:1 B4:1 C5:1 A4:1 G4:1 A4:1 G4:1 F4:1 E4:1 D4:1 E4:1 E4:1 D4:1 E4:1 F4:1 G4:1 G4:1 F4:1 F4:1 E4:1 D4:1 E4:2 R:1"
+    ],
+    "phrase-02": [
+      "B4:1 C5:1 A4:1 G4:1 A4:1 G4:1 F4:1 E4:1 D4:1 G4:1 F4:1 E4:1 D4:1 D4:1 C4:1 D4:1 E4:1 F4:1 E4:1 D4:1 E4:2 R:1"
+    ],
+    "phrase-03": [
+      "D4:1 E4:1 F4:1 G4:1 G4:1 F4:1 D4:1 E4:1 E4:2 R:2"
+    ],
+    "phrase-04": [
+      "E4:1 B4:1 A4:1 B4:1 B4:1 B4:1 D5:1 E5:1 E5:1 E5:1 D5:1 G5:1 F5:1 E5:1 D5:1 E5:2 R:1"
+    ],
+    "phrase-05": [
+      "E5:1 D5:1 E5:1 D5:1 C5:1 B4:1 A4:1 B4:1 B4:1 D5:1 A4:1 G4:1 A4:1 E4:1 D4:1 G4:1 A4:1 C5:1 B4:1 C5:1 A4:1 G4:1 F4:1 E4:1 D4:1 E4:2 R:2"
+    ],
+    "phrase-06": [
+      "B4:1 B4:1 A4:1 G4:1 A4:1 A4:1 G4:1 A4:1 B4:1 E4:1 F4:1 G4:1 F4:1 E4:1 D4:1 E4:2 R:2"
+    ],
+    "phrase-07": [
+      "E4:1 B4:1 D5:1 E5:1 E5:1 E5:1 D5:1 G5:1 F5:1 E5:1 D5:1 E5:1 E5:1 D5:1 C5:1 B4:1 A4:1 G4:1 A4:1 B4:2 R:1"
+    ],
+    "phrase-08": [
+      "B4:1 A4:1 B4:1 C5:1 A4:1 G4:1 A4:1 B4:1 C5:1 C5:1 B4:1 B4:2 R:2"
+    ],
+    "phrase-09": [
+      "B4:1 D5:1 E5:1 E5:1 E5:1 E5:1 D5:1 C5:1 D5:1 A4:1 B4:1 C5:1 B4:2 R:1"
+    ],
+    "phrase-10": [
+      "B4:1 D5:1 E5:1 E5:1 D5:1 G5:1 F5:1 E5:1 D5:1 E5:2 R:2"
+    ],
+    "phrase-11": [
+      "E5:1 D5:1 E5:1 D5:1 C5:1 B4:1 A4:1 G4:1 A4:1 B4:1 C5:1 C5:1 A4:1 G4:1 A4:1 G4:1 F4:1 E4:1 D4:1 F4:1 G4:1 A4:1 G4:1 F4:1 E4:1 E4:2"
+    ]
+  },
+  "form": [
+    "phrase-01",
+    "phrase-02",
+    "phrase-03",
+    "phrase-04",
+    "phrase-05",
+    "phrase-06",
+    "phrase-07",
+    "phrase-08",
+    "phrase-09",
+    "phrase-10",
+    "phrase-11"
+  ],
+  "upload_form": [
+    "phrase-01",
+    "phrase-02",
+    "phrase-03",
+    "phrase-04",
+    "phrase-05",
+    "phrase-06",
+    "phrase-07",
+    "phrase-08",
+    "phrase-09",
+    "phrase-10",
+    "phrase-11"
+  ],
+  "lyrics": {
+    "language": "la",
+    "status": "editorial_provisional",
+    "source_ids": [
+      "GREGOBASE-3257"
+    ],
+    "form_lines": [
+      [
+        {
+          "text": "O",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ae",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ter",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ne",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "De",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "us",
+          "syllabic": "end"
+        },
+        {
+          "text": "nunc",
+          "syllabic": "single"
+        },
+        {
+          "text": "ti",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "bi",
+          "syllabic": "end"
+        },
+        {
+          "text": "pla",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ce",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "at",
+          "syllabic": "end"
+        },
+        null
+      ],
+      [
+        {
+          "text": "ut",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "in",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "a",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "mo",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "re",
+          "syllabic": "end"
+        },
+        {
+          "text": "il",
+          "syllabic": "begin"
+        },
+        {
+          "text": "lo",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ar",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "de",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "as",
+          "syllabic": "end"
+        },
+        null
+      ],
+      [
+        {
+          "text": "ut",
+          "syllabic": "single"
+        },
+        {
+          "text": "mem",
+          "syllabic": "begin"
+        },
+        {
+          "text": "bra",
+          "syllabic": "end"
+        },
+        {
+          "text": "il",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "la",
+          "syllabic": "end"
+        },
+        {
+          "text": "si",
+          "syllabic": "begin"
+        },
+        {
+          "text": "mus",
+          "syllabic": "end"
+        },
+        null
+      ],
+      [
+        {
+          "text": "quae",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "fe",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ci",
+          "syllabic": "middle"
+        },
+        {
+          "text": "sti",
+          "syllabic": "end"
+        },
+        {
+          "text": "in",
+          "syllabic": "single"
+        },
+        {
+          "text": "e",
+          "syllabic": "begin"
+        },
+        {
+          "text": "o",
+          "syllabic": "middle"
+        },
+        {
+          "text": "dem",
+          "syllabic": "end"
+        },
+        {
+          "text": "a",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "mo",
+          "syllabic": "middle"
+        },
+        {
+          "text": "re",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        null
+      ],
+      [
+        {
+          "text": "cum",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "Fi",
+          "syllabic": "begin"
+        },
+        {
+          "text": "li",
+          "syllabic": "middle"
+        },
+        {
+          "text": "um",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "tu",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "um",
+          "syllabic": "end"
+        },
+        {
+          "text": "ge",
+          "syllabic": "begin"
+        },
+        {
+          "text": "nu",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "i",
+          "syllabic": "middle"
+        },
+        {
+          "text": "sti",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "in",
+          "syllabic": "single"
+        },
+        {
+          "text": "pri",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ma",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "au",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ro",
+          "syllabic": "middle"
+        },
+        {
+          "text": "ra",
+          "syllabic": "end"
+        },
+        null
+      ],
+      [
+        {
+          "text": "an",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "te",
+          "syllabic": "end"
+        },
+        {
+          "text": "om",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "nem",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "cre",
+          "syllabic": "begin"
+        },
+        {
+          "text": "a",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "tu",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ram",
+          "syllabic": "end"
+        },
+        null
+      ],
+      [
+        {
+          "text": "et",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "in",
+          "syllabic": "begin"
+        },
+        {
+          "text": "spi",
+          "syllabic": "middle"
+        },
+        {
+          "text": "ce",
+          "syllabic": "end"
+        },
+        {
+          "text": "ne",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ces",
+          "syllabic": "middle"
+        },
+        {
+          "text": "si",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "ta",
+          "syllabic": "middle"
+        },
+        {
+          "text": "tem",
+          "syllabic": "end"
+        },
+        {
+          "text": "hanc",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        null
+      ],
+      [
+        {
+          "text": "quae",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "su",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "per",
+          "syllabic": "end"
+        },
+        {
+          "text": "nos",
+          "syllabic": "single"
+        },
+        {
+          "text": "ca",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "dit",
+          "syllabic": "end"
+        },
+        null
+      ],
+      [
+        {
+          "text": "et",
+          "syllabic": "single"
+        },
+        {
+          "text": "ab",
+          "syllabic": "begin"
+        },
+        {
+          "text": "stra",
+          "syllabic": "middle"
+        },
+        {
+          "text": "he",
+          "syllabic": "end"
+        },
+        {
+          "text": "e",
+          "syllabic": "begin"
+        },
+        {
+          "text": "am",
+          "syllabic": "end"
+        },
+        {
+          "text": "a",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "no",
+          "syllabic": "begin"
+        },
+        {
+          "text": "bis",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        null
+      ],
+      [
+        {
+          "text": "prop",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ter",
+          "syllabic": "end",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "Fi",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "li",
+          "syllabic": "middle"
+        },
+        {
+          "text": "um",
+          "syllabic": "end"
+        },
+        {
+          "text": "tu",
+          "syllabic": "begin"
+        },
+        {
+          "text": "um",
+          "syllabic": "end"
+        },
+        null
+      ],
+      [
+        {
+          "text": "et",
+          "syllabic": "single"
+        },
+        {
+          "text": "per",
+          "syllabic": "begin"
+        },
+        {
+          "text": "duc",
+          "syllabic": "end"
+        },
+        {
+          "text": "nos",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "in",
+          "syllabic": "single",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "lae",
+          "syllabic": "begin"
+        },
+        {
+          "text": "ti",
+          "syllabic": "middle"
+        },
+        {
+          "text": "ti",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "am",
+          "syllabic": "end"
+        },
+        {
+          "text": "sa",
+          "syllabic": "begin",
+          "extend": "start"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "continue"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "lu",
+          "syllabic": "middle",
+          "extend": "start"
+        },
+        {
+          "extend": "stop"
+        },
+        {
+          "text": "tis",
+          "syllabic": "end"
+        }
+      ]
+    ]
+  }
+}

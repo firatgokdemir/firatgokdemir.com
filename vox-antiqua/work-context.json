@@ -1,0 +1,1892 @@
+{
+  "date": "2026-12-12",
+  "works": {
+    "estampie/la-prime-estampie-royal": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 14, 15",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n24/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        14,
+        15
+      ],
+      "id": "la-prime-estampie-royal",
+      "collection": "estampie",
+      "title": "La Prime Estampie Royal",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/la-seconde-estampie-royal": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 15, 16, 17",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n25/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        15,
+        16,
+        17
+      ],
+      "id": "la-seconde-estampie-royal",
+      "collection": "estampie",
+      "title": "La Seconde Estampie Royal",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/la-tierche-estampie-roial": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 17, 18, 19",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n27/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        17,
+        18,
+        19
+      ],
+      "id": "la-tierche-estampie-roial",
+      "collection": "estampie",
+      "title": "La Tierche Estampie Roial",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/la-quarte-estampie-royal": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 19, 20",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n29/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        19,
+        20
+      ],
+      "id": "la-quarte-estampie-royal",
+      "collection": "estampie",
+      "title": "La Quarte Estampie Royal",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/la-quinte-estampie-real": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 21",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n31/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        21
+      ],
+      "id": "la-quinte-estampie-real",
+      "collection": "estampie",
+      "title": "La Quinte Estampie Real",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/la-sexte-estampie-real": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 21, 22",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n31/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        21,
+        22
+      ],
+      "id": "la-sexte-estampie-real",
+      "collection": "estampie",
+      "title": "La Sexte Estampie Real",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/la-septime-estampie-real": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 22, 23",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n32/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        22,
+        23
+      ],
+      "id": "la-septime-estampie-real",
+      "collection": "estampie",
+      "title": "La Septime Estampie Real",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/la-uitime-estampie-real": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 23, 24",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n33/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        23,
+        24
+      ],
+      "id": "la-uitime-estampie-real",
+      "collection": "estampie",
+      "title": "La Uitime Estampie Real",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/danse": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 14",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n24/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        14
+      ],
+      "id": "danse",
+      "collection": "estampie",
+      "title": "Danse",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "estampie/dansse-real": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal estampie / dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BnF, français 844 (Chansonnier du Roi)",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · BnF français 844",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192440/",
+          "kind": "facsimile"
+        },
+        {
+          "label": "Kaynak edisyon · Aubry 1907, s. 24",
+          "url": "https://archive.org/details/estampiesetdans01aubrgoog/page/n34/mode/1up",
+          "kind": "edition"
+        },
+        {
+          "label": "DIAMM · yazma kaydı",
+          "url": "https://www.diamm.ac.uk/sources/890/",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "edition_printed_pages": [
+        24
+      ],
+      "id": "dansse-real",
+      "collection": "estampie",
+      "title": "Dansse Real",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/saltarello-i": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 62",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62.pdf",
+          "kind": "facsimile",
+          "locator": "62"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "saltarello-i",
+      "collection": "trecento",
+      "title": "Saltarello I",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/saltarello-ii": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62v",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 62v",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62v.pdf",
+          "kind": "facsimile",
+          "locator": "62v"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "saltarello-ii",
+      "collection": "trecento",
+      "title": "Saltarello II",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/saltarello-iii": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62v, 63",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 62v",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62v.pdf",
+          "kind": "facsimile",
+          "locator": "62v"
+        },
+        {
+          "label": "Tıpkıbasımı aç · f. 63",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+          "kind": "facsimile",
+          "locator": "63"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "saltarello-iii",
+      "collection": "trecento",
+      "title": "Saltarello III",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/saltarello-iv": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63v",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 63v",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63v.pdf",
+          "kind": "facsimile",
+          "locator": "63v"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "saltarello-iv",
+      "collection": "trecento",
+      "title": "Saltarello IV",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/lamento-di-tristano": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 63",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+          "kind": "facsimile",
+          "locator": "63"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "lamento-di-tristano",
+      "collection": "trecento",
+      "title": "Lamento di Tristano",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/la-rotta": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 63",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+          "kind": "facsimile",
+          "locator": "63"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "la-rotta",
+      "collection": "trecento",
+      "title": "La Rotta del Lamento di Tristano",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/la-manfredina": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 63",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+          "kind": "facsimile",
+          "locator": "63"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "la-manfredina",
+      "collection": "trecento",
+      "title": "La Manfredina",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/rotta-della-manfredina": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 63, 63v",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 63",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63.pdf",
+          "kind": "facsimile",
+          "locator": "63"
+        },
+        {
+          "label": "Tıpkıbasımı aç · f. 63v",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol63v.pdf",
+          "kind": "facsimile",
+          "locator": "63v"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "rotta-della-manfredina",
+      "collection": "trecento",
+      "title": "La Rotta della Manfredina",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/trotto": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 62v",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 62v",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol62v.pdf",
+          "kind": "facsimile",
+          "locator": "62v"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "trotto",
+      "collection": "trecento",
+      "title": "Trotto",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "trecento/ghaetta": {
+      "text_kind": "instrumental",
+      "original": "",
+      "language": null,
+      "lang": null,
+      "text_scope": "Çalgısal dans; bu kaynakta söz metni yok.",
+      "manuscript_reference": "BL Add MS 29987; tıpkıbasım dizininde f. 55v, 56",
+      "source_links": [
+        {
+          "label": "Tıpkıbasımı aç · f. 55v",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol55v.pdf",
+          "kind": "facsimile",
+          "locator": "55v"
+        },
+        {
+          "label": "Tıpkıbasımı aç · f. 56",
+          "url": "https://www.spielleut.de/bilder/add_29987_pdf/fol56.pdf",
+          "kind": "facsimile",
+          "locator": "56"
+        },
+        {
+          "label": "British Library · Add MS 29987",
+          "url": "https://searcharchives.bl.uk/catalog/032-002021570",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "editorial_note": "Spielleut tıpkıbasım dizinindeki numaralar gösterilir; British Library foliolamasıyla bir yaprak farkı olabileceği önceki kaynak kaydında belirtilmiştir.",
+      "id": "ghaetta",
+      "collection": "trecento",
+      "title": "Ghaetta",
+      "translation_tr": "",
+      "translation_attribution": null,
+      "translation_status": "not_applicable",
+      "philological_review_complete": false,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "mortem/o-virgo-splendens": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O Virgo splendens hic in monte celso,\nmiraculis serrato fulgentibus ubique,\nquem fideles conscendunt universi.\nEya pietatis oculo placato,\ncerne ligatos fune peccatorum,\nne infernorum ictibus graventur,\nsed cum beatis tua prece vocentur.",
+      "text_scope": "İlahinin yedi satırlık çalışma metni.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXIv",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_90.html",
+          "kind": "facsimile",
+          "locator": "XXIv"
+        },
+        {
+          "label": "Yazmayı aç · XXIIr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_12.html",
+          "kind": "facsimile",
+          "locator": "XXIIr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXIv, XXIIr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "o-virgo-splendens",
+      "collection": "mortem",
+      "title": "O virgo splendens",
+      "translation_tr": "Ey bu yüksek, her yanı mucizelerle parlayan sarp dağda ışıldayan Bakire,\nbütün imanlıların tırmandığı bu yerde,\nmerhametli ve yumuşak bir bakışla\n günahların ipiyle bağlanmış olanlara bak;\ncehennemin darbeleri altında ezilmesinler,\nduan sayesinde kutluların arasına çağrılsınlar.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "d6a8c013aa699eb3d1881e9552535172f12e45574445f1a68f7983f9a9050976"
+    },
+    "mortem/stella-splendens": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Stella splendens in monte ut solis radium,\nmiraculis serrato, exaudi populum.\n\nConcurrunt universi gaudentes populi,\ndivites et egeni, grandes et parvuli,\nipsum ingrediuntur, ut cernunt oculi,\net inde revertuntur graciis repleti.\n\nStella splendens in monte ut solis radium,\nmiraculis serrato, exaudi populum.",
+      "text_scope": "Nakarat + ilk kıta + nakarat; sonraki kıtalar dahil değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXIIr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_12.html",
+          "kind": "facsimile",
+          "locator": "XXIIr"
+        },
+        {
+          "label": "Yazmayı aç · XXIIv",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_91.html",
+          "kind": "facsimile",
+          "locator": "XXIIv"
+        },
+        {
+          "label": "Yazmayı aç · XXIIIr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+          "kind": "facsimile",
+          "locator": "XXIIIr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXIIr, XXIIv, XXIIIr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "stella-splendens",
+      "collection": "mortem",
+      "title": "Stella splendens",
+      "translation_tr": "Dağda güneş ışını gibi parlayan yıldız,\nmucizelerle dolu bu sarp dağda halkının sesini işit.\n\nBütün halklar sevinçle buraya akın eder:\nzenginler ve yoksullar, büyükler ve küçükler.\nGözlerin gördüğü gibi içeri girerler\nve oradan lütufla dolmuş olarak dönerler.\n\nDağda güneş ışını gibi parlayan yıldız,\nmucizelerle dolu bu sarp dağda halkının sesini işit.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "987e0574a8c215aaec74d884314d02fe20a4d358e64683ef03b0477f2ec58bdf"
+    },
+    "mortem/laudemus-virginem": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Laudemus virginem mater est.\nEt eius filius Ihesus est.\n\nPlangamus scelera acriter.\nSperantes in Ihesum iugiter.",
+      "text_scope": "Projede kullanılan iki kısa kıta.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXIIIr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+          "kind": "facsimile",
+          "locator": "XXIIIr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXIIIr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "laudemus-virginem",
+      "collection": "mortem",
+      "title": "Laudemus virginem",
+      "translation_tr": "Bakireyi övelim; o bir annedir.\nVe onun oğlu İsa’dır.\n\nGünahlarımız için içtenlikle yas tutalım;\nsürekli İsa’ya umut bağlayalım.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "7d90ad5bc9007b1decc6c4178c21f5442ce091b26e2b5c974ae63000e570fb33"
+    },
+    "mortem/splendens-ceptigera": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Splendens ceptigera,\nnostri sis advocata,\nvirgo puerpera.\n\nTundentes pectora,\ncrimina confitentes,\nsimus altissimo.",
+      "text_scope": "Projede kullanılan iki kısa kıta.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXIIIr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_13.html",
+          "kind": "facsimile",
+          "locator": "XXIIIr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXIIIr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "splendens-ceptigera",
+      "collection": "mortem",
+      "title": "Splendens ceptigera",
+      "translation_tr": "Ey ışıldayan, asa taşıyan,\nbizim savunucumuz ol,\ney doğum yapmış Bakire.\n\nGöğsümüzü döverek,\nsuçlarımızı itiraf ederek\nYüceler Yücesi’ne ait olalım.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "3abd03db41524ed504f5fdff51310229d55194d95bd316b632249a7b6ac3ca4f"
+    },
+    "mortem/los-set-gotxs": {
+      "language": "Katalanca ve Latince",
+      "lang": "ca",
+      "text_kind": "vocal",
+      "original": "Los set gotxs recomptarem\net devotament xantant,\nhumilment saludarem\nla dolça verge Maria.\n\nAve Maria, gracia plena,\nDominus tecum, Virgo serena.",
+      "text_scope": "Giriş ve Ave Maria nakaratı; yedi sevincin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXIIIv",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_14.html",
+          "kind": "facsimile",
+          "locator": "XXIIIv"
+        },
+        {
+          "label": "Yazmayı aç · XXIVr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_132.html",
+          "kind": "facsimile",
+          "locator": "XXIVr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXIIIv, XXIVr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "los-set-gotxs",
+      "collection": "mortem",
+      "title": "Los set gotxs",
+      "translation_tr": "Yedi sevinci bir bir anacağız;\nadanmışlıkla şarkı söyleyerek\ntatlı Bakire Meryem’i\nalçakgönüllülükle selamlayacağız.\n\nSelam sana Meryem, lütufla dolu olan;\nRab seninledir, ey huzur saçan Bakire.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "6bb101ffdfbd0f744f597edb47182c90cb580a7ae1afe18813ec6cc54c26b575"
+    },
+    "mortem/cuncti-simus": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Cuncti simus concanentes: Ave Maria.\n\nVirgo sola existente en affuit angelus,\nGabriel est appellatus atque missus celitus.\nClara facieque dixit: Ave Maria.\n\nCuncti simus concanentes: Ave Maria.",
+      "text_scope": "Nakarat + ilk kıta + nakarat; sonraki kıtalar dahil değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXIVr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_132.html",
+          "kind": "facsimile",
+          "locator": "XXIVr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXIVr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "cuncti-simus",
+      "collection": "mortem",
+      "title": "Cuncti simus concanentes",
+      "translation_tr": "Hep birlikte söyleyelim: Selam sana Meryem.\n\nBakire tek başınayken, işte bir melek göründü;\nadı Cebrail’di, gökten gönderilmişti.\nAydınlık bir yüzle şöyle dedi: Selam sana Meryem.\n\nHep birlikte söyleyelim: Selam sana Meryem.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "b72727f9e21a39786397a49f0a5ab7633c4a162d92d547f0da288d7f8b0f4d0e"
+    },
+    "mortem/polorum-regina": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Polorum regina omnium nostra.\nStella matutina, dele scelera.\n\nAnte partum virgo Deo gravida.\nAnte partum virgo Deo gravida.\nSemper permansisti inviolata.\n\nStella matutina, dele scelera.",
+      "text_scope": "Nakarat, ilk kıta ve kapanış nakaratı; sonraki kıtalar dahil değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXIVv",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_59.html",
+          "kind": "facsimile",
+          "locator": "XXIVv"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXIVv",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "polorum-regina",
+      "collection": "mortem",
+      "title": "Polorum regina",
+      "translation_tr": "Ey göklerin kraliçesi, hepimizin kraliçesi;\nsabah yıldızı, günahlarımızı sil.\n\nDoğumdan önce de bakireydin, Tanrı’yı rahminde taşıyordun.\nDoğumdan önce de bakireydin, Tanrı’yı rahminde taşıyordun.\nHer zaman dokunulmamış olarak kaldın.\n\nSabah yıldızı, günahlarımızı sil.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "f9e1960ab75dd6839f2a8bd2a9ab71ea1d2c044765623704d37cf7bcbf3855d9"
+    },
+    "mortem/mariam-matrem": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Mariam matrem virginem attollite,\nIhesum Christum extollite concorditer.\n\nMaria seculi asilum, defende nos.\nIhesu totum refugium, exaudi nos.\nIam estis nos totaliter diffugium,\ntotum mundi confugium realiter.",
+      "text_scope": "Nakarat ve ilk kıta çalışma metni; sonraki kıtalar dahil değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXVr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_92.html",
+          "kind": "facsimile",
+          "locator": "XXVr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXVr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "mariam-matrem",
+      "collection": "mortem",
+      "title": "Mariam matrem virginem",
+      "translation_tr": "Bakire anne Meryem’i yüceltin;\nİsa Mesih’i hep bir ağızdan övün.\n\nEy dünyanın sığınağı Meryem, bizi koru.\nEy bütün sığınışların karşılığı İsa, bizi işit.\nArtık siz bizim eksiksiz sığınağımızsınız;\ngerçekten bütün dünyanın sığınacağı yersiniz.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "5264bf20bfc58058c07c9e30b64b921eee284fd8b7e44f491f29428ee6c933c7"
+    },
+    "mortem/imperayritz": {
+      "language": "Ortaçağ Oksitancası / Katalancası",
+      "lang": "oc",
+      "text_kind": "vocal",
+      "original": "Imperaytritz de la ciutat joyosa,\nde paradis amb tot gaug eternal,\nneta de crims de virtutz habundosa,\nmayre de Déu per obra divinal.\nVerges plasent amb fas angelical,\naxi com sotz a Déu molt graciosa,\nplaçaus estar als fidels piadosa,\npreyan per lor al rey celestial.",
+      "text_scope": "Üst sesin ilk kıtası; ikinci sesin metni ve sonraki kıtalar dahil değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXVv",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_15.html",
+          "kind": "facsimile",
+          "locator": "XXVv"
+        },
+        {
+          "label": "Yazmayı aç · XXVIr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_133.html",
+          "kind": "facsimile",
+          "locator": "XXVIr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXVv, XXVIr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "imperayritz",
+      "collection": "mortem",
+      "title": "Imperaytritz de la ciutat joyosa",
+      "translation_tr": "Sevinçli şehrin imparatoriçesi,\nsonsuz sevincin bulunduğu cennetin hükümdarı;\nsuçtan arınmış, erdemlerle dolu,\ntanrısal kudretle Tanrı’nın annesi olmuş olan.\nMelek yüzlü, hoşnutluk veren Bakire,\nTanrı katında böylesine sevgili olduğun gibi,\ninanlılara merhamet göstermeyi de dile;\nonlar için göksel Kral’a yakar.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "81e42700d2d8c7f0170322e359f97ccf553ff0ad9eda2f6d507b00601274469d"
+    },
+    "mortem/ad-mortem-festinamus": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Ad mortem festinamus,\npeccare desistamus.\nPeccare desistamus.\n\nScribere proposui de contemptu mundano,\nut degentes seculi non mulcentur in vano.\nIam est hora surgere a sompno mortis pravo,\na sompno mortis pravo.\n\nAd mortem festinamus,\npeccare desistamus.\nPeccare desistamus.",
+      "text_scope": "Pilot kayıttaki nakarat + Scribere proposui kıtası + nakarat; bütün kıtalar değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · XXVIv",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_93.html",
+          "kind": "facsimile",
+          "locator": "XXVIv"
+        },
+        {
+          "label": "Yazmayı aç · XXVIIr",
+          "url": "https://www.cervantesvirtual.com/obra-visor/llibre-vermell-de-montserrat--0/html/ff6fe3e2-82b1-11df-acc7-002185ce6064_94.html",
+          "kind": "facsimile",
+          "locator": "XXVIIr"
+        },
+        {
+          "label": "Metinlerin karşılaştırma kaynağı",
+          "url": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+          "kind": "text_reference"
+        }
+      ],
+      "manuscript_reference": "Montserrat, MS 1; XXVIv, XXVIIr",
+      "text_source": "https://dick.wursten.be/Vermell_originaltexts_translations.htm",
+      "original_basis": "Preserved historical working text; editorial performance headings removed for display.",
+      "id": "ad-mortem-festinamus",
+      "collection": "mortem",
+      "title": "Ad mortem festinamus",
+      "translation_tr": "Ölüme doğru acele ediyoruz;\ngünah işlemekten vazgeçelim.\nGünah işlemekten vazgeçelim.\n\nDünyaya bağlanışı küçümsemek üzerine yazmaya karar verdim;\ndünyada yaşayanlar boş şeylerle oyalanmasın diye.\nArtık ölümün uğursuz uykusundan kalkma vaktidir;\nölümün uğursuz uykusundan.\n\nÖlüme doğru acele ediyoruz;\ngünah işlemekten vazgeçelim.\nGünah işlemekten vazgeçelim.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "b94a2862e1288ad8c667948b95362ed3478faa12076c98c4910322f26eb1b0b0"
+    },
+    "viriditas/o-virtus-sapientiae": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O virtus Sapientie,\nque circuiens circuisti,\ncomprehendendo omnia\nin una via que habet vitam,\ntres alas habens,\nquarum una in altum volat\net altera de terra sudat\net tercia undique volat.\nLaus tibi sit, sicut te decet, O Sapientia.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 466rb",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+          "kind": "facsimile",
+          "locator": "R 466rb"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/07/o-virtus-sapientie-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=15513",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "R 466rb",
+      "text_source": "https://www.hildegard-society.org/2014/07/o-virtus-sapientie-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-virtus-sapientiae",
+      "collection": "viriditas",
+      "title": "O virtus Sapientiae",
+      "translation_tr": "Ey Bilgeliğin kudreti,\nher şeyi çevreleyip kuşatan,\nyaşamı taşıyan tek bir yolda\nbütün varlığı kucaklayan!\nÜç kanadın var:\nbiri yücelerde uçar,\ndiğeri yeryüzünden süzülür,\nüçüncüsü her yanda uçar.\nSana yaraşır övgü senin olsun, ey Bilgelik.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "d57ce367f65cf99284cf477233fc0b9f4ac9af463feb50a3fffe71f890b2f8f7"
+    },
+    "viriditas/caritas-abundat": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Karitas\nhabundat in omnia,\nde imis excellentissima\nsuper sidera\natque amantissima\nin omnia,\nquia summo regi osculum pacis\ndedit.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R466v",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/zoom/450567",
+          "kind": "facsimile",
+          "locator": "R466v"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/11/karitas-habundat-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=15514",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "D 157r; R 466v",
+      "text_source": "https://www.hildegard-society.org/2014/11/karitas-habundat-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "caritas-abundat",
+      "collection": "viriditas",
+      "title": "Caritas abundat",
+      "translation_tr": "Sevgi her şeye taşar;\nderinliklerden yıldızların üstüne kadar yükselen,\nher şeye karşı sevgiyle dolu olan;\nçünkü en yüce Kral’a\nbarış öpücüğünü o verdi.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "466cc645967a3859ef383ffa72989d49aae620c2d8cfc12c94ff3b76da47ae55"
+    },
+    "viriditas/o-frondens-virga": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O frondens virga,\nin tua nobilitate stans\nsicut aurora procedit:\nnunc gaude et letare\net nos debiles dignare\na mala consuetudine liberare\natque manum tuam porrige\nad erigendum nos.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · D 155r",
+          "url": "https://data.idemdatabase.org/IE9129581/representation?fl_pid=FL9131010",
+          "kind": "facsimile",
+          "locator": "D 155r"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/10/o-frondens-virga-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=3258",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "D 155r",
+      "text_source": "https://www.hildegard-society.org/2014/10/o-frondens-virga-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-frondens-virga",
+      "collection": "viriditas",
+      "title": "O frondens virga",
+      "translation_tr": "Ey yeşeren dal,\nasaletinin içinde dimdik durup\nşafak gibi beliren!\nŞimdi sevin ve mutlu ol;\nbiz güçsüzleri\nkötü alışkanlıklardan kurtarmaya lütfet,\nbizi ayağa kaldırmak için\nelini uzat.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "f55ebf6d04470dd0ef09ed6e26495eefc028d4fbccd2621e3ba3bda16b0c2989"
+    },
+    "viriditas/o-quam-mirabilis": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O quam mirabilis est\nprescientia divini pectoris\nque prescivit omnem creaturam.\nNam cum Deus inspexit faciem hominis\nquem formavit,\nomnia opera sua in eadem forma\nhominis integra aspexit.\nO quam mirabilis est inspiratio\nque hominem sic suscitavit.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 466rb",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+          "kind": "facsimile",
+          "locator": "R 466rb"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/07/o-quam-mirabilis-est-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=15523",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "R 466rb-va",
+      "text_source": "https://www.hildegard-society.org/2014/07/o-quam-mirabilis-est-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-quam-mirabilis",
+      "collection": "viriditas",
+      "title": "O quam mirabilis est",
+      "translation_tr": "Tanrısal yüreğin öngörüsü ne şaşırtıcıdır;\nher yaratılmışı önceden bilen o öngörü!\nÇünkü Tanrı, biçim verdiği insanın yüzüne baktığında,\nbütün eserlerini insanın aynı suretinde\nbir bütün olarak gördü.\nİnsanı böyle canlandıran\nesin ne şaşırtıcıdır!",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "893d45149f3a55090a96c198b12a4daba718c9486f81380882cb7fee3250afe0"
+    },
+    "viriditas/o-aeterne-deus": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O eterne Deus,\nnunc tibi placeat ut in amore illo ardeas,\nut membra illa simus, que fecisti in eodem amore,\ncum Filium tuum genuisti in prima aurora\nante omnem creaturam,\net inspice necessitatem hanc que super nos cadit,\net abstrahe eam a nobis propter Filium tuum,\net perduc nos in leticiam salutis.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 466rb",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450566",
+          "kind": "facsimile",
+          "locator": "R 466rb"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/07/o-eterne-deus-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=3257",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "D 153r; R 466rb",
+      "text_source": "https://www.hildegard-society.org/2014/07/o-eterne-deus-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-aeterne-deus",
+      "collection": "viriditas",
+      "title": "O aeterne Deus",
+      "translation_tr": "Ey ebedî Tanrı,\nşimdi o sevgiyle tutuşmayı dile;\nöyle ki biz, senin o aynı sevgide yarattığın uzuvlar olalım:\nOğlunu ilk şafakta,\nbütün yaratılmışlardan önce doğurduğun sevgide.\nÜzerimize çöken bu sıkıntıyı gör;\nOğlun uğruna onu bizden uzaklaştır\nve bizi kurtuluş sevincine ulaştır.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "f43e1665bdce34350b5cd3eb66d5ce8304bc4fc27a7bedf67007d342d8f7a6d6"
+    },
+    "viriditas/o-pastor-animarum": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O Pastor animarum et O prima vox\nper quam omnes creati sumus,\nnunc tibi, tibi placeat ut digneris nos\nliberare de miseriis\net languoribus nostris.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 466va",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450567",
+          "kind": "facsimile",
+          "locator": "R 466va"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/07/o-pastor-animarum-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=19095",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "R 466va (GregoBase: fol.466v)",
+      "text_source": "https://www.hildegard-society.org/2014/07/o-pastor-animarum-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-pastor-animarum",
+      "collection": "viriditas",
+      "title": "O pastor animarum",
+      "translation_tr": "Ey ruhların çobanı,\nve hepimizin aracılığıyla yaratıldığı ilk ses!\nŞimdi lütfet,\nbizi sefaletimizden\nve güçsüzlüklerimizden kurtarmaya razı ol.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "14edccc6b3d82c42fc20bae1dd9751ddd1246d56cf279049496dcdf3f832e663"
+    },
+    "viriditas/o-cruor-sanguinis": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O cruor sanguinis qui in alto sonuisti,\ncum omnia elementa\nse implicuerunt\nin lamentabilem vocem\ncum tremore, quia sanguis Creatoris sui illa\ntetigit:\nungue nos\nde languoribus nostris.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 466va",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450567",
+          "kind": "facsimile",
+          "locator": "R 466va"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/07/o-cruor-sanguinis-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=20428",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "R 466va",
+      "text_source": "https://www.hildegard-society.org/2014/07/o-cruor-sanguinis-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-cruor-sanguinis",
+      "collection": "viriditas",
+      "title": "O cruor sanguinis",
+      "translation_tr": "Ey dökülen kan,\nyücelerde ses veren!\nBütün öğeler titreyerek\nacıklı bir çığlıkta birleştiğinde,\nçünkü Yaratıcılarının kanı onlara dokunmuştu;\nbizi meshet,\nhastalıklarımızdan kurtar.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "a3b7158432e532b7ece4069ff3a11a4b802f105d26d40fa51be39cb3d94a43f8"
+    },
+    "viriditas/o-virga-ac-diadema": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "1a. O virga ac diadema purpure regis\nque es in clausura tua sicut lorica:\n1b. Tu frondens floruisti in alia vicissitudine\nquam Adam omne genus humanum produceret.\n2a. Ave, ave, de tuo ventre alia vita processit\nqua Adam filios suos denudaverat.\n2b. O flos, tu non germinasti de rore\nnec de guttis pluvie\nnec aer desuper te volavit sed divina\nclaritas in nobilissima virga te produxit.\n3a. O virga, floriditatem tuam Deus in prima die\ncreature sue previderat.\n3b. Et te Verbo suo auream materiam,\no laudabilis Virgo, fecit.\n4a. O quam magnum est in viribus suis latus viri,\nde quo Deus formam mulieris produxit,\nquam fecit speculum\nomnis ornamenti sui et amplexionem\nomnis creature sue.\n4b. Inde concinunt celestia organa et miratur\nomnis terra, o laudabilis Maria,\nquia Deus te valde amavit.\n5a. O quam valde plangendum et lugendum\nest quod tristicia in crimine\nper consilium serpentis in mulierem fluxit.\n5b. Nam ipsa mulier, quam Deus matrem omnium\nposuit, viscera sua\ncum vulneribus ignorantie decerpsit, et plenum dolorem\ngeneri suo protulit.\n6a. Sed, o aurora, de ventre tuo novus sol processit,\nqui omnia crimina Eve abstersit\net maiorem benedictionem per te protulit\nquam Eva hominibus nocuisset.\n6b. Unde, o Salvatrix, que novum lumen humano generi\nprotulisti: collige membra Filii tui\nad celestem armoniam.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 473vb",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450581",
+          "kind": "facsimile",
+          "locator": "R 473vb"
+        },
+        {
+          "label": "Yazmayı aç · 474r",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450582",
+          "kind": "facsimile",
+          "locator": "474r"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/09/o-virga-ac-diadema-sequence.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=15522",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "D 156r-v (incomplete); R 473vb-474r",
+      "text_source": "https://www.hildegard-society.org/2014/09/o-virga-ac-diadema-sequence.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-virga-ac-diadema",
+      "collection": "viriditas",
+      "title": "O virga ac diadema",
+      "translation_tr": "1a. Ey kralın erguvanıyla kuşanmış dal ve taç,\nkendi kapalılığın içinde bir zırh gibi duran!\n\n1b. Sen yeşerip çiçek açtın;\nÂdem’in bütün insan soyunu meydana getirişinden farklı bir yolla.\n\n2a. Selam, selam! Senin rahminden başka bir yaşam çıktı;\nÂdem’in çocuklarını yoksun bıraktığı yaşam.\n\n2b. Ey çiçek, sen ne çiyden filizlendin\nne de yağmur damlalarından;\nüzerinden hava da esmedi;\nseni en soylu dalda tanrısal aydınlık meydana getirdi.\n\n3a. Ey dal, Tanrı senin çiçeklenişini\nyaratılışının ilk gününde önceden görmüştü.\n\n3b. Ve Sözü aracılığıyla seni altın bir madde kıldı,\ney övgüye değer Bakire.\n\n4a. Gücüyle ne büyüktür erkeğin böğrü;\nTanrı kadının suretini oradan meydana getirdi.\nOnu bütün güzelliğinin aynası\nve bütün yaratılmışlarının kucaklayıcısı yaptı.\n\n4b. Bundan ötürü göksel çalgılar birlikte ses verir\nve bütün yeryüzü hayret eder, ey övgüye değer Meryem;\nçünkü Tanrı seni çok sevdi.\n\n5a. Ne çok ağlanmalı, ne çok yas tutulmalıdır:\nyılanın öğüdüyle\nsuç içindeki keder kadına aktı.\n\n5b. Çünkü Tanrı’nın herkesin annesi yaptığı o kadın,\nbilgisizliğin yaralarıyla kendi içini parçaladı\nve soyuna eksiksiz bir acı sundu.\n\n6a. Ama ey şafak, senin rahminden yeni bir güneş doğdu;\nHavva’nın bütün suçlarını silip götürdü\nve senin aracılığınla, Havva’nın insanlara verdiği zarardan\ndaha büyük bir kutsama getirdi.\n\n6b. Bu yüzden, ey insan soyuna yeni ışığı getiren Kurtarıcı,\nOğlunun uzuvlarını bir araya topla,\ngöksel uyuma kat.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "0c0fd528d14b4206502197cba8da94837739bb1f3096e49d095bf1d5a488f876",
+      "editorial_note": "Burada kaynak metnin tamamı gösterilir. Mevcut rehberin üretim metninde 3a–4a bölümleri ve bazı sözcükler eksiktir; ses kaydı tam metnin onaylı icrası değildir."
+    },
+    "viriditas/o-rubor-sanguinis": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "O rubor sanguinis,\nqui de excelso illo fluxisti\nquod divinitas tetigit: tu flos es\nquem hyems de flatu serpentis\nnumquam lesit.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 471vb",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/zoom/450577",
+          "kind": "facsimile",
+          "locator": "R 471vb"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2018/08/o-rubor-sanguinis-antiphon.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=15515",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "D 167r; R 471vb",
+      "text_source": "https://www.hildegard-society.org/2018/08/o-rubor-sanguinis-antiphon.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "o-rubor-sanguinis",
+      "collection": "viriditas",
+      "title": "O rubor sanguinis",
+      "translation_tr": "Ey tanrısallığın dokunduğu o yücelikten\nakıp gelen kanın kızıllığı!\nSen öyle bir çiçeksin ki\nyılanın soluğundan doğan kış\nseni hiçbir zaman incitmedi.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "d190eb36b323c63bbbb03b98cbcf94ec4e70e2b98584d36d0a672f4fb1f88720"
+    },
+    "viriditas/alleluia-o-virga-mediatrix": {
+      "language": "Latince",
+      "lang": "la",
+      "text_kind": "vocal",
+      "original": "Alleluia!\nO virga mediatrix,\nsancta viscera tua\nmortem superaverunt\net venter tuus omnes creaturas\nilluminavit\nin pulchro flore de suavissima integritate\nclausi pudoris tui\norto.",
+      "text_scope": "Ana ilahinin kaynak metni; litürjik ekler ayrı.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · R 473vb",
+          "url": "https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/450581",
+          "kind": "facsimile",
+          "locator": "R 473vb"
+        },
+        {
+          "label": "Latince metin ve eser kaydı",
+          "url": "https://www.hildegard-society.org/2014/10/alleluia-o-virga-mediatrix-alleluia-verse.html",
+          "kind": "text_edition"
+        },
+        {
+          "label": "Nota transkripsiyonu · GregoBase",
+          "url": "https://gregobase.selapa.net/chant.php?id=15517",
+          "kind": "modern_transcription"
+        }
+      ],
+      "manuscript_reference": "R 473vb",
+      "text_source": "https://www.hildegard-society.org/2014/10/alleluia-o-virga-mediatrix-alleluia-verse.html",
+      "original_basis": "Medieval Latin text; Latin reading checked against ISHBS. Modern translations and commentary excluded.",
+      "id": "alleluia-o-virga-mediatrix",
+      "collection": "viriditas",
+      "title": "Alleluia! O virga mediatrix",
+      "translation_tr": "Alleluia!\nEy aracılık eden dal,\nkutsal rahmin ölümü yendi;\nrahmin bütün yaratılmışları aydınlattı:\nkorunmuş iffetinin en tatlı bütünlüğünden doğan\ngüzel çiçek aracılığıyla.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "e60214266af4512077fd9cf9ad0e382902e15397df07e21ece6fa5fc07c03991"
+    },
+    "rosa/csm-007": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Santa Maria amar devemos muit' e rogar que a ssa graça ponna sobre nos, por que errar non nos faça, nen peccar, o demo sen vergonna.\n\nPorende vos contarey un miragre que achei que por hu' abadessa fez a Madre do gran Rei, ca, per com' eu apres' ei, eraxe sua essa. Mas o demo enarrar a foi, por que emprennar s' ouve dun de Bolonna, ome que de racadar avia e de guardar seu feit' e sa besonna.\n\nSanta Maria amar devemos muit' e rogar que a ssa graça ponna sobre nos, por que errar non nos faça, nen peccar, o demo sen vergonna.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 14r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-014R.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 14r"
+        },
+        {
+          "label": "Yazmayı aç · f. 14v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-014V.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 14v"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=388",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 14r",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=7",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-007",
+      "collection": "rosa",
+      "title": "Santa Maria amar",
+      "translation_tr": "Meryem’i çok sevmeli ve ona yakarmalıyız;\nlütfunu üzerimize koysun diye:\nöyle ki utanmaz şeytan\nbizi yanlışa ve günaha sürüklemesin.\n\nBu yüzden size öğrendiğim bir mucizeyi anlatacağım:\nyüce Kral’ın Annesi bunu bir başrahibe için yaptı;\nöğrendiğime göre bu kadın ona bağlıydı.\nAma şeytan onu aldatmaya gitti;\nbaşrahibe, işlerini ve ihtiyaçlarını\nyönetip gözeten Bolonyalı bir adamdan gebe kaldı.\n\nMeryem’i çok sevmeli ve ona yakarmalıyız;\nlütfunu üzerimize koysun diye:\nöyle ki utanmaz şeytan\nbizi yanlışa ve günaha sürüklemesin.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "47d6003c16ce7e9b235214bae719f2db63e228c38dbcb2accf7f2a96f5385a63",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-023": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Como Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.\n\nDesto direi un miragre que fez en Bretanna Santa Maria por huma dona mui sen sanna, en que muito bon costum'e muita bõa manna Deus posera, que quis dela seer seu vezyno.\n\nComo Deus fez vyno d'agua ant' Archetecryno, ben assi depois sa Madr'acrecentou o vinno.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 35r a",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-35r.jpg/full/3128,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 35r a"
+        },
+        {
+          "label": "Yazmayı aç · f. 35v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-35v.jpg/full/3000,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 35v"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=23",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=338",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 35r a",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=23",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-023",
+      "collection": "rosa",
+      "title": "Como Deus fez vyno d'agua",
+      "translation_tr": "Tanrı, ziyafet yöneticisinin önünde suyu şaraba çevirdiği gibi,\nAnnesi de daha sonra şarabı çoğalttı.\n\nBununla ilgili, Meryem’in Bretonya’da yaptığı bir mucizeyi anlatacağım:\nöfkeden uzak bir kadın için yaptı bunu.\nTanrı o kadına çok iyi huylar ve erdemler vermiş,\nonun yakını olmayı dilemişti.\n\nTanrı, ziyafet yöneticisinin önünde suyu şaraba çevirdiği gibi,\nAnnesi de daha sonra şarabı çoğalttı.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "af6c67b43433f890fc4ccb4dbf97d4c2ee60ce66c3be73190530950e03c782d6",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-024": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Madre de Deus, non pod' errar quen en ti á fiança.\n\nNon pod' errar nen falecer quen loar te sab' e temer. Dest' un miragre retraer quero, que foi en França.\n\nMadre de Deus, non pod' errar quen en ti á fiança.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 36 ar",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-36r.jpg/full/3080,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 36 ar"
+        },
+        {
+          "label": "Yazmayı aç · f. 36v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-36v.jpg/full/3072,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 36v"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=339",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 36 ar",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=24",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-024",
+      "collection": "rosa",
+      "title": "Madre de Deus, non pod' errar",
+      "translation_tr": "Ey Tanrı’nın Annesi,\nsana güvenen kişi yanılmaz.\n\nSeni övmeyi ve senden saygıyla çekinmeyi bilen\nne yanılır ne de umduğundan yoksun kalır.\nBununla ilgili, Fransa’da gerçekleşmiş\nbir mucizeyi anlatmak istiyorum.\n\nEy Tanrı’nın Annesi,\nsana güvenen kişi yanılmaz.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "bd178eb3a909dd7d68a7e606e40af626946ddc5d861ef31c516d4002abf84ae2",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-026": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Non é gran cousa se sabe bon joyzo dar a Madre do que o mundo tod' á de joigar.\n\nMui gran razon é que sábia dereito quen Deus troux' en seu corp' e de seu peito mamentou, e del despeito nunca foi fillar; poren de sen me sospeito que a quis avondar.\n\nNon é gran cousa se sabe bon joyzo dar a Madre do que o mundo tod' á de joigar.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 39v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-39v.jpg/full/3080,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 39v"
+        },
+        {
+          "label": "Yazmayı aç · f. 40v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-40v.jpg/full/3008,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 40v"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=26",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=341",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 39v",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=26",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-026",
+      "collection": "rosa",
+      "title": "Non é gran cousa",
+      "translation_tr": "Bütün dünyayı yargılayacak olanın Annesinin\nadil hüküm vermeyi bilmesi şaşılacak bir şey değildir.\n\nTanrı’yı bedeninde taşıyan ve göğsünden emziren,\nona hiçbir zaman gücendirici davranmayan kadının\nadaleti bilmesi pek yerindedir.\nBu yüzden Tanrı’nın onu\nbol bilgelikle donatmak istediğine inanıyorum.\n\nBütün dünyayı yargılayacak olanın Annesinin\nadil hüküm vermeyi bilmesi şaşılacak bir şey değildir.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "59c26f0dd69f68bc4eff6bdfbb9dada12d63f1b553eeaad2f7910304a847ca89",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-029": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Nas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.\n\nPer quant' eu dizer oý a muitos que foron y, na santa Gessemani foron achadas figuras da Madre de Deus, assi que non foron de pinturas.\n\nNas mentes senpre teer devemolas sas feituras da Virgen, pois receber as foron as pedras duras.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 43v a",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-43v.jpg/full/2960,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 43v a"
+        },
+        {
+          "label": "Yazmayı aç · f. 44r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-44r.jpg/full/3216,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 44r"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=344",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 43v a",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=29",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-029",
+      "collection": "rosa",
+      "title": "Nas mentes sempre teer",
+      "translation_tr": "Bakire’nin suretlerini her zaman\nzihnimizde tutmalıyız;\nçünkü sert taşlar bile\nonları kabul etti.\n\nOraya giden birçok kişiden duyduğuma göre,\nkutsal Getsemani’de\nTanrı’nın Annesinin suretleri bulunmuş;\nöyle suretler ki\nboyayla yapılmış değillerdi.\n\nBakire’nin suretlerini her zaman\nzihnimizde tutmalıyız;\nçünkü sert taşlar bile\nonları kabul etti.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "6de0bd001b2aec7b622f9e3875a9d28e4bf9b619dd587b92bef742980beb9c1b",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-032": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Quen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.\n\nDest' un gran miragre vos contarei ora, que santa Maria fez, que por nos ora, dun que al, fora a ssa missa, oraçon nunca per ren outra sabia dizer mal nen ben.\n\nQuen loar podia, com' ela querria, a Madre de quen o mundo fez, seria de bon sen.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 47r a",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-47r.jpg/full/3200,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 47r a"
+        },
+        {
+          "label": "Yazmayı aç · f. 47v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-47v.jpg/full/3056,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 47v"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=348",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 47r a",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=32",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-032",
+      "collection": "rosa",
+      "title": "Quen loar podia",
+      "translation_tr": "Dünyayı yaratanın Annesini,\nonun arzu ettiği gibi övebilen kişi\nsağlam bir anlayışa sahip olurdu.\n\nŞimdi size, bizim için dua eden\nMeryem’in yaptığı büyük bir mucizeyi anlatacağım:\nbildiği tek ayin dışında\nbaşka hiçbir duayı, iyi ya da kötü,\nsöylemeyi bilmeyen biriyle ilgilidir.\n\nDünyayı yaratanın Annesini,\nonun arzu ettiği gibi övebilen kişi\nsağlam bir anlayışa sahip olurdu.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "905ce8726430c1cb48456b640f8ae03f55ee0eb367e5b228a15043b8dcd8760a",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-035": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "O que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.\n\nCa muit' é ome sen siso quen lle de dar algu' é greu, ca o ben que nos avemos, Deus por ela nolo deu. E por esto non lle damos ren do nosso, mas do seu, onde quen llo toller cuida gran sobervia vay fazer.\n\nO que a Santa Maria der algo ou prometer, dereit' é que ss' en mal ache se llo pois quiser toller.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 50v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-50v.jpg/full/3008,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 50v"
+        },
+        {
+          "label": "Yazmayı aç · f. 51r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-51r.jpg/full/3192,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 51r"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=351",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 50v",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=35",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-035",
+      "collection": "rosa",
+      "title": "O que a Santa Maria",
+      "translation_tr": "Meryem’e bir şey veren ya da adayan kişi,\nsonra onu geri almak isterse\nbaşına kötülük gelmesi adildir.\n\nOna bir şey vermeyi ağır bulan kişi akılsızdır;\nçünkü sahip olduğumuz iyilikleri\nTanrı bize onun aracılığıyla verdi.\nBu yüzden ona kendi malımızdan değil,\nonun olan şeyden veriyoruz.\nOnu geri almayı düşünen kişi\nbüyük bir kibir göstermiş olur.\n\nMeryem’e bir şey veren ya da adayan kişi,\nsonra onu geri almak isterse\nbaşına kötülük gelmesi adildir.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "924ddbf2508277315d17a75d1ea901cfa74b0b53d2ac972dbd70fdace60df246",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-043": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Porque é Santa Maria leal e mui verdadeira, poren muito ll'avorrece da paravla mentireira.\n\nE porend' un ome bõo que en Darouca morava, de ssa moller, que avia bõa e que muit' amava, non podia aver fillos, e porende se queixava muit' end' el; mas dissell' ela: «Eu vos porrei en carreira\n\nPorque é Santa Maria leal e mui verdadeira, poren muito ll'avorrece da paravla mentireira.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 62r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-62r.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 62r"
+        },
+        {
+          "label": "Yazmayı aç · f. 63r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-63r.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 63r"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=359",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 62r",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=43",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-043",
+      "collection": "rosa",
+      "title": "Porque é Santa Maria",
+      "translation_tr": "Meryem sadık ve pek doğru sözlü olduğu için,\nyalan sözü çok sevmez.\n\nDaroca’da yaşayan iyi bir adam vardı;\niyi ve çok sevdiği karısından\nçocuk sahibi olamıyor,\nbu yüzden çok yakınıyordu.\nKadın ona şöyle dedi:\n“Size bir yol göstereceğim…”\n\nMeryem sadık ve pek doğru sözlü olduğu için,\nyalan sözü çok sevmez.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "3b643c8fddbc3e0d7359a6845e57fd7cbabe223d8c8d20ad33917331a471eb95",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-047": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Virgen Santa Maria, guardanos, se te praz, da gran sabedoria que eno demo jaz.\n\nCa ele noit' e dia punna de nos meter per que façamos erro, porque a Deus perder ajamo, lo teu Fillo, que quis por nos sofrer na cruz paxon e morte, que ouvessemos paz.\n\nVirgen Santa Maria, guardanos, se te praz, da gran sabedoria que eno demo jaz.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 69r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-69r.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 69r"
+        },
+        {
+          "label": "Yazmayı aç · f. 70r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-70r.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 70r"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=47",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=363",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 69r",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=47",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-047",
+      "collection": "rosa",
+      "title": "Virgen Santa Maria",
+      "translation_tr": "Kutsal Bakire Meryem,\ndilersen bizi koru;\nşeytanda bulunan\no büyük kurnazlıktan koru.\n\nÇünkü o, gece gündüz bizi yanlışa sürüklemeye çalışır;\nTanrı’yı, senin Oğlunu yitirelim diye.\nOğlun, bizim için çarmıhta\nacı çekmeyi ve ölmeyi kabul etti;\nböylece biz esenliğe kavuşalım diye.\n\nKutsal Bakire Meryem,\ndilersen bizi koru;\nşeytanda bulunan\no büyük kurnazlıktan koru.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "36a2b9856bd77ffb4006334fef3f760225281b248916894761bb85373ec1c845",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-050": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "Non deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.\n\nE dultar non deve, por quanto vos direi, porque, se non foss' esto, non viramos Rei que corpos e almas nos julgass', eu o sei, como JesoCristo nos verrá joigar.\n\nNon deve null' ome desto per ren dultar que Deus ena Virgen venno carne fillar.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 73v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-73v.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 73v"
+        },
+        {
+          "label": "Yazmayı aç · f. 74v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-74v.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 74v"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=50",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=367",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 73v",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=50",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-050",
+      "collection": "rosa",
+      "title": "Non deve null' ome",
+      "translation_tr": "Tanrı’nın Bakire’de insan bedenine büründüğünden\nhiç kimse hiçbir biçimde kuşku duymamalıdır.\n\nSize söyleyeceklerim yüzünden de kuşku duymamalıdır:\nbu olmasaydı, bedenlerimizi ve ruhlarımızı\nyargılayacak bir Kralımız olmazdı.\nBiliyorum ki İsa Mesih gelip bizi yargılayacaktır.\n\nTanrı’nın Bakire’de insan bedenine büründüğünden\nhiç kimse hiçbir biçimde kuşku duymamalıdır.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "1059edaa3c8f01304869c74143f04f949cd52eecfdf6a1ee3d16569113bf08a4",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "rosa/csm-042": {
+      "language": "Galiçyaca-Portekizce",
+      "lang": "gl",
+      "text_kind": "vocal",
+      "original": "A Virgen mui groriosa, Reinna espirital, dos que ama é ceosa, ca non quer que façan mal.\n\nDest' un miragre fremoso, ond' averedes sabor, vos direy, que fez a Virgen, Madre de Nostro Sennor, per que tirou de gran falla a un mui falss' amador, que amiúde cambiava seus amores dun en al.\n\nA Virgen mui groriosa, Reinna espirital, dos que ama é ceosa, ca non quer que façan mal.",
+      "text_scope": "Kullanılan bölüm: nakarat + ilk kıta + nakarat. Şiirin bütün kıtaları değildir.",
+      "source_links": [
+        {
+          "label": "Yazmayı aç · f. 60r",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-60r.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 60r"
+        },
+        {
+          "label": "Yazmayı aç · f. 60v",
+          "url": "https://imagenes.patrimonionacional.es/iiif/2/T-I-1%2FT-I-1_fol-60v.jpg/full/3744,/0/default.jpg",
+          "kind": "facsimile",
+          "locator": "f. 60v"
+        },
+        {
+          "label": "Oxford · eser ve metin kaydı",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=42",
+          "kind": "catalog"
+        },
+        {
+          "label": "Oxford · yazma konumu",
+          "url": "https://csm.mml.ox.ac.uk/index.php?p=mss_view&rec=358",
+          "kind": "manuscript_catalog"
+        }
+      ],
+      "manuscript_reference": "El Escorial, T-I-1 (Códice Rico); f. 60r",
+      "text_source": "https://csm.mml.ox.ac.uk/index.php?p=poemdata_view&rec=42",
+      "original_basis": "Preserved project historical working excerpt. Removed ABC escape backslashes and joined le al as leal for display only.",
+      "catalog_attribution": "Stephen Parkinson and Deirdre Jackson, Oxford Cantigas de Santa Maria Database, CC BY 4.0; metadata attributed, modern English text not copied.",
+      "id": "csm-042",
+      "collection": "rosa",
+      "title": "A Virgen mui groriosa",
+      "translation_tr": "Pek yüce Bakire, ruhsal Kraliçe,\nsevdiği kişileri kıskançlıkla gözetir;\nçünkü onların kötülük yapmasını istemez.\n\nSize hoşunuza gidecek güzel bir mucize anlatacağım:\nRabbimizin Annesi Bakire bunu yaptı.\nSevdiklerini sık sık birinden ötekine değiştiren,\nçok vefasız bir âşığı\nbüyük bir hatadan kurtardı.\n\nPek yüce Bakire, ruhsal Kraliçe,\nsevdiği kişileri kıskançlıkla gözetir;\nçünkü onların kötülük yapmasını istemez.",
+      "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "original_sha256": "9eb1f066ef73ad055908a3b57960225492ac0a3b9e4dae25823d0fb6103f49fd",
+      "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    }
+  },
+  "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",
+  "modern_translations_copied": false,
+  "manuscript_images_redistributed": false
+}
