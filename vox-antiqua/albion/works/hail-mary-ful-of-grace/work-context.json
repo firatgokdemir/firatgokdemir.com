@@ -1,0 +1,34 @@
+{
+  "id": "hail-mary-ful-of-grace",
+  "collection": "albion",
+  "title": "Hail Mary ful of grace",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Hail Mary ful of grace\nModyr in virgynytee\n\nThe holy gost is to the sent\nFfro the fadyr omnypotent\nNow is god wyth in the went\nThe aungel seyd aue\n\nQwan the aungel aue began\nFflesch and blood to gedyr ran\nMarye bar bothe god and man\nThorw vertu and pour dyngnyte\n\nHail Mary ful of grace\nModyr in virgynytee",
+  "translation_tr": "Selam sana, lütuf dolu Meryem,\nBakireliğini koruyan anne.\n\nKutsal Ruh sana gönderildi,\nHer şeye gücü yeten Baba’dan.\nTanrı şimdi senin içine yerleşti;\nMelek “Selam” dedi.\n\nMelek selam vermeye başlayınca\nEt ve kan bir araya geldi.\nMeryem hem Tanrı’yı hem insanı doğurdu,\nKudret ve saf yücelik sayesinde.\n\nSelam sana, lütuf dolu Meryem,\nBakireliğini koruyan anne.",
+  "text_scope": "Nakarat ve ilk iki kıta; altı kıtanın tamamı değildir.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser I",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/2/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+  "original_sha256": "e241f446a812fad0397cadbabad9f9129f87ac2805c31bf86b687c7f8d709342"
+}

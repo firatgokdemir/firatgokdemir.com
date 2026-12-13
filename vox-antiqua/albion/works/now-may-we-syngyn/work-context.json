@@ -1,0 +1,34 @@
+{
+  "id": "now-may-we-syngyn",
+  "collection": "albion",
+  "title": "Now may we syngyn",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Now may we syngyn as it is\nQuod puer natus est nobis\n\nThis babe to vs that now is bore\nWunderful werkys he hath i wrowt\nHe wil not lese that was I lore\nBut boldy agen it bowth\nAnd thus it is\nFfor sothe I wys\nHe askyth nouth but that is hys\n\nNow may we syngyn as it is\nQuod puer natus est nobis",
+  "translation_tr": "Şimdi gerçekten şarkı söyleyebiliriz:\nÇünkü bize bir çocuk doğdu.\n\nŞimdi bizim için doğan bu çocuk\nHarikulade işler yaptı.\nKaybolanı yitirmek istemedi,\nOnu cesaretle geri satın aldı.\nİşte böyledir,\nDoğrusu biliyorum:\nYalnız kendisine ait olanı ister.\n\nŞimdi gerçekten şarkı söyleyebiliriz:\nÇünkü bize bir çocuk doğdu.",
+  "text_scope": "Nakarat, ilk kıta ve And thus it is bölümü; sonraki dört kıta dahil değildir.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser IV",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/8/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+  "original_sha256": "c7480ca79f70eb577c34af5fb2d1d3cd2885bb791fb44ff8e1d9d6c53d1ce189"
+}

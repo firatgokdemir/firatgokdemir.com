@@ -1,0 +1,34 @@
+{
+  "id": "abyde-i-hope",
+  "collection": "albion",
+  "title": "Abyde I hope",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Abyde I hope it be the beste\nSyn hasty man wantyth neuere woo\n\nLat euery man that wil han rest\nEuere ben auysyd qwat he schal do\nAbyde I hope it be the beste\n\nProue er thou take think er thou feste\nIn weel be war er thou be wo\nAbyde I hope it be the beste",
+  "translation_tr": "Bekle; umarım en iyisi budur.\nÇünkü aceleci insanın derdi hiç eksik olmaz.\n\nHuzur isteyen herkes,\nNe yapacağını daima düşünüp tartmalı.\nBekle; umarım en iyisi budur.\n\nAlmadan önce sına, şölene oturmadan önce düşün.\nİşlerin yolundayken sakın ki sıkıntıya düşmeyesin.\nBekle; umarım en iyisi budur.",
+  "text_scope": "1891 edisyonundaki metnin tamamı; nakarat tekrarları açılmıştır.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser IX",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/18/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+  "original_sha256": "212f4636aca848a1fd112945998991c78783ca2d3811ae885005b3da0f93cc77"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "nowel-syng-we-now",
+  "collection": "albion",
+  "title": "Nowel syng we now",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Nowel syng we now al and sum\nFfor rex pacificus is cum\n\nIn bedleem in that fayr cete\nA child was born of a maydyn fre\nThat xal a lord and prynce be\nA solis ortus cardine\n\nAs sunne schynyth thorw the glas\nSo ihesu in his modyr was\nThe to serue now graunth vs gras\nO lux beata trinitas\n\nNowel syng we now al and sum\nFfor rex pacificus is cum",
+  "translation_tr": "Şimdi hep birlikte Noel’i söyleyelim;\nÇünkü barış kralı geldi.\n\nBeytlehem’de, o güzel kentte,\nSoylu bir bakireden bir çocuk doğdu;\nO, efendi ve prens olacak.\nGüneşin doğduğu yerden.\n\nGüneş ışığı camdan nasıl geçerse,\nİsa da annesinin içinde öyleydi.\nŞimdi sana hizmet etmemiz için lütuf ver;\nEy Üçlübirliğin kutlu ışığı.\n\nŞimdi hep birlikte Noel’i söyleyelim;\nÇünkü barış kralı geldi.",
+  "text_scope": "Nakarat, ilk kıta ve As sunne kıtası; dört kıtanın tamamı değildir. Seçilen kıtalar kaynak sırasındadır.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser VI",
+  "source_links": [
+    {
+      "kind": "facsimile",
+      "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/inbedlem.jpg"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/12/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+  "original_sha256": "1a6e50d816f936bd83ccc0ba8718390d485b207b7e7a1e53d0c823036aca4071"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ther-is-no-rose",
+  "collection": "albion",
+  "title": "Ther is no rose",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Ther is no rose of swych vertu\nAs is the rose that bar ihesu\nAlleluya\n\nFor in this rose conteynd was\nHeuene and erthe in lytyl space\nRes miranda\n\nBe that rose we may weel see\nTher be o god in personys thre\nPares forma\n\nThe aungelys sungyn the scheperdis to\nGloria in excelsis deo\nGaudeamus\n\nLeue we al this werdly merthe\nAnd folwe we this ioyful berthe\nTranseamus",
+  "translation_tr": "İsa’yı taşıyan gül kadar\nErdemli başka gül yok.\nHalleluya.\n\nÇünkü bu gülün içinde\nGökle yer küçücük bir alana sığdı.\nNe hayret verici bir şey!\n\nBu gül sayesinde açıkça görürüz:\nÜç kişilikte tek Tanrı vardır.\nBirbirine eşit surette.\n\nMelekler çobanlara şarkı söyledi:\n“En yücelerde Tanrı’ya övgü!”\nSevinelim.\n\nBütün bu dünyevi eğlenceyi bırakalım\nVe bu sevinçli doğuşun peşinden gidelim.\nGeçip gidelim.",
+  "text_scope": "1891 edisyonunda verilen beş bölümün tamamı; yeni bir altıncı kıta eklenmez.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser XIII",
+  "source_links": [
+    {
+      "kind": "facsimile",
+      "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/therisnorose.jpg"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/26/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+  "original_sha256": "2370307eb30c3b43c1b27ad127d0135129c44a7faac45800cb19f565f55ba33f"
+}

@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-13",
+  "attempted_works": 10,
+  "generation_calls": 10,
+  "completed_works": 7,
+  "completed_candidates": 14,
+  "music_credits_spent": 70,
+  "download_credits_spent": 0,
+  "published": false,
+  "candidates": [
+    {
+      "id": "acbeb0b9-4ebe-4226-adc6-3a1133273fe8",
+      "status": "complete",
+      "title": "ALBION · Hail Mary ful of grace",
+      "song_url": "https://suno.com/song/acbeb0b9-4ebe-4226-adc6-3a1133273fe8",
+      "error": null,
+      "duration": 90
+    },
+    {
+      "id": "b262b327-8578-42d6-90f0-734fe84286a1",
+      "status": "complete",
+      "title": "ALBION · Hail Mary ful of grace",
+      "song_url": "https://suno.com/song/b262b327-8578-42d6-90f0-734fe84286a1",
+      "error": null,
+      "duration": 87.56
+    },
+    {
+      "id": "478e3f8d-0c61-4599-b579-b7bf1aeafbef",
+      "status": "complete",
+      "title": "ALBION · Alma redemptoris mater",
+      "song_url": "https://suno.com/song/478e3f8d-0c61-4599-b579-b7bf1aeafbef",
+      "error": null,
+      "duration": 132.68
+    },
+    {
+      "id": "a7d061ef-06a0-4fbc-acab-1b37e5ce5a53",
+      "status": "complete",
+      "title": "ALBION · Alma redemptoris mater",
+      "song_url": "https://suno.com/song/a7d061ef-06a0-4fbc-acab-1b37e5ce5a53",
+      "error": null,
+      "duration": 99.84
+    },
+    {
+      "id": "c21937d6-f2d6-4a5d-909a-a3e0c06e6bde",
+      "status": "complete",
+      "title": "ALBION · Now may we syngyn",
+      "song_url": "https://suno.com/song/c21937d6-f2d6-4a5d-909a-a3e0c06e6bde",
+      "error": null,
+      "duration": 68.4
+    },
+    {
+      "id": "2dccdcff-c2ab-4d9f-ae7d-384d8151317a",
+      "status": "complete",
+      "title": "ALBION · Now may we syngyn",
+      "song_url": "https://suno.com/song/2dccdcff-c2ab-4d9f-ae7d-384d8151317a",
+      "error": null,
+      "duration": 60.8
+    },
+    {
+      "id": "036066a6-5c75-44fe-9ada-b12e4bdf5d16",
+      "status": "complete",
+      "title": "ALBION · Be mery, be mery",
+      "song_url": "https://suno.com/song/036066a6-5c75-44fe-9ada-b12e4bdf5d16",
+      "error": null,
+      "duration": 39.6
+    },
+    {
+      "id": "eb512373-d001-4602-8b03-466773878817",
+      "status": "complete",
+      "title": "ALBION · Be mery, be mery",
+      "song_url": "https://suno.com/song/eb512373-d001-4602-8b03-466773878817",
+      "error": null,
+      "duration": 42
+    },
+    {
+      "id": "3e69b73a-9335-41c9-b4ee-9ce27e728596",
+      "status": "complete",
+      "title": "ALBION · Nowel, nowel, nowel",
+      "song_url": "https://suno.com/song/3e69b73a-9335-41c9-b4ee-9ce27e728596",
+      "error": null,
+      "duration": 72.8
+    },
+    {
+      "id": "2d48ef35-987e-4d34-81db-0d619beef5bb",
+      "status": "complete",
+      "title": "ALBION · Nowel, nowel, nowel",
+      "song_url": "https://suno.com/song/2d48ef35-987e-4d34-81db-0d619beef5bb",
+      "error": null,
+      "duration": 84.8
+    },
+    {
+      "id": "08467b63-da81-466a-85c1-63d24bec8153",
+      "status": "complete",
+      "title": "ALBION · Nowel syng we now",
+      "song_url": "https://suno.com/song/08467b63-da81-466a-85c1-63d24bec8153",
+      "error": null,
+      "duration": 64
+    },
+    {
+      "id": "a578e9f1-5fbb-4762-9674-32816b537253",
+      "status": "complete",
+      "title": "ALBION · Nowel syng we now",
+      "song_url": "https://suno.com/song/a578e9f1-5fbb-4762-9674-32816b537253",
+      "error": null,
+      "duration": 77.4
+    },
+    {
+      "id": "16637d62-d884-4631-a824-d436a9b15ca8",
+      "status": "complete",
+      "title": "ALBION · Abyde I hope",
+      "song_url": "https://suno.com/song/16637d62-d884-4631-a824-d436a9b15ca8",
+      "error": null,
+      "duration": 72.36
+    },
+    {
+      "id": "70b01210-48db-4b0f-9a73-5ebfa202b804",
+      "status": "complete",
+      "title": "ALBION · Abyde I hope",
+      "song_url": "https://suno.com/song/70b01210-48db-4b0f-9a73-5ebfa202b804",
+      "error": null,
+      "duration": 68.4
+    }
+  ],
+  "errors": [
+    {
+      "work_id": "sumer-is-icumen-in",
+      "id": "bb294d49-9485-4c69-8a99-9e4b9167ab2c",
+      "status": "error",
+      "title": "ALBION · Sumer is icumen in",
+      "song_url": null,
+      "error": "Your lyrics contain copyrighted material. Please change it and try again.",
+      "duration": null
+    },
+    {
+      "work_id": "sumer-is-icumen-in",
+      "id": "23c74601-3e88-4ec3-808b-05fcdb2e2103",
+      "status": "error",
+      "title": "ALBION · Sumer is icumen in",
+      "song_url": null,
+      "error": "Your lyrics contain copyrighted material. Please change it and try again.",
+      "duration": null
+    },
+    {
+      "work_id": "ther-is-no-rose",
+      "id": "f094c834-f2e2-4568-8f0b-37ad9fae060f",
+      "status": "error",
+      "title": "ALBION · Ther is no rose",
+      "song_url": null,
+      "error": "Your lyrics contain copyrighted material. Please change it and try again.",
+      "duration": null
+    },
+    {
+      "work_id": "ther-is-no-rose",
+      "id": "79f7271a-edf9-4510-bee9-9c6a1264ea42",
+      "status": "error",
+      "title": "ALBION · Ther is no rose",
+      "song_url": null,
+      "error": "Your lyrics contain copyrighted material. Please change it and try again.",
+      "duration": null
+    },
+    {
+      "work_id": "deo-gracias-anglia",
+      "id": "3c3d6b90-b7bd-42f9-b357-75d444255cd9",
+      "status": "error",
+      "title": "ALBION · Deo gracias Anglia",
+      "song_url": null,
+      "error": "Your lyrics contain copyrighted material. Please change it and try again.",
+      "duration": null
+    },
+    {
+      "work_id": "deo-gracias-anglia",
+      "id": "da4a6183-6348-4489-912b-eee62485d278",
+      "status": "error",
+      "title": "ALBION · Deo gracias Anglia",
+      "song_url": null,
+      "error": "Your lyrics contain copyrighted material. Please change it and try again.",
+      "duration": null
+    }
+  ],
+  "main_album_verified_performances": 0,
+  "candidate_classification": "legacy_new_melody_trials"
+}

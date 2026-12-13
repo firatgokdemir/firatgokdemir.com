@@ -1,0 +1,39 @@
+{
+  "id": "deo-gracias-anglia",
+  "collection": "albion",
+  "title": "Deo gracias Anglia",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Deo gracias Anglia\nRedde pro victoria\n\nOur kyng went forth to Normundy\nWyth grace and myth of chyualry\nTher god for hym wrouth meruelowsly\nQwerfore Ynglond may cal and cry\n\nDeo gracias Anglia\nRedde pro victoria",
+  "translation_tr": "İngiltere, zafer için\nTanrı’ya şükranını sun.\n\nKralımız Normandiya’ya yürüdü,\nLütuf ve şövalyeliğin kudretiyle.\nOrada Tanrı onun için harikalar yarattı;\nBu yüzden İngiltere seslenip haykırabilir:\n\nİngiltere, zafer için\nTanrı’ya şükranını sun.",
+  "text_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir. 1415 zafer anlatısının tarihsel metnidir.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser VII",
+  "source_links": [
+    {
+      "kind": "facsimile",
+      "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/agincourt.jpg"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/14/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+  "original_sha256": "d17f68f04a2760ece85d6a98b73c6f9b9968c4a2c6ddf582d762b19b77194941"
+}

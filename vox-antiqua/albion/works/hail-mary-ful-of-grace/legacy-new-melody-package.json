@@ -1,0 +1,30 @@
+{
+  "title": "Hail Mary ful of grace",
+  "album": "ALBION",
+  "style_prompt": "Intimate late medieval English Marian carol-inspired setting, unaccompanied low male cantor answered by three clear female voices, open fifths and gently emerging thirds, spacious stone cloister acoustics, restrained slow processional breath around 68 BPM. Middle English words, delicate articulation, no drum kit, no piano, no synth pad. Compose a new setting of this historical text.",
+  "lyrics": "Hail Mary ful of grace\nModyr in virgynytee\n\nThe holy gost is to the sent\nFfro the fadyr omnypotent\nNow is god wyth in the went\nThe aungel seyd aue\n\nQwan the aungel aue began\nFflesch and blood to gedyr ran\nMarye bar bothe god and man\nThorw vertu and pour dyngnyte\n\nHail Mary ful of grace\nModyr in virgynytee",
+  "lyrics_scope": "Nakarat ve ilk iki kıta; altı kıtanın tamamı değildir.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": [
+    {
+      "id": "acbeb0b9-4ebe-4226-adc6-3a1133273fe8",
+      "status": "complete",
+      "title": "ALBION · Hail Mary ful of grace",
+      "song_url": "https://suno.com/song/acbeb0b9-4ebe-4226-adc6-3a1133273fe8",
+      "error": null,
+      "duration": 90
+    },
+    {
+      "id": "b262b327-8578-42d6-90f0-734fe84286a1",
+      "status": "complete",
+      "title": "ALBION · Hail Mary ful of grace",
+      "song_url": "https://suno.com/song/b262b327-8578-42d6-90f0-734fe84286a1",
+      "error": null,
+      "duration": 87.56
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "sumer-is-icumen-in",
+  "collection": "albion",
+  "title": "Sumer is icumen in",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce",
+  "lang": "enm",
+  "original": "Sumer is icumen in\nLhude sing cuccu\nGroweþ sed and bloweþ med\nAnd springþ þe wde nu\nSing cuccu\n\nAwe bleteþ after lomb\nLhouþ after calue cu\nBulluc sterteþ bucke uerteþ\nMurie sing cuccu\n\nCuccu cuccu\nWel singes þu cuccu\nNe swik þu nauer nu\n\nSing cuccu nu sing cuccu\nSing cuccu sing cuccu nu",
+  "translation_tr": "Yaz geldi,\nGür sesle öt, guguk kuşu.\nTohum büyür, çayır çiçeklenir,\nOrman şimdi filizlenir;\nÖt, guguk kuşu.\n\nKoyun kuzusunun ardından meler,\nİnek buzağısına böğürür.\nGenç boğa sıçrar, teke gaz çıkarır;\nNeşeyle öt, guguk kuşu.\n\nGuguk, guguk,\nNe güzel ötüyorsun;\nŞimdi hiç susma.\n\nŞimdi öt, guguk kuşu;\nÖt, şimdi öt.",
+  "text_scope": "Orta İngilizce metin ve pes; üretimde metin tekrarı editoryaldir.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "London, British Library, Harley MS 978, f. 11v",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "British Library · Harley MS 978",
+      "url": "https://searcharchives.bl.uk/catalog/040-002046807"
+    },
+    {
+      "kind": "edition",
+      "label": "Toronto · özgün sözler ve çalışma açıklaması",
+      "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/sumersong"
+    },
+    {
+      "kind": "facsimile",
+      "label": "Toronto · Harley 978, 11v yazma sayfası",
+      "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
+    }
+  ],
+  "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi.",
+  "original_sha256": "66c4aa48efd6d2d2ffda3372134bbd044439518496466322dddda51cda15b658"
+}

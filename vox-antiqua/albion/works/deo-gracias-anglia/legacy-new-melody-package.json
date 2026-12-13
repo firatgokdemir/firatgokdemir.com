@@ -1,0 +1,13 @@
+{
+  "title": "Deo gracias Anglia",
+  "album": "ALBION",
+  "style_prompt": "Powerful late medieval English ceremonial carol-inspired finale, antiphonal male voices answered by a compact mixed choir, firm processional pulse around 92 BPM, vielle drone, harp and spare hand-held tabor, stately Gothic hall resonance, restrained martial gravity rather than modern bombast. Middle English verse and Latin refrain. New musical setting of the historical Agincourt text, no modern recording imitation.",
+  "lyrics": "Deo gracias Anglia\nRedde pro victoria\n\nOur kyng went forth to Normundy\nWyth grace and myth of chyualry\nTher god for hym wrouth meruelowsly\nQwerfore Ynglond may cal and cry\n\nDeo gracias Anglia\nRedde pro victoria",
+  "lyrics_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir. 1415 zafer anlatısının tarihsel metnidir.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": []
+}

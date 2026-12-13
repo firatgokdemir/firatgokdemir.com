@@ -1,0 +1,30 @@
+{
+  "title": "Alma redemptoris mater",
+  "album": "ALBION",
+  "style_prompt": "Nocturnal medieval English devotional carol-inspired setting, luminous solo female alto with a very small responding choir, spare bowed vielle drone and isolated harp notes, long arching phrases and a tender Latin refrain, free breathing over a slow pulse around 60 BPM. Middle English verses and Latin refrain exactly as supplied. Newly composed music, no modern arrangement imitation.",
+  "lyrics": "Alma redemptoris mater\n\nAs I lay vp on a nyth\nMy thowth was on a berd so brith\nThat men clepyn Marye ful of myth\nRedemptoris mater\n\nLo here cam Gabryel wyth lyth\nAnd seyd heyl be thou blysful wyth\nTo ben clepyd now art thou dyth\nRedemptoris mater\n\nAt that wurd that lady bryth\nAnon conceyuyd god ful of myth\nThan men wyst weel that sche hyth\nRedemptoris mater",
+  "lyrics_scope": "Latince başlangıç ve ilk üç kıta; beş kıtanın tamamı değildir. Edisyonun varsayımsal Alleluia eklemesi kullanılmaz.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": [
+    {
+      "id": "478e3f8d-0c61-4599-b579-b7bf1aeafbef",
+      "status": "complete",
+      "title": "ALBION · Alma redemptoris mater",
+      "song_url": "https://suno.com/song/478e3f8d-0c61-4599-b579-b7bf1aeafbef",
+      "error": null,
+      "duration": 132.68
+    },
+    {
+      "id": "a7d061ef-06a0-4fbc-acab-1b37e5ce5a53",
+      "status": "complete",
+      "title": "ALBION · Alma redemptoris mater",
+      "song_url": "https://suno.com/song/a7d061ef-06a0-4fbc-acab-1b37e5ce5a53",
+      "error": null,
+      "duration": 99.84
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-13",
+  "works": [
+    {
+      "id": "sumer-is-icumen-in",
+      "manuscript": "London, British Library, Harley MS 978, f. 11v",
+      "edition": "Harley 978 metni; University of Toronto dijital çalışma yayımı ile karşılaştırma.",
+      "text_scope": "Orta İngilizce metin ve pes; üretimde metin tekrarı editoryaldir.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": null,
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "British Library · Harley MS 978",
+          "url": "https://searcharchives.bl.uk/catalog/040-002046807"
+        },
+        {
+          "kind": "edition",
+          "label": "Toronto · özgün sözler ve çalışma açıklaması",
+          "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/sumersong"
+        },
+        {
+          "kind": "facsimile",
+          "label": "Toronto · Harley 978, 11v yazma sayfası",
+          "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
+        }
+      ]
+    },
+    {
+      "id": "hail-mary-ful-of-grace",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser I",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. I, s. 2–3",
+      "text_scope": "Nakarat ve ilk iki kıta; altı kıtanın tamamı değildir.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/2/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "alma-redemptoris-mater",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser III",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. III, s. 6–7",
+      "text_scope": "Latince başlangıç ve ilk üç kıta; beş kıtanın tamamı değildir. Edisyonun varsayımsal Alleluia eklemesi kullanılmaz.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/6/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "ther-is-no-rose",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser XIII",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. XIII, s. 26–27",
+      "text_scope": "1891 edisyonunda verilen beş bölümün tamamı; yeni bir altıncı kıta eklenmez.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "facsimile",
+          "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/therisnorose.jpg"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/26/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "now-may-we-syngyn",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser IV",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. IV, s. 8–9",
+      "text_scope": "Nakarat, ilk kıta ve And thus it is bölümü; sonraki dört kıta dahil değildir.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/8/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "be-mery",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser V",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. V, s. 10–11",
+      "text_scope": "Nakarat ve ilk iki kıta; dört kıtanın tamamı değildir.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/10/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "nowel-nowel",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser II",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. II, s. 4–5",
+      "text_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/4/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "nowel-syng-we-now",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser VI",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. VI, s. 12–13",
+      "text_scope": "Nakarat, ilk kıta ve As sunne kıtası; dört kıtanın tamamı değildir. Seçilen kıtalar kaynak sırasındadır.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "facsimile",
+          "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/inbedlem.jpg"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/12/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "abyde-i-hope",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser IX",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. IX, s. 18–19",
+      "text_scope": "1891 edisyonundaki metnin tamamı; nakarat tekrarları açılmıştır.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/18/mode/2up"
+        }
+      ]
+    },
+    {
+      "id": "deo-gracias-anglia",
+      "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser VII",
+      "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. VII, s. 14–15",
+      "text_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir. 1415 zafer anlatısının tarihsel metnidir.",
+      "score_status": "not_transcribed",
+      "historical_score_files_created": false,
+      "modern_additional_parts_excluded_from_historical_claim": true,
+      "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+      "source_links": [
+        {
+          "kind": "facsimile",
+          "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/agincourt.jpg"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/14/mode/2up"
+        }
+      ]
+    }
+  ]
+}

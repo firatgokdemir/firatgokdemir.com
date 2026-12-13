@@ -1,0 +1,30 @@
+{
+  "title": "Nowel syng we now",
+  "album": "ALBION",
+  "style_prompt": "Radiant English medieval macaronic carol-inspired chamber performance, alternating two vocal groups and a high female descant, flowing dance pulse around 88 BPM, harp and occasional bowed vielle, Latin phrase endings ringing in a stone hall, bright lapis-and-gold sonic character with deep shadows. Historical words with newly composed music, no organ or piano.",
+  "lyrics": "Nowel syng we now al and sum\nFfor rex pacificus is cum\n\nIn bedleem in that fayr cete\nA child was born of a maydyn fre\nThat xal a lord and prynce be\nA solis ortus cardine\n\nAs sunne schynyth thorw the glas\nSo ihesu in his modyr was\nThe to serue now graunth vs gras\nO lux beata trinitas\n\nNowel syng we now al and sum\nFfor rex pacificus is cum",
+  "lyrics_scope": "Nakarat, ilk kıta ve As sunne kıtası; dört kıtanın tamamı değildir. Seçilen kıtalar kaynak sırasındadır.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": [
+    {
+      "id": "08467b63-da81-466a-85c1-63d24bec8153",
+      "status": "complete",
+      "title": "ALBION · Nowel syng we now",
+      "song_url": "https://suno.com/song/08467b63-da81-466a-85c1-63d24bec8153",
+      "error": null,
+      "duration": 64
+    },
+    {
+      "id": "a578e9f1-5fbb-4762-9674-32816b537253",
+      "status": "complete",
+      "title": "ALBION · Nowel syng we now",
+      "song_url": "https://suno.com/song/a578e9f1-5fbb-4762-9674-32816b537253",
+      "error": null,
+      "duration": 77.4
+    }
+  ]
+}

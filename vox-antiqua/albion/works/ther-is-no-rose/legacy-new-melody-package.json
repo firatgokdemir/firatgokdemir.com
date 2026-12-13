@@ -1,0 +1,13 @@
+{
+  "title": "Ther is no rose",
+  "album": "ALBION",
+  "style_prompt": "Hushed English medieval polyphonic carol-inspired meditation, small mixed chamber choir, pure female lead with low tenor responses, very slow modal unfolding, breath and silence, candlelit Gothic chapel resonance, almost entirely a cappella, subtle open fifths, no percussion. Middle English and short Latin endings. Fresh musical setting of historical words; avoid any modern concert carol arrangement.",
+  "lyrics": "Ther is no rose of swych vertu\nAs is the rose that bar ihesu\nAlleluya\n\nFor in this rose conteynd was\nHeuene and erthe in lytyl space\nRes miranda\n\nBe that rose we may weel see\nTher be o god in personys thre\nPares forma\n\nThe aungelys sungyn the scheperdis to\nGloria in excelsis deo\nGaudeamus\n\nLeue we al this werdly merthe\nAnd folwe we this ioyful berthe\nTranseamus",
+  "lyrics_scope": "1891 edisyonunda verilen beş bölümün tamamı; yeni bir altıncı kıta eklenmez.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": []
+}

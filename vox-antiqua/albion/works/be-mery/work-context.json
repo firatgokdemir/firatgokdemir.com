@@ -1,0 +1,34 @@
+{
+  "id": "be-mery",
+  "collection": "albion",
+  "title": "Be mery, be mery",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Be mery be mery I prey zow euery chon\n\nA princypal poynt of charyte\nIt is mery to be\nIn hym that is but oon\nBe mery\n\nFor he that is but on in blys\nTo vs hath sent his sone I wys\nTo saue vs fro our foon\n\nBe mery be mery I prey zow euery chon",
+  "translation_tr": "Neşeli olun, neşeli olun;\nYalvarırım, her biriniz neşeli olun.\n\nSevginin başlıca gereklerinden biri,\nTek olanın varlığında\nSevinç duymaktır.\nNeşeli olun.\n\nÇünkü mutluluk içindeki o tek olan\nBize oğlunu gönderdi, gerçekten;\nBizi düşmanlarımızdan kurtarmak için.\n\nNeşeli olun, neşeli olun;\nYalvarırım, her biriniz neşeli olun.",
+  "text_scope": "Nakarat ve ilk iki kıta; dört kıtanın tamamı değildir.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser V",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/10/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+  "original_sha256": "50ba89d730e29a2f94a3d803d310ce5dc6fd717c91b5ecd26acd8fb9cfde797f"
+}

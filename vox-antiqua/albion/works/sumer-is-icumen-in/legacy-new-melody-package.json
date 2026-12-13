@@ -1,0 +1,13 @@
+{
+  "title": "Sumer is icumen in",
+  "album": "ALBION",
+  "style_prompt": "Lively medieval English pastoral round-inspired ensemble, interlaced clear vocal entries, plucked gut harp, bowed vielle, gentle frame drum, bright rustic triple pulse around 104 BPM, Middle English, cuckoo-like antiphonal calls. Opening gently out of a dark abbey ambience into vivid green countryside. Newly composed setting of the supplied historical text; do not imitate a modern recording.",
+  "lyrics": "Sumer is icumen in\nLhude sing cuccu\nGroweþ sed and bloweþ med\nAnd springþ þe wde nu\nSing cuccu\n\nAwe bleteþ after lomb\nLhouþ after calue cu\nBulluc sterteþ bucke uerteþ\nMurie sing cuccu\n\nCuccu cuccu\nWel singes þu cuccu\nNe swik þu nauer nu\n\nSing cuccu nu sing cuccu\nSing cuccu sing cuccu nu",
+  "lyrics_scope": "Orta İngilizce metin ve pes; üretimde metin tekrarı editoryaldir.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": []
+}

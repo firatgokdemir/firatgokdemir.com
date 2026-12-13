@@ -1,0 +1,30 @@
+{
+  "title": "Now may we syngyn",
+  "album": "ALBION",
+  "style_prompt": "Joyful late medieval English carol-inspired ensemble, confident interweaving male and female voices, dance-like triple motion around 96 BPM, nimble gut harp, fiddle doubling selected phrases and light hand drum, clear syllabic Latin burden alternating with Middle English verse, vivid and earthly without pop harmony. Newly composed historical-text interpretation.",
+  "lyrics": "Now may we syngyn as it is\nQuod puer natus est nobis\n\nThis babe to vs that now is bore\nWunderful werkys he hath i wrowt\nHe wil not lese that was I lore\nBut boldy agen it bowth\nAnd thus it is\nFfor sothe I wys\nHe askyth nouth but that is hys\n\nNow may we syngyn as it is\nQuod puer natus est nobis",
+  "lyrics_scope": "Nakarat, ilk kıta ve And thus it is bölümü; sonraki dört kıta dahil değildir.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": [
+    {
+      "id": "c21937d6-f2d6-4a5d-909a-a3e0c06e6bde",
+      "status": "complete",
+      "title": "ALBION · Now may we syngyn",
+      "song_url": "https://suno.com/song/c21937d6-f2d6-4a5d-909a-a3e0c06e6bde",
+      "error": null,
+      "duration": 68.4
+    },
+    {
+      "id": "2dccdcff-c2ab-4d9f-ae7d-384d8151317a",
+      "status": "complete",
+      "title": "ALBION · Now may we syngyn",
+      "song_url": "https://suno.com/song/2dccdcff-c2ab-4d9f-ae7d-384d8151317a",
+      "error": null,
+      "duration": 60.8
+    }
+  ]
+}

@@ -1884,6 +1884,361 @@
       "philological_review_complete": false,
       "original_sha256": "9eb1f066ef73ad055908a3b57960225492ac0a3b9e4dae25823d0fb6103f49fd",
       "editorial_note": "Gösterilen bölüm, projede kullanılan nakarat ve ilk kıtadır; anlatının devamı kaynak kaydındadır."
+    },
+    "albion/sumer-is-icumen-in": {
+      "id": "sumer-is-icumen-in",
+      "collection": "albion",
+      "title": "Sumer is icumen in",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce",
+      "lang": "enm",
+      "original": "Sumer is icumen in\nLhude sing cuccu\nGroweþ sed and bloweþ med\nAnd springþ þe wde nu\nSing cuccu\n\nAwe bleteþ after lomb\nLhouþ after calue cu\nBulluc sterteþ bucke uerteþ\nMurie sing cuccu\n\nCuccu cuccu\nWel singes þu cuccu\nNe swik þu nauer nu\n\nSing cuccu nu sing cuccu\nSing cuccu sing cuccu nu",
+      "translation_tr": "Yaz geldi,\nGür sesle öt, guguk kuşu.\nTohum büyür, çayır çiçeklenir,\nOrman şimdi filizlenir;\nÖt, guguk kuşu.\n\nKoyun kuzusunun ardından meler,\nİnek buzağısına böğürür.\nGenç boğa sıçrar, teke gaz çıkarır;\nNeşeyle öt, guguk kuşu.\n\nGuguk, guguk,\nNe güzel ötüyorsun;\nŞimdi hiç susma.\n\nŞimdi öt, guguk kuşu;\nÖt, şimdi öt.",
+      "text_scope": "Orta İngilizce metin ve pes; üretimde metin tekrarı editoryaldir.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "London, British Library, Harley MS 978, f. 11v",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "British Library · Harley MS 978",
+          "url": "https://searcharchives.bl.uk/catalog/040-002046807"
+        },
+        {
+          "kind": "edition",
+          "label": "Toronto · özgün sözler ve çalışma açıklaması",
+          "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/sumersong"
+        },
+        {
+          "kind": "facsimile",
+          "label": "Toronto · Harley 978, 11v yazma sayfası",
+          "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
+        }
+      ],
+      "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi.",
+      "original_sha256": "66c4aa48efd6d2d2ffda3372134bbd044439518496466322dddda51cda15b658"
+    },
+    "albion/hail-mary-ful-of-grace": {
+      "id": "hail-mary-ful-of-grace",
+      "collection": "albion",
+      "title": "Hail Mary ful of grace",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Hail Mary ful of grace\nModyr in virgynytee\n\nThe holy gost is to the sent\nFfro the fadyr omnypotent\nNow is god wyth in the went\nThe aungel seyd aue\n\nQwan the aungel aue began\nFflesch and blood to gedyr ran\nMarye bar bothe god and man\nThorw vertu and pour dyngnyte\n\nHail Mary ful of grace\nModyr in virgynytee",
+      "translation_tr": "Selam sana, lütuf dolu Meryem,\nBakireliğini koruyan anne.\n\nKutsal Ruh sana gönderildi,\nHer şeye gücü yeten Baba’dan.\nTanrı şimdi senin içine yerleşti;\nMelek “Selam” dedi.\n\nMelek selam vermeye başlayınca\nEt ve kan bir araya geldi.\nMeryem hem Tanrı’yı hem insanı doğurdu,\nKudret ve saf yücelik sayesinde.\n\nSelam sana, lütuf dolu Meryem,\nBakireliğini koruyan anne.",
+      "text_scope": "Nakarat ve ilk iki kıta; altı kıtanın tamamı değildir.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser I",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/2/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+      "original_sha256": "e241f446a812fad0397cadbabad9f9129f87ac2805c31bf86b687c7f8d709342"
+    },
+    "albion/alma-redemptoris-mater": {
+      "id": "alma-redemptoris-mater",
+      "collection": "albion",
+      "title": "Alma redemptoris mater",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Alma redemptoris mater\n\nAs I lay vp on a nyth\nMy thowth was on a berd so brith\nThat men clepyn Marye ful of myth\nRedemptoris mater\n\nLo here cam Gabryel wyth lyth\nAnd seyd heyl be thou blysful wyth\nTo ben clepyd now art thou dyth\nRedemptoris mater\n\nAt that wurd that lady bryth\nAnon conceyuyd god ful of myth\nThan men wyst weel that sche hyth\nRedemptoris mater",
+      "translation_tr": "Kurtarıcının yüce annesi.\n\nBir gece uzanmış yatarken\nAklım ışıl ışıl bir genç kadındaydı;\nİnsanların kudret dolu Meryem dediği,\nKurtarıcının annesi.\n\nİşte Cebrail ışıkla geldi,\n“Selam sana, kutlu kişi” dedi.\n“Artık bu adla anılmaya hazırsın:\nKurtarıcının annesi.”\n\nBu söz üzerine o aydınlık kadın\nHemen kudret dolu Tanrı’ya gebe kaldı.\nBöylece herkes onun adını bildi:\nKurtarıcının annesi.",
+      "text_scope": "Latince başlangıç ve ilk üç kıta; beş kıtanın tamamı değildir. Edisyonun varsayımsal Alleluia eklemesi kullanılmaz.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser III",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/6/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+      "original_sha256": "76c0f818a05f35f24c0bfe703b790ee2a09c15fcb7024630960057bbb45e04d2"
+    },
+    "albion/ther-is-no-rose": {
+      "id": "ther-is-no-rose",
+      "collection": "albion",
+      "title": "Ther is no rose",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Ther is no rose of swych vertu\nAs is the rose that bar ihesu\nAlleluya\n\nFor in this rose conteynd was\nHeuene and erthe in lytyl space\nRes miranda\n\nBe that rose we may weel see\nTher be o god in personys thre\nPares forma\n\nThe aungelys sungyn the scheperdis to\nGloria in excelsis deo\nGaudeamus\n\nLeue we al this werdly merthe\nAnd folwe we this ioyful berthe\nTranseamus",
+      "translation_tr": "İsa’yı taşıyan gül kadar\nErdemli başka gül yok.\nHalleluya.\n\nÇünkü bu gülün içinde\nGökle yer küçücük bir alana sığdı.\nNe hayret verici bir şey!\n\nBu gül sayesinde açıkça görürüz:\nÜç kişilikte tek Tanrı vardır.\nBirbirine eşit surette.\n\nMelekler çobanlara şarkı söyledi:\n“En yücelerde Tanrı’ya övgü!”\nSevinelim.\n\nBütün bu dünyevi eğlenceyi bırakalım\nVe bu sevinçli doğuşun peşinden gidelim.\nGeçip gidelim.",
+      "text_scope": "1891 edisyonunda verilen beş bölümün tamamı; yeni bir altıncı kıta eklenmez.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser XIII",
+      "source_links": [
+        {
+          "kind": "facsimile",
+          "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/therisnorose.jpg"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/26/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+      "original_sha256": "2370307eb30c3b43c1b27ad127d0135129c44a7faac45800cb19f565f55ba33f"
+    },
+    "albion/now-may-we-syngyn": {
+      "id": "now-may-we-syngyn",
+      "collection": "albion",
+      "title": "Now may we syngyn",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Now may we syngyn as it is\nQuod puer natus est nobis\n\nThis babe to vs that now is bore\nWunderful werkys he hath i wrowt\nHe wil not lese that was I lore\nBut boldy agen it bowth\nAnd thus it is\nFfor sothe I wys\nHe askyth nouth but that is hys\n\nNow may we syngyn as it is\nQuod puer natus est nobis",
+      "translation_tr": "Şimdi gerçekten şarkı söyleyebiliriz:\nÇünkü bize bir çocuk doğdu.\n\nŞimdi bizim için doğan bu çocuk\nHarikulade işler yaptı.\nKaybolanı yitirmek istemedi,\nOnu cesaretle geri satın aldı.\nİşte böyledir,\nDoğrusu biliyorum:\nYalnız kendisine ait olanı ister.\n\nŞimdi gerçekten şarkı söyleyebiliriz:\nÇünkü bize bir çocuk doğdu.",
+      "text_scope": "Nakarat, ilk kıta ve And thus it is bölümü; sonraki dört kıta dahil değildir.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser IV",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/8/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+      "original_sha256": "c7480ca79f70eb577c34af5fb2d1d3cd2885bb791fb44ff8e1d9d6c53d1ce189"
+    },
+    "albion/be-mery": {
+      "id": "be-mery",
+      "collection": "albion",
+      "title": "Be mery, be mery",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Be mery be mery I prey zow euery chon\n\nA princypal poynt of charyte\nIt is mery to be\nIn hym that is but oon\nBe mery\n\nFor he that is but on in blys\nTo vs hath sent his sone I wys\nTo saue vs fro our foon\n\nBe mery be mery I prey zow euery chon",
+      "translation_tr": "Neşeli olun, neşeli olun;\nYalvarırım, her biriniz neşeli olun.\n\nSevginin başlıca gereklerinden biri,\nTek olanın varlığında\nSevinç duymaktır.\nNeşeli olun.\n\nÇünkü mutluluk içindeki o tek olan\nBize oğlunu gönderdi, gerçekten;\nBizi düşmanlarımızdan kurtarmak için.\n\nNeşeli olun, neşeli olun;\nYalvarırım, her biriniz neşeli olun.",
+      "text_scope": "Nakarat ve ilk iki kıta; dört kıtanın tamamı değildir.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser V",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/10/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+      "original_sha256": "50ba89d730e29a2f94a3d803d310ce5dc6fd717c91b5ecd26acd8fb9cfde797f"
+    },
+    "albion/nowel-nowel": {
+      "id": "nowel-nowel",
+      "collection": "albion",
+      "title": "Nowel, nowel, nowel",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Nowel nowel nowel\nTo vs is born owr god Emanuel\n\nIn bedleem this berde of lyf\nIs born of Marye maydyn and wyf\nHe is bothe god and man I schryf\nNowel nowel\nThys prince of pees xal setyn al stryf\nAnd wone wyth vs perpetuel\n\nNowel nowel nowel\nTo vs is born owr god Emanuel",
+      "translation_tr": "Noel, Noel, Noel;\nTanrımız Emmanuel bizim için doğdu.\n\nBeytlehem’de bu hayat çocuğu\nHem bakire hem eş olan Meryem’den doğdu.\nO hem Tanrı hem insandır, bunu bildiririm.\nNoel, Noel.\nBu barış prensi bütün kavgaları yatıştıracak\nVe sonsuza dek bizimle yaşayacak.\n\nNoel, Noel, Noel;\nTanrımız Emmanuel bizim için doğdu.",
+      "text_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser II",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/4/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+      "original_sha256": "f5b769f3e6f733bbc03b218af34c04045586eff72b4843829c2daf9ffa21834d"
+    },
+    "albion/nowel-syng-we-now": {
+      "id": "nowel-syng-we-now",
+      "collection": "albion",
+      "title": "Nowel syng we now",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Nowel syng we now al and sum\nFfor rex pacificus is cum\n\nIn bedleem in that fayr cete\nA child was born of a maydyn fre\nThat xal a lord and prynce be\nA solis ortus cardine\n\nAs sunne schynyth thorw the glas\nSo ihesu in his modyr was\nThe to serue now graunth vs gras\nO lux beata trinitas\n\nNowel syng we now al and sum\nFfor rex pacificus is cum",
+      "translation_tr": "Şimdi hep birlikte Noel’i söyleyelim;\nÇünkü barış kralı geldi.\n\nBeytlehem’de, o güzel kentte,\nSoylu bir bakireden bir çocuk doğdu;\nO, efendi ve prens olacak.\nGüneşin doğduğu yerden.\n\nGüneş ışığı camdan nasıl geçerse,\nİsa da annesinin içinde öyleydi.\nŞimdi sana hizmet etmemiz için lütuf ver;\nEy Üçlübirliğin kutlu ışığı.\n\nŞimdi hep birlikte Noel’i söyleyelim;\nÇünkü barış kralı geldi.",
+      "text_scope": "Nakarat, ilk kıta ve As sunne kıtası; dört kıtanın tamamı değildir. Seçilen kıtalar kaynak sırasındadır.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser VI",
+      "source_links": [
+        {
+          "kind": "facsimile",
+          "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/inbedlem.jpg"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/12/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+      "original_sha256": "1a6e50d816f936bd83ccc0ba8718390d485b207b7e7a1e53d0c823036aca4071"
+    },
+    "albion/abyde-i-hope": {
+      "id": "abyde-i-hope",
+      "collection": "albion",
+      "title": "Abyde I hope",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Abyde I hope it be the beste\nSyn hasty man wantyth neuere woo\n\nLat euery man that wil han rest\nEuere ben auysyd qwat he schal do\nAbyde I hope it be the beste\n\nProue er thou take think er thou feste\nIn weel be war er thou be wo\nAbyde I hope it be the beste",
+      "translation_tr": "Bekle; umarım en iyisi budur.\nÇünkü aceleci insanın derdi hiç eksik olmaz.\n\nHuzur isteyen herkes,\nNe yapacağını daima düşünüp tartmalı.\nBekle; umarım en iyisi budur.\n\nAlmadan önce sına, şölene oturmadan önce düşün.\nİşlerin yolundayken sakın ki sıkıntıya düşmeyesin.\nBekle; umarım en iyisi budur.",
+      "text_scope": "1891 edisyonundaki metnin tamamı; nakarat tekrarları açılmıştır.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser IX",
+      "source_links": [
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/18/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+      "original_sha256": "212f4636aca848a1fd112945998991c78783ca2d3811ae885005b3da0f93cc77"
+    },
+    "albion/deo-gracias-anglia": {
+      "id": "deo-gracias-anglia",
+      "collection": "albion",
+      "title": "Deo gracias Anglia",
+      "text_kind": "vocal",
+      "language": "Orta İngilizce / Latince",
+      "lang": "enm",
+      "original": "Deo gracias Anglia\nRedde pro victoria\n\nOur kyng went forth to Normundy\nWyth grace and myth of chyualry\nTher god for hym wrouth meruelowsly\nQwerfore Ynglond may cal and cry\n\nDeo gracias Anglia\nRedde pro victoria",
+      "translation_tr": "İngiltere, zafer için\nTanrı’ya şükranını sun.\n\nKralımız Normandiya’ya yürüdü,\nLütuf ve şövalyeliğin kudretiyle.\nOrada Tanrı onun için harikalar yarattı;\nBu yüzden İngiltere seslenip haykırabilir:\n\nİngiltere, zafer için\nTanrı’ya şükranını sun.",
+      "text_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir. 1415 zafer anlatısının tarihsel metnidir.",
+      "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+      "translation_status": "editorial_AI_assisted_meaning_translation",
+      "philological_review_complete": false,
+      "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser VII",
+      "source_links": [
+        {
+          "kind": "facsimile",
+          "label": "Özgün yazma fotoğrafı · Trinity kurumsal yayını",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/wp-content/uploads/2014/12/agincourt.jpg"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity yazma kataloğu / görüntüleyici",
+          "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+        },
+        {
+          "kind": "catalog",
+          "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+          "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+        },
+        {
+          "kind": "facsimile",
+          "label": "1891 edisyonu · özgün notasyon ve metin",
+          "url": "https://archive.org/details/englishcarolsoff00full_0/page/14/mode/2up"
+        }
+      ],
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+      "original_sha256": "d17f68f04a2760ece85d6a98b73c6f9b9968c4a2c6ddf582d762b19b77194941"
     }
   },
   "translation_attribution": "Vox Antiqua için hazırlanmış bağımsız Türkçe anlam çevirileri.",

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "theme": "lorenzetti-dark-vivid",
   "kind": "AI-generated project illustrations; not historical documents or works by Ambrogio Lorenzetti",
   "covers": {
@@ -42,6 +42,14 @@
       "width": 1254,
       "height": 1254,
       "bytes": 3672008
+    },
+    "albion": {
+      "crop": false,
+      "sha256": "35209fc150e692229c47b00083dc61d5fc3a3a546d2f47e23753b31ea29d2882",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3622949,
+      "description_tr": "Gece İngiliz Gotik manastırında koro, arp ve viyel; canlı kızıl, lapis ve zümrüt giysiler."
     }
   }
 }

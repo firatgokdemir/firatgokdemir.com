@@ -1,0 +1,26 @@
+{
+  "manuscript": "London, British Library, Harley MS 978, f. 11v",
+  "edition": "Harley 978 metni; University of Toronto dijital çalışma yayımı ile karşılaştırma.",
+  "text_scope": "Orta İngilizce metin ve pes; üretimde metin tekrarı editoryaldir.",
+  "score_status": "not_transcribed",
+  "historical_score_files_created": false,
+  "modern_additional_parts_excluded_from_historical_claim": true,
+  "source_pdf_sha256": null,
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "British Library · Harley MS 978",
+      "url": "https://searcharchives.bl.uk/catalog/040-002046807"
+    },
+    {
+      "kind": "edition",
+      "label": "Toronto · özgün sözler ve çalışma açıklaması",
+      "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/sumersong"
+    },
+    {
+      "kind": "facsimile",
+      "label": "Toronto · Harley 978, 11v yazma sayfası",
+      "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Abyde I hope",
+  "album": "ALBION",
+  "style_prompt": "Dark contemplative medieval English secular moral carol-inspired setting, intimate low tenor and a second voice in austere counterpoint, patient pauses, small gut-string harp with a rough bowed vielle bass, restrained 64 BPM pulse, night cloister intimacy and human vulnerability. Middle English text, no grand orchestration. Compose a new melody, not a cover of a recording.",
+  "lyrics": "Abyde I hope it be the beste\nSyn hasty man wantyth neuere woo\n\nLat euery man that wil han rest\nEuere ben auysyd qwat he schal do\nAbyde I hope it be the beste\n\nProue er thou take think er thou feste\nIn weel be war er thou be wo\nAbyde I hope it be the beste",
+  "lyrics_scope": "1891 edisyonundaki metnin tamamı; nakarat tekrarları açılmıştır.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": [
+    {
+      "id": "16637d62-d884-4631-a824-d436a9b15ca8",
+      "status": "complete",
+      "title": "ALBION · Abyde I hope",
+      "song_url": "https://suno.com/song/16637d62-d884-4631-a824-d436a9b15ca8",
+      "error": null,
+      "duration": 72.36
+    },
+    {
+      "id": "70b01210-48db-4b0f-9a73-5ebfa202b804",
+      "status": "complete",
+      "title": "ALBION · Abyde I hope",
+      "song_url": "https://suno.com/song/70b01210-48db-4b0f-9a73-5ebfa202b804",
+      "error": null,
+      "duration": 68.4
+    }
+  ]
+}

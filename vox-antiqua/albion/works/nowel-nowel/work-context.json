@@ -1,0 +1,34 @@
+{
+  "id": "nowel-nowel",
+  "collection": "albion",
+  "title": "Nowel, nowel, nowel",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Nowel nowel nowel\nTo vs is born owr god Emanuel\n\nIn bedleem this berde of lyf\nIs born of Marye maydyn and wyf\nHe is bothe god and man I schryf\nNowel nowel\nThys prince of pees xal setyn al stryf\nAnd wone wyth vs perpetuel\n\nNowel nowel nowel\nTo vs is born owr god Emanuel",
+  "translation_tr": "Noel, Noel, Noel;\nTanrımız Emmanuel bizim için doğdu.\n\nBeytlehem’de bu hayat çocuğu\nHem bakire hem eş olan Meryem’den doğdu.\nO hem Tanrı hem insandır, bunu bildiririm.\nNoel, Noel.\nBu barış prensi bütün kavgaları yatıştıracak\nVe sonsuza dek bizimle yaşayacak.\n\nNoel, Noel, Noel;\nTanrımız Emmanuel bizim için doğdu.",
+  "text_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser II",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/4/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+  "original_sha256": "f5b769f3e6f733bbc03b218af34c04045586eff72b4843829c2daf9ffa21834d"
+}

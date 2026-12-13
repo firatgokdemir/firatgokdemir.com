@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "candidate_count": 52,
+  "date": "2026-12-13",
+  "candidate_count": 66,
   "groups": [
     {
       "collection": "estampie",
@@ -469,6 +469,132 @@
           "label": "Çalgılı aday 2"
         }
       ]
+    },
+    {
+      "collection": "albion",
+      "album": "ALBION",
+      "id": "hail-mary-ful-of-grace",
+      "title": "Hail Mary ful of grace",
+      "kind": "work",
+      "note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı. Otomatik ön dinlemede aday 1 için sentezleyici eşliği bildirildi; insan dinleyişiyle kontrol edilmeli.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/acbeb0b9-4ebe-4226-adc6-3a1133273fe8",
+          "label": "Önceki deneme 1 · 90 sn"
+        },
+        {
+          "url": "https://suno.com/song/b262b327-8578-42d6-90f0-734fe84286a1",
+          "label": "Önceki deneme 2 · 87.56 sn"
+        }
+      ]
+    },
+    {
+      "collection": "albion",
+      "album": "ALBION",
+      "id": "alma-redemptoris-mater",
+      "title": "Alma redemptoris mater",
+      "kind": "work",
+      "note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı. Otomatik ön dinlemede aday 1 için piyano eşliği bildirildi; insan dinleyişiyle kontrol edilmeli.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/478e3f8d-0c61-4599-b579-b7bf1aeafbef",
+          "label": "Önceki deneme 1 · 132.68 sn"
+        },
+        {
+          "url": "https://suno.com/song/a7d061ef-06a0-4fbc-acab-1b37e5ce5a53",
+          "label": "Önceki deneme 2 · 99.84 sn"
+        }
+      ]
+    },
+    {
+      "collection": "albion",
+      "album": "ALBION",
+      "id": "now-may-we-syngyn",
+      "title": "Now may we syngyn",
+      "kind": "work",
+      "note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/c21937d6-f2d6-4a5d-909a-a3e0c06e6bde",
+          "label": "Önceki deneme 1 · 68.4 sn"
+        },
+        {
+          "url": "https://suno.com/song/2dccdcff-c2ab-4d9f-ae7d-384d8151317a",
+          "label": "Önceki deneme 2 · 60.8 sn"
+        }
+      ]
+    },
+    {
+      "collection": "albion",
+      "album": "ALBION",
+      "id": "be-mery",
+      "title": "Be mery, be mery",
+      "kind": "work",
+      "note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı. İki aday da yaklaşık 40 saniyelik kısa çalışmalardır.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/036066a6-5c75-44fe-9ada-b12e4bdf5d16",
+          "label": "Önceki deneme 1 · 39.6 sn"
+        },
+        {
+          "url": "https://suno.com/song/eb512373-d001-4602-8b03-466773878817",
+          "label": "Önceki deneme 2 · 42 sn"
+        }
+      ]
+    },
+    {
+      "collection": "albion",
+      "album": "ALBION",
+      "id": "nowel-nowel",
+      "title": "Nowel, nowel, nowel",
+      "kind": "work",
+      "note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/3e69b73a-9335-41c9-b4ee-9ce27e728596",
+          "label": "Önceki deneme 1 · 72.8 sn"
+        },
+        {
+          "url": "https://suno.com/song/2d48ef35-987e-4d34-81db-0d619beef5bb",
+          "label": "Önceki deneme 2 · 84.8 sn"
+        }
+      ]
+    },
+    {
+      "collection": "albion",
+      "album": "ALBION",
+      "id": "nowel-syng-we-now",
+      "title": "Nowel syng we now",
+      "kind": "work",
+      "note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/08467b63-da81-466a-85c1-63d24bec8153",
+          "label": "Önceki deneme 1 · 64 sn"
+        },
+        {
+          "url": "https://suno.com/song/a578e9f1-5fbb-4762-9674-32816b537253",
+          "label": "Önceki deneme 2 · 77.4 sn"
+        }
+      ]
+    },
+    {
+      "collection": "albion",
+      "album": "ALBION",
+      "id": "abyde-i-hope",
+      "title": "Abyde I hope",
+      "kind": "work",
+      "note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı.",
+      "candidates": [
+        {
+          "url": "https://suno.com/song/16637d62-d884-4631-a824-d436a9b15ca8",
+          "label": "Önceki deneme 1 · 72.36 sn"
+        },
+        {
+          "url": "https://suno.com/song/70b01210-48db-4b0f-9a73-5ebfa202b804",
+          "label": "Önceki deneme 2 · 68.4 sn"
+        }
+      ]
     }
   ],
   "playlist": {
@@ -476,6 +602,6 @@
     "name": "Vox Antiqua · Ortak Koleksiyon",
     "playlist_url": "https://suno.com/playlist/b420d906-b8a1-4a45-a020-b447205fdf26",
     "visibility": "private",
-    "verified_count": 52
+    "verified_count": 66
   }
 }

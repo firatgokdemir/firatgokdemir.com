@@ -1,0 +1,30 @@
+{
+  "title": "Nowel, nowel, nowel",
+  "album": "ALBION",
+  "style_prompt": "Solemn late medieval English Nativity carol-inspired procession, tenor solo giving way to layered mixed choir, measured walking triple pulse around 76 BPM, low bowed strings and a restrained plucked harp, burnished candlelight, expansive refrain without modern Christmas pop gestures. Middle English, solemn joy. Newly composed setting, no bells or orchestral trailer effects.",
+  "lyrics": "Nowel nowel nowel\nTo vs is born owr god Emanuel\n\nIn bedleem this berde of lyf\nIs born of Marye maydyn and wyf\nHe is bothe god and man I schryf\nNowel nowel\nThys prince of pees xal setyn al stryf\nAnd wone wyth vs perpetuel\n\nNowel nowel nowel\nTo vs is born owr god Emanuel",
+  "lyrics_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": [
+    {
+      "id": "3e69b73a-9335-41c9-b4ee-9ce27e728596",
+      "status": "complete",
+      "title": "ALBION · Nowel, nowel, nowel",
+      "song_url": "https://suno.com/song/3e69b73a-9335-41c9-b4ee-9ce27e728596",
+      "error": null,
+      "duration": 72.8
+    },
+    {
+      "id": "2d48ef35-987e-4d34-81db-0d619beef5bb",
+      "status": "complete",
+      "title": "ALBION · Nowel, nowel, nowel",
+      "song_url": "https://suno.com/song/2d48ef35-987e-4d34-81db-0d619beef5bb",
+      "error": null,
+      "duration": 84.8
+    }
+  ]
+}

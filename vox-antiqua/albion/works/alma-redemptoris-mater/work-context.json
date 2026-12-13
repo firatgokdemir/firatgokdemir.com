@@ -1,0 +1,34 @@
+{
+  "id": "alma-redemptoris-mater",
+  "collection": "albion",
+  "title": "Alma redemptoris mater",
+  "text_kind": "vocal",
+  "language": "Orta İngilizce / Latince",
+  "lang": "enm",
+  "original": "Alma redemptoris mater\n\nAs I lay vp on a nyth\nMy thowth was on a berd so brith\nThat men clepyn Marye ful of myth\nRedemptoris mater\n\nLo here cam Gabryel wyth lyth\nAnd seyd heyl be thou blysful wyth\nTo ben clepyd now art thou dyth\nRedemptoris mater\n\nAt that wurd that lady bryth\nAnon conceyuyd god ful of myth\nThan men wyst weel that sche hyth\nRedemptoris mater",
+  "translation_tr": "Kurtarıcının yüce annesi.\n\nBir gece uzanmış yatarken\nAklım ışıl ışıl bir genç kadındaydı;\nİnsanların kudret dolu Meryem dediği,\nKurtarıcının annesi.\n\nİşte Cebrail ışıkla geldi,\n“Selam sana, kutlu kişi” dedi.\n“Artık bu adla anılmaya hazırsın:\nKurtarıcının annesi.”\n\nBu söz üzerine o aydınlık kadın\nHemen kudret dolu Tanrı’ya gebe kaldı.\nBöylece herkes onun adını bildi:\nKurtarıcının annesi.",
+  "text_scope": "Latince başlangıç ve ilk üç kıta; beş kıtanın tamamı değildir. Edisyonun varsayımsal Alleluia eklemesi kullanılmaz.",
+  "translation_attribution": "Vox Antiqua · bağımsız, yapay zekâ destekli Türkçe anlam çevirisi; filolojik onay bekliyor.",
+  "translation_status": "editorial_AI_assisted_meaning_translation",
+  "philological_review_complete": false,
+  "manuscript_reference": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser III",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/6/mode/2up"
+    }
+  ],
+  "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi.",
+  "original_sha256": "76c0f818a05f35f24c0bfe703b790ee2a09c15fcb7024630960057bbb45e04d2"
+}

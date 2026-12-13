@@ -1,0 +1,30 @@
+{
+  "title": "Be mery, be mery",
+  "album": "ALBION",
+  "style_prompt": "Warm earthy English medieval circle-dance carol-inspired music, friendly call-and-response mixed voices, strong lilting three-beat rhythm around 112 BPM, lively vielle, small harp and restrained tabor, open-air abbey courtyard, playful phrasing with a darker modal bass drone. Middle English text. Create original music for these old words, no electric instruments or cinematic drums.",
+  "lyrics": "Be mery be mery I prey zow euery chon\n\nA princypal poynt of charyte\nIt is mery to be\nIn hym that is but oon\nBe mery\n\nFor he that is but on in blys\nTo vs hath sent his sone I wys\nTo saue vs fro our foon\n\nBe mery be mery I prey zow euery chon",
+  "lyrics_scope": "Nakarat ve ilk iki kıta; dört kıtanın tamamı değildir.",
+  "production_route": "historical_text_new_melody",
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "suno_candidates": [
+    {
+      "id": "036066a6-5c75-44fe-9ada-b12e4bdf5d16",
+      "status": "complete",
+      "title": "ALBION · Be mery, be mery",
+      "song_url": "https://suno.com/song/036066a6-5c75-44fe-9ada-b12e4bdf5d16",
+      "error": null,
+      "duration": 39.6
+    },
+    {
+      "id": "eb512373-d001-4602-8b03-466773878817",
+      "status": "complete",
+      "title": "ALBION · Be mery, be mery",
+      "song_url": "https://suno.com/song/eb512373-d001-4602-8b03-466773878817",
+      "error": null,
+      "duration": 42
+    }
+  ]
+}

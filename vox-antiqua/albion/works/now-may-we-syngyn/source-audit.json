@@ -1,0 +1,26 @@
+{
+  "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser IV",
+  "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. IV, s. 8–9",
+  "text_scope": "Nakarat, ilk kıta ve And thus it is bölümü; sonraki dört kıta dahil değildir.",
+  "score_status": "not_transcribed",
+  "historical_score_files_created": false,
+  "modern_additional_parts_excluded_from_historical_claim": true,
+  "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
+  "source_links": [
+    {
+      "kind": "catalog",
+      "label": "Trinity yazma kataloğu / görüntüleyici",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.3.58"
+    },
+    {
+      "kind": "catalog",
+      "label": "Trinity Kütüphanesi: yazmanın tanıtımı",
+      "url": "https://trinitycollegelibrarycambridge.wordpress.com/2014/12/15/trinity-carol-roll/"
+    },
+    {
+      "kind": "facsimile",
+      "label": "1891 edisyonu · özgün notasyon ve metin",
+      "url": "https://archive.org/details/englishcarolsoff00full_0/page/8/mode/2up"
+    }
+  ]
+}

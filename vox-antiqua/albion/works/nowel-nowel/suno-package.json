@@ -1,0 +1,20 @@
+{
+  "title": "Nowel, nowel, nowel",
+  "album": "ALBION",
+  "production_route": "manuscript_score_reference_required",
+  "status": "blocked_pending_manuscript_transcription",
+  "automatic_generation_allowed": false,
+  "required_inputs": [
+    "original_manuscript_image",
+    "separate_voice_transcription",
+    "MIDI_and_MusicXML",
+    "locally_synthesized_reference",
+    "pitch_rhythm_form_review"
+  ],
+  "reference_audio_supplied": false,
+  "reference_midi_supplied": false,
+  "historical_melody_fidelity_verified": false,
+  "notation_status": "pending_independent_transcription",
+  "legacy_trials_file": "legacy-new-melody-package.json",
+  "main_album_candidates": []
+}
