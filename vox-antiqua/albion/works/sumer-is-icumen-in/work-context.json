@@ -14,6 +14,11 @@
   "manuscript_reference": "London, British Library, Harley MS 978, f. 11v",
   "source_links": [
     {
+      "kind": "facsimile",
+      "label": "Özgün yazma fotoğrafı · Toronto kurumsal yayını",
+      "url": "https://spatial-humanities.library.utoronto.ca/files/original/bff348ac3c86adee532533561a7d8235.jpg"
+    },
+    {
       "kind": "catalog",
       "label": "British Library · Harley MS 978",
       "url": "https://searcharchives.bl.uk/catalog/040-002046807"
@@ -29,6 +34,6 @@
       "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
     }
   ],
-  "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi.",
+  "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı. Yeni yerel referans: 24 ölçülük tam ezgi her kanon sesinde bir kez, 2 ölçü aralıklı dört giriş; iki adet 4 ölçülük pes sekiz kez. 32 ölçülük sonlu çalgısal çalışma; yeni bir ezgi veya yeni kadans eklenmez. Harley 978 özgün sayfa fotoğrafı edinildi ve incelendi. Nota aktarımında Gouin 2006 tek-satır karşılaştırma basımının C çalışma registri / 6/8 ölçülemesi kullanıldı; bu basım özgün yazma yerine etiketlenmez. Dört kanon girişi ve iki pes ayrı seslerdir. Mutlak kaynak perde yüksekliği ile ritmik ayrıntıların kritik kollasyonu açık. Sonlu giriş/çıkış ve 32 ölçüde bitiş editoryaldir; kaynak kanonu gerektiği kadar döndürme imkânı verir. Gouin basımındaki C çalışma registri korunur; özgün yazmanın mutlak perde düzeyi olarak onaylanmadı. İki ölçü aralıklı girişler basımdaki X işaretleriyle kontrol edildi; mensural ritmin bağımsız kaynak denetimi açık. Hece altlaması ve bağlı artikülasyon kodlanmadı; özgün sözler arşivde ayrı durur, modern İngilizce basım sözleri kopyalanmadı. Yalnız kaynak ezgisi ve iki pes kullanıldı; altı sesten biri yapay olarak yeni bestelenmedi.",
   "original_sha256": "66c4aa48efd6d2d2ffda3372134bbd044439518496466322dddda51cda15b658"
 }

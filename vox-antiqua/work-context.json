@@ -1901,6 +1901,11 @@
       "manuscript_reference": "London, British Library, Harley MS 978, f. 11v",
       "source_links": [
         {
+          "kind": "facsimile",
+          "label": "Özgün yazma fotoğrafı · Toronto kurumsal yayını",
+          "url": "https://spatial-humanities.library.utoronto.ca/files/original/bff348ac3c86adee532533561a7d8235.jpg"
+        },
+        {
           "kind": "catalog",
           "label": "British Library · Harley MS 978",
           "url": "https://searcharchives.bl.uk/catalog/040-002046807"
@@ -1916,7 +1921,7 @@
           "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
         }
       ],
-      "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi.",
+      "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı. Yeni yerel referans: 24 ölçülük tam ezgi her kanon sesinde bir kez, 2 ölçü aralıklı dört giriş; iki adet 4 ölçülük pes sekiz kez. 32 ölçülük sonlu çalgısal çalışma; yeni bir ezgi veya yeni kadans eklenmez. Harley 978 özgün sayfa fotoğrafı edinildi ve incelendi. Nota aktarımında Gouin 2006 tek-satır karşılaştırma basımının C çalışma registri / 6/8 ölçülemesi kullanıldı; bu basım özgün yazma yerine etiketlenmez. Dört kanon girişi ve iki pes ayrı seslerdir. Mutlak kaynak perde yüksekliği ile ritmik ayrıntıların kritik kollasyonu açık. Sonlu giriş/çıkış ve 32 ölçüde bitiş editoryaldir; kaynak kanonu gerektiği kadar döndürme imkânı verir. Gouin basımındaki C çalışma registri korunur; özgün yazmanın mutlak perde düzeyi olarak onaylanmadı. İki ölçü aralıklı girişler basımdaki X işaretleriyle kontrol edildi; mensural ritmin bağımsız kaynak denetimi açık. Hece altlaması ve bağlı artikülasyon kodlanmadı; özgün sözler arşivde ayrı durur, modern İngilizce basım sözleri kopyalanmadı. Yalnız kaynak ezgisi ve iki pes kullanıldı; altı sesten biri yapay olarak yeni bestelenmedi.",
       "original_sha256": "66c4aa48efd6d2d2ffda3372134bbd044439518496466322dddda51cda15b658"
     },
     "albion/hail-mary-ful-of-grace": {
@@ -2023,7 +2028,7 @@
           "url": "https://archive.org/details/englishcarolsoff00full_0/page/26/mode/2up"
         }
       ],
-      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı. Yeni yerel referans: 27 modern ölçü: iki sesli başlangıç (10), farklı kıta müziği (10), Alleluya (7). source-cycle yazılı müziği bir kez, strophic beş kıtayı ve nakarat dönüşlerini çalgısal olarak okur. Sözler sese söylenmez. Trinity özgün fotoğrafı ile 1891 diplomatik/modern karşılaştırması. Modern Alto ve Tenor II kaynak sesleridir; ek Tenor I ve Bass alınmadı. Hasarlı notalar, ficta ve ligatür kararları inceleme bekler; kesin tarihsel icra onayı değildir. Kaynakta hasar vardır; 1891 diplomatik basımındaki eksik-kuyruk okumaları ayrıca uzman kontrolü bekler. 4. ölçü F/F# farkı açıktır; bu okuma F natural tutar. 1891 modern baskısındaki iki F# kaynakta doğrulanmış sayılmaz. Mutlak akort, çalışma registri, 3/2 ölçüleme ve dörtlük=144 editoryaldir. Hece altlaması ve melisma/slur artikülasyonu henüz kodlanmadı; sentezde notalar ayrı ataklarla duyulur. Beş kıtaya uygulanan B–C–A tekrarı editoryal çalgısal açılımdır; kaynakta her kıta ayrı notalanmış değildir.",
       "original_sha256": "2370307eb30c3b43c1b27ad127d0135129c44a7faac45800cb19f565f55ba33f"
     },
     "albion/now-may-we-syngyn": {
@@ -2237,7 +2242,7 @@
           "url": "https://archive.org/details/englishcarolsoff00full_0/page/14/mode/2up"
         }
       ],
-      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+      "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı. Yeni yerel referans: 39 modern ölçü: ilk iki sesli nakarat, ilk kıtanın iki sesli müziği ve üç sesli son nakarat. Diğer dört kıta bu ses dosyasında tekrarlanmaz. Özgün Agincourt fotoğrafı ve 1891 diplomatik s.14 / modern s.42–43 karşılaştırıldı. Başta iki, sonda üç kaynak sesi vardır. Modern ek bas ve ilk bölümlerdeki ek alto çıkarıldı; son nakaratın özgün orta sesi korundu. Ayrıntılı kritik kollasyon açıktır. 39 ölçünün tamamı aktarıldı; perde/ritim okumalarının bağımsız kritik denetimi henüz tamamlanmadı. Modern baskının C#, F# ve Bb uygulamaları bu geçici okumada korunur; hepsinin yazmada açık alterasyon olduğu iddia edilmez. Kaynakta alt ses anahtar değişimi bulunur; modern çalışma registri esas alındı ve ayrıca denetlenmeli. Bağlar ve hece altlaması henüz kodlanmadı; çalgısal rehberdir. İlk kıta kapsamındadır; beş kıtanın tamamını seslendirdiği iddia edilmez. Tempo ve eşit aralıklı akort editoryaldir.",
       "original_sha256": "d17f68f04a2760ece85d6a98b73c6f9b9968c4a2c6ddf582d762b19b77194941"
     }
   },

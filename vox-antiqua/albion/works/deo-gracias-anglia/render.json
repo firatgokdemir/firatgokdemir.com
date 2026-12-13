@@ -1,0 +1,50 @@
+{
+  "id": "deo-gracias-anglia",
+  "source_score_sha256": "b2d4d0e874d735315880543c1f6ce843c759b7643114c4872ff3faffd5cb76b4",
+  "parts": 3,
+  "written_bars": 39,
+  "historical_fidelity_verified": false,
+  "eligible_for_suno": false,
+  "technical_qa_file": "QA.json",
+  "renders": {
+    "source-cycle": {
+      "form": [
+        "A-two-part-burden",
+        "B-first-stanza",
+        "C-three-part-burden"
+      ],
+      "bars": 39,
+      "duration_seconds": 83.82140589569161,
+      "files": {
+        "mid": {
+          "path": "source-cycle.mid",
+          "sha256": "00df6ce03587feb3c90f19e6250c1cd6a9456662fe084241011b3dd685f95747",
+          "bytes": 2303
+        },
+        "musicxml": {
+          "path": "source-cycle.musicxml",
+          "sha256": "d8d966f85c7727607ca8ce5165cc7597794778f7dade92dd14e94305d7800578",
+          "bytes": 57193
+        },
+        "wav": {
+          "path": "source-cycle.wav",
+          "sha256": "df74a67844f9890b06595c3795ca987cfe7ff8e24a68ab2a7b282a71f86c68b3",
+          "bytes": 3696568
+        },
+        "mp3": {
+          "path": "source-cycle.mp3",
+          "sha256": "2ed58b273c25df76288c4581217366ac4e15bf1d7c392cc35c140b680a8f1d43",
+          "bytes": 1006908
+        }
+      }
+    }
+  },
+  "limitations": [
+    "39 ölçünün tamamı aktarıldı; perde/ritim okumalarının bağımsız kritik denetimi henüz tamamlanmadı.",
+    "Modern baskının C#, F# ve Bb uygulamaları bu geçici okumada korunur; hepsinin yazmada açık alterasyon olduğu iddia edilmez.",
+    "Kaynakta alt ses anahtar değişimi bulunur; modern çalışma registri esas alındı ve ayrıca denetlenmeli.",
+    "Bağlar ve hece altlaması henüz kodlanmadı; çalgısal rehberdir.",
+    "İlk kıta kapsamındadır; beş kıtanın tamamını seslendirdiği iddia edilmez. Tempo ve eşit aralıklı akort editoryaldir."
+  ],
+  "suno_calls": 0
+}

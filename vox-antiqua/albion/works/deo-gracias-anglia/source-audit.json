@@ -2,8 +2,8 @@
   "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser VII",
   "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. VII, s. 14–15",
   "text_scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir. 1415 zafer anlatısının tarihsel metnidir.",
-  "score_status": "not_transcribed",
-  "historical_score_files_created": false,
+  "score_status": "provisional_complete_music_source_reading",
+  "historical_score_files_created": true,
   "modern_additional_parts_excluded_from_historical_claim": true,
   "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
   "source_links": [
@@ -27,5 +27,19 @@
       "label": "1891 edisyonu · özgün notasyon ve metin",
       "url": "https://archive.org/details/englishcarolsoff00full_0/page/14/mode/2up"
     }
+  ],
+  "source_score_sha256": "b2d4d0e874d735315880543c1f6ce843c759b7643114c4872ff3faffd5cb76b4",
+  "parts": 3,
+  "written_bars": 39,
+  "reference_scope": "39 modern ölçü: ilk iki sesli nakarat, ilk kıtanın iki sesli müziği ve üç sesli son nakarat. Diğer dört kıta bu ses dosyasında tekrarlanmaz.",
+  "historical_fidelity_verified": false,
+  "source_collation_complete": false,
+  "technical_export_qa_passed": true,
+  "limitations": [
+    "39 ölçünün tamamı aktarıldı; perde/ritim okumalarının bağımsız kritik denetimi henüz tamamlanmadı.",
+    "Modern baskının C#, F# ve Bb uygulamaları bu geçici okumada korunur; hepsinin yazmada açık alterasyon olduğu iddia edilmez.",
+    "Kaynakta alt ses anahtar değişimi bulunur; modern çalışma registri esas alındı ve ayrıca denetlenmeli.",
+    "Bağlar ve hece altlaması henüz kodlanmadı; çalgısal rehberdir.",
+    "İlk kıta kapsamındadır; beş kıtanın tamamını seslendirdiği iddia edilmez. Tempo ve eşit aralıklı akort editoryaldir."
   ]
 }

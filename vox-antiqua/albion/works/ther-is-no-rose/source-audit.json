@@ -2,8 +2,8 @@
   "manuscript": "Cambridge, Trinity College, MS O.3.58 (Trinity Carol Roll), eser XIII",
   "edition": "Fuller-Maitland / Rockstro, English Carols of the Fifteenth Century (1891), no. XIII, s. 26–27",
   "text_scope": "1891 edisyonunda verilen beş bölümün tamamı; yeni bir altıncı kıta eklenmez.",
-  "score_status": "not_transcribed",
-  "historical_score_files_created": false,
+  "score_status": "provisional_complete_music_source_reading",
+  "historical_score_files_created": true,
   "modern_additional_parts_excluded_from_historical_claim": true,
   "source_pdf_sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6",
   "source_links": [
@@ -27,5 +27,19 @@
       "label": "1891 edisyonu · özgün notasyon ve metin",
       "url": "https://archive.org/details/englishcarolsoff00full_0/page/26/mode/2up"
     }
+  ],
+  "source_score_sha256": "4a0e870af34c47e46b67b455a6bc85ba6e671d62382c738d24b67747fc207a39",
+  "parts": 2,
+  "written_bars": 27,
+  "reference_scope": "27 modern ölçü: iki sesli başlangıç (10), farklı kıta müziği (10), Alleluya (7). source-cycle yazılı müziği bir kez, strophic beş kıtayı ve nakarat dönüşlerini çalgısal olarak okur. Sözler sese söylenmez.",
+  "historical_fidelity_verified": false,
+  "source_collation_complete": false,
+  "technical_export_qa_passed": true,
+  "limitations": [
+    "Kaynakta hasar vardır; 1891 diplomatik basımındaki eksik-kuyruk okumaları ayrıca uzman kontrolü bekler.",
+    "4. ölçü F/F# farkı açıktır; bu okuma F natural tutar. 1891 modern baskısındaki iki F# kaynakta doğrulanmış sayılmaz.",
+    "Mutlak akort, çalışma registri, 3/2 ölçüleme ve dörtlük=144 editoryaldir.",
+    "Hece altlaması ve melisma/slur artikülasyonu henüz kodlanmadı; sentezde notalar ayrı ataklarla duyulur.",
+    "Beş kıtaya uygulanan B–C–A tekrarı editoryal çalgısal açılımdır; kaynakta her kıta ayrı notalanmış değildir."
   ]
 }

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "deo-gracias-anglia",
+  "title": "Deo gracias Anglia — iki ve üç kaynak sesi",
+  "composer": "Anonymous — Trinity Carol Roll VII",
+  "scope_tr": "39 modern ölçü: ilk iki sesli nakarat, ilk kıtanın iki sesli müziği ve üç sesli son nakarat. Diğer dört kıta bu ses dosyasında tekrarlanmaz.",
+  "status": "complete_written_music_provisional_reading",
+  "source_manuscript": "Cambridge, Trinity College, MS O.3.58, VII",
+  "source_note": "Özgün Agincourt fotoğrafı ve 1891 diplomatik s.14 / modern s.42–43 karşılaştırıldı. Başta iki, sonda üç kaynak sesi vardır. Modern ek bas ve ilk bölümlerdeki ek alto çıkarıldı; son nakaratın özgün orta sesi korundu. Ayrıntılı kritik kollasyon açıktır.",
+  "quarter_bpm": 168,
+  "a4_hz": 440,
+  "sample_rate": 22050,
+  "meter": [
+    3,
+    2
+  ],
+  "historical_fidelity_verified": false,
+  "eligible_for_suno": false,
+  "sections": [
+    {
+      "id": "A-two-part-burden",
+      "start_bar": 1,
+      "end_bar": 9
+    },
+    {
+      "id": "B-first-stanza",
+      "start_bar": 10,
+      "end_bar": 29
+    },
+    {
+      "id": "C-three-part-burden",
+      "start_bar": 30,
+      "end_bar": 39
+    }
+  ],
+  "limitations": [
+    "39 ölçünün tamamı aktarıldı; perde/ritim okumalarının bağımsız kritik denetimi henüz tamamlanmadı.",
+    "Modern baskının C#, F# ve Bb uygulamaları bu geçici okumada korunur; hepsinin yazmada açık alterasyon olduğu iddia edilmez.",
+    "Kaynakta alt ses anahtar değişimi bulunur; modern çalışma registri esas alındı ve ayrıca denetlenmeli.",
+    "Bağlar ve hece altlaması henüz kodlanmadı; çalgısal rehberdir.",
+    "İlk kıta kapsamındadır; beş kıtanın tamamını seslendirdiği iddia edilmez. Tempo ve eşit aralıklı akort editoryaldir."
+  ],
+  "editorial_decisions": [
+    {
+      "kind": "source_voices",
+      "note": "İlk 29 ölçü üst+alt; son 10 ölçü üst+orta+alt. Yazmanın 1891 diplomatik gösterimi s.14 son sistemindeki üç ses izlenir."
+    },
+    {
+      "kind": "excluded_parts",
+      "note": "1891 sonradan eklenen bas bütün eserde, ek alto ilk 29 ölçüde dışarıda tutuldu."
+    }
+  ],
+  "parts": [
+    {
+      "id": "upper",
+      "name": "Kaynak üst ses",
+      "midi_program": 73,
+      "bars": [
+        "R:4 D4:2",
+        "D4:4 D4:2",
+        "D4:2 E4:3 D4:1",
+        "D4:2 C4:1 B3:1 D4:1 C4:1",
+        "A3:2 R:2 A3:2",
+        "C4:1 D4:1 E4:3 D4:1",
+        "E4:4 F4:1 A4:1",
+        "G4:1 F4:1 F4:1 C4:1 C#4:2",
+        "D4:6",
+        "R:4 D4:2",
+        "F4:4 E4:2",
+        "D4:2 A4:2 Bb4:2",
+        "A4:4 G4:2",
+        "A4:2 R:2 F4:2",
+        "D4:2 F4:3 E4:1",
+        "G4:2 F4:2 D4:1 E4:1",
+        "D4:3 C#4:1 C#4:1 B3:1",
+        "D4:2 R:2 F4:2",
+        "E4:1 F4:1 G4:2 A4:2",
+        "F4:2 G4:1 Bb4:1 A4:1 F4:1",
+        "E4:1 F4:1 G4:1 D4:1 E4:2",
+        "F4:2 R:2 F4:2",
+        "F4:2 E4:2 C4:2",
+        "E4:1 F4:1 G4:1 F4:1 E4:1 F4:1",
+        "D4:4 C#4:2",
+        "D4:2 R:2 F4:1 G4:1",
+        "A4:2 G4:1 C5:2 B4:1",
+        "G4:1 A4:2 F#4:2 E4:1",
+        "G4:6",
+        "R:4 D4:2",
+        "D4:4 D4:2",
+        "E4:2 F4:4",
+        "F4:2 E4:1 F4:1 G4:1 A4:1",
+        "F4:1 C4:1 F4:1 E4:2 D4:1",
+        "F4:2 R:2 E4:2",
+        "G4:2 F4:1 C4:1 E4:1 F4:1",
+        "D4:2 E4:4",
+        "D4:3 C#4:1 C#4:1 B3:1",
+        "D4:6"
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Kaynak orta ses — yalnız son nakarat",
+      "midi_program": 73,
+      "bars": [
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:6",
+        "R:4 A3:2",
+        "A3:2 Bb3:2 G3:2",
+        "Bb3:2 C4:2 D4:2",
+        "C4:4 G3:2",
+        "C4:2 D4:1 Bb3:2 A3:1",
+        "C4:2 R:2 C4:2",
+        "D4:2 Bb3:1 G3:1 Bb3:2",
+        "A3:3 G3:1 Bb3:1 C4:1",
+        "A3:3 Bb3:1 G3:1 F3:1",
+        "A3:6"
+      ]
+    },
+    {
+      "id": "lower",
+      "name": "Kaynak alt ses",
+      "midi_program": 73,
+      "bars": [
+        "R:4 D4:2",
+        "D4:4 D4:2",
+        "D4:2 E4:3 D4:1",
+        "D4:2 C4:1 B3:1 D4:1 C4:1",
+        "A3:2 R:2 A3:2",
+        "A3:2 G3:4",
+        "F3:4 G3:2",
+        "F3:4 E3:2",
+        "D3:6",
+        "R:4 D4:2",
+        "D4:4 C#4:2",
+        "D4:4 C4:2",
+        "C4:2 Bb3:4",
+        "G3:2 R:2 D4:2",
+        "D4:2 C4:2 G3:2",
+        "F3:2 G3:2 F3:1 C3:1",
+        "F3:2 E3:4",
+        "D3:2 R:2 A3:2",
+        "C4:4 C4:2",
+        "D4:2 C4:2 Bb3:2",
+        "A3:2 G3:4",
+        "F3:2 R:2 F3:2",
+        "A3:4 A3:2",
+        "G3:4 G3:2",
+        "F3:2 E3:4",
+        "D3:2 R:2 A3:1 B3:1",
+        "C4:1 D4:2 C4:1 G3:2",
+        "B3:2 C4:1 B3:1 A3:2",
+        "G3:6",
+        "R:4 D3:2",
+        "D3:4 G3:2",
+        "G3:2 F3:4",
+        "A3:1 Bb3:1 C4:2 Bb3:2",
+        "A3:2 G3:4",
+        "F3:4 A3:2",
+        "G3:4 G3:2",
+        "F3:2 D3:2 G3:1 A3:1",
+        "F3:2 D3:2 E3:2",
+        "D3:6"
+      ]
+    }
+  ],
+  "source_files": [
+    {
+      "path": "research/manuscripts/full-agincourt.jpg",
+      "sha256": "5637ff1ca2355b86a0787c2775d2de2cf430085c87c8bc4c1808f33319bbcac3"
+    },
+    {
+      "path": "research/raw/edition.pdf",
+      "sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6"
+    }
+  ]
+}

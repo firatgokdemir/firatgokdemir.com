@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "ther-is-no-rose",
+  "title": "Ther is no rose — iki kaynak sesi, yazılı form",
+  "scope_tr": "27 modern ölçü: iki sesli başlangıç (10), farklı kıta müziği (10), Alleluya (7). source-cycle yazılı müziği bir kez, strophic beş kıtayı ve nakarat dönüşlerini çalgısal olarak okur. Sözler sese söylenmez.",
+  "status": "complete_written_music_provisional_reading",
+  "source_manuscript": "Cambridge, Trinity College, MS O.3.58, carol XIII",
+  "source_photo": "research/manuscripts/full-therisnorose.jpg",
+  "source_photo_sha256": "99ec14785a58a3da66a68b659f002081a2127b85509e7d278cc1fa1ddc6fa155",
+  "comparison_edition": "Fuller-Maitland / Rockstro 1891, diplomatic p.26, modern p.54–55",
+  "quarter_bpm": 144,
+  "a4_hz": 440,
+  "sample_rate": 22050,
+  "meter": [
+    3,
+    2
+  ],
+  "historical_fidelity_verified": false,
+  "eligible_for_suno": false,
+  "source_note": "Trinity özgün fotoğrafı ile 1891 diplomatik/modern karşılaştırması. Modern Alto ve Tenor II kaynak sesleridir; ek Tenor I ve Bass alınmadı. Hasarlı notalar, ficta ve ligatür kararları inceleme bekler; kesin tarihsel icra onayı değildir.",
+  "editorial_decisions": [
+    {
+      "kind": "parts",
+      "note": "Alto ve Tenor II (C.F.) aktarılır. Edisyonda added part diye gösterilen Tenor I ve Bass dışarıda bırakılır."
+    },
+    {
+      "kind": "register",
+      "note": "İşitme kaydı modern alto/tenor çalışma registrini kullanır; mutlak tarihsel akort ve oktav düzeni onaylanmadı."
+    },
+    {
+      "kind": "rhythm",
+      "note": "3/2 ölçü ve dörtlük=96 tempo çalışma tercihidir; yazmada metronom yoktur."
+    },
+    {
+      "kind": "ficta",
+      "note": "Üst ses 4. ölçünün iki F notasına 1891 edisyonu diyez basar. Fotoğrafta açık diyez doğrulanmadığından ana literal çalışma F natural tutar; F# karşılaştırması ayrı dışa aktarılır. Bu karar uzman incelemesi bekler."
+    },
+    {
+      "kind": "underlay",
+      "note": "Hece-nota altlaması ve melisma/slur artikülasyonu bu kısa çalgısal rehberde henüz kodlanmadı."
+    }
+  ],
+  "parts": [
+    {
+      "id": "upper",
+      "name": "Kaynak üst ses (1891: Alto)",
+      "midi_program": 73,
+      "bars": [
+        "R:4 C4:2",
+        "E4:4 F4:2",
+        "G4:2 A4:3 G4:1",
+        "G4:3 F4:1 F4:1 E4:1",
+        "G4:6",
+        "R:4 G4:2",
+        "G4:2 F4:4",
+        "E4:3 D4:1 F4:1 E4:1",
+        "C4:3 B3:1 B3:1 A3:1",
+        "C4:6",
+        "R:4 G4:2",
+        "E4:3 D4:1 E4:1 F4:1",
+        "G4:2 A4:2 G4:2",
+        "E4:2 F4:2 D4:2",
+        "E4:6",
+        "R:3 D4:2 E4:1",
+        "C4:3 B3:1 C4:1 B3:1",
+        "G3:3 A3:1 B3:2",
+        "C4:4 B3:2",
+        "C4:6",
+        "C4:3 D4:1 E4:1 F4:1",
+        "G4:2 F4:1 E4:1 D4:2",
+        "C4:4 B3:2",
+        "D4:2 C4:2 A3:2",
+        "B3:1 C4:1 D4:1 C4:1 G4:1 F4:1",
+        "C4:3 B3:1 B3:1 A3:1",
+        "C4:6"
+      ]
+    },
+    {
+      "id": "lower",
+      "name": "Kaynak alt ses (1891: Tenor II, C.F.)",
+      "midi_program": 73,
+      "bars": [
+        "R:4 C3:2",
+        "G3:2 A3:4",
+        "G3:2 C4:2 C4:2",
+        "B3:4 A3:2",
+        "G3:6",
+        "R:4 G3:2",
+        "B3:2 A3:4",
+        "A3:4 F3:2",
+        "C3:2 E3:2 D3:2",
+        "C3:6",
+        "R:4 C4:2",
+        "C4:2 B3:2 A3:2",
+        "G3:2 D3:2 G3:1 A3:1",
+        "A3:2 G3:2 F3:2",
+        "E3:6",
+        "R:4 G3:2",
+        "A3:3 G3:1 A3:1 G3:1",
+        "G3:4 F3:2",
+        "E3:4 D3:2",
+        "C3:6",
+        "C4:3 B3:1 C4:1 B3:1",
+        "G3:2 A3:2 B3:2",
+        "C4:2 A3:2 G3:2",
+        "G3:2 A3:4",
+        "G3:4 E3:2",
+        "G3:2 F3:2 D3:2",
+        "C3:6"
+      ]
+    }
+  ],
+  "limitations": [
+    "Kaynakta hasar vardır; 1891 diplomatik basımındaki eksik-kuyruk okumaları ayrıca uzman kontrolü bekler.",
+    "4. ölçü F/F# farkı açıktır; bu okuma F natural tutar. 1891 modern baskısındaki iki F# kaynakta doğrulanmış sayılmaz.",
+    "Mutlak akort, çalışma registri, 3/2 ölçüleme ve dörtlük=144 editoryaldir.",
+    "Hece altlaması ve melisma/slur artikülasyonu henüz kodlanmadı; sentezde notalar ayrı ataklarla duyulur.",
+    "Beş kıtaya uygulanan B–C–A tekrarı editoryal çalgısal açılımdır; kaynakta her kıta ayrı notalanmış değildir."
+  ],
+  "sections": [
+    {
+      "id": "A-burden",
+      "start_bar": 1,
+      "end_bar": 10
+    },
+    {
+      "id": "B-verse",
+      "start_bar": 11,
+      "end_bar": 20
+    },
+    {
+      "id": "C-alleluya",
+      "start_bar": 21,
+      "end_bar": 27
+    }
+  ],
+  "performance_forms": {
+    "strophic": [
+      "A-burden",
+      "B-verse",
+      "C-alleluya",
+      "A-burden",
+      "B-verse",
+      "C-alleluya",
+      "A-burden",
+      "B-verse",
+      "C-alleluya",
+      "A-burden",
+      "B-verse",
+      "C-alleluya",
+      "A-burden",
+      "B-verse",
+      "C-alleluya",
+      "A-burden"
+    ]
+  },
+  "source_files": [
+    {
+      "path": "research/manuscripts/full-therisnorose.jpg",
+      "sha256": "99ec14785a58a3da66a68b659f002081a2127b85509e7d278cc1fa1ddc6fa155"
+    },
+    {
+      "path": "research/raw/edition.pdf",
+      "sha256": "78feca3754735f56e4af5e023dd14f6520bb733f4bae7e0bb76013a45bc6d6b6"
+    }
+  ]
+}

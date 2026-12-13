@@ -2,7 +2,7 @@
   "title": "Sumer is icumen in",
   "album": "ALBION",
   "production_route": "manuscript_score_reference_required",
-  "status": "blocked_pending_manuscript_transcription",
+  "status": "blocked_pending_source_collation",
   "automatic_generation_allowed": false,
   "required_inputs": [
     "original_manuscript_image",
@@ -14,7 +14,22 @@
   "reference_audio_supplied": false,
   "reference_midi_supplied": false,
   "historical_melody_fidelity_verified": false,
-  "notation_status": "pending_independent_transcription",
+  "notation_status": "provisional_complete_music_source_reading",
   "legacy_trials_file": "legacy-new-melody-package.json",
-  "main_album_candidates": []
+  "main_album_candidates": [],
+  "local_reference_available": true,
+  "local_reference_midi": "source-cycle.mid",
+  "local_reference_audio": "source-cycle.wav",
+  "local_reference_musicxml": "source-cycle.musicxml",
+  "source_score_sha256": "e5e095b7cdaa44e07c2339bfc547809924fa234fab80f8752eb7de66f0deca1b",
+  "reference_scope": "24 ölçülük tam ezgi her kanon sesinde bir kez, 2 ölçü aralıklı dört giriş; iki adet 4 ölçülük pes sekiz kez. 32 ölçülük sonlu çalgısal çalışma; yeni bir ezgi veya yeni kadans eklenmez.",
+  "review_file": "QA.json",
+  "blocking_issues": [
+    "Sonlu giriş/çıkış ve 32 ölçüde bitiş editoryaldir; kaynak kanonu gerektiği kadar döndürme imkânı verir.",
+    "Gouin basımındaki C çalışma registri korunur; özgün yazmanın mutlak perde düzeyi olarak onaylanmadı.",
+    "İki ölçü aralıklı girişler basımdaki X işaretleriyle kontrol edildi; mensural ritmin bağımsız kaynak denetimi açık.",
+    "Hece altlaması ve bağlı artikülasyon kodlanmadı; özgün sözler arşivde ayrı durur, modern İngilizce basım sözleri kopyalanmadı.",
+    "Yalnız kaynak ezgisi ve iki pes kullanıldı; altı sesten biri yapay olarak yeni bestelenmedi."
+  ],
+  "style_prompt": "Preserve every melody, rhythm, voice entry and musical section of the supplied source reference. Historically informed small vocal ensemble; no new melody, no piano or synthesizer accompaniment. This package is blocked until source collation is complete."
 }

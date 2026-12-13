@@ -1,0 +1,52 @@
+{
+  "id": "ther-is-no-rose",
+  "passed": true,
+  "technical_verification_only": true,
+  "historical_fidelity_verified": false,
+  "eligible_for_suno": false,
+  "renders": {
+    "source-cycle": {
+      "parts": 2,
+      "bars": 27,
+      "pitched_events": [
+        71,
+        58
+      ],
+      "duration_seconds": 67.75002267573696,
+      "midi_matches_score": true,
+      "musicxml_matches_score": true,
+      "end_of_track_preserves_full_form": true,
+      "clipping": false
+    },
+    "strophic": {
+      "parts": 2,
+      "bars": 145,
+      "pitched_events": [
+        378,
+        308
+      ],
+      "duration_seconds": 362.75002267573694,
+      "midi_matches_score": true,
+      "musicxml_matches_score": true,
+      "end_of_track_preserves_full_form": true,
+      "clipping": false
+    }
+  },
+  "solo_first_pitch_checks": [
+    {
+      "part": "upper",
+      "first_note_midi": 60,
+      "measured_hz": 261.76,
+      "target_hz": 261.63,
+      "error_cents": 0.91
+    },
+    {
+      "part": "lower",
+      "first_note_midi": 48,
+      "measured_hz": 130.88,
+      "target_hz": 130.81,
+      "error_cents": 0.91
+    }
+  ],
+  "new_suno_calls": 0
+}

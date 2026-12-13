@@ -2,11 +2,16 @@
   "manuscript": "London, British Library, Harley MS 978, f. 11v",
   "edition": "Harley 978 metni; University of Toronto dijital çalışma yayımı ile karşılaştırma.",
   "text_scope": "Orta İngilizce metin ve pes; üretimde metin tekrarı editoryaldir.",
-  "score_status": "not_transcribed",
-  "historical_score_files_created": false,
+  "score_status": "provisional_complete_music_source_reading",
+  "historical_score_files_created": true,
   "modern_additional_parts_excluded_from_historical_claim": true,
   "source_pdf_sha256": null,
   "source_links": [
+    {
+      "kind": "facsimile",
+      "label": "Özgün yazma fotoğrafı · Toronto kurumsal yayını",
+      "url": "https://spatial-humanities.library.utoronto.ca/files/original/bff348ac3c86adee532533561a7d8235.jpg"
+    },
     {
       "kind": "catalog",
       "label": "British Library · Harley MS 978",
@@ -22,5 +27,19 @@
       "label": "Toronto · Harley 978, 11v yazma sayfası",
       "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
     }
+  ],
+  "source_score_sha256": "e5e095b7cdaa44e07c2339bfc547809924fa234fab80f8752eb7de66f0deca1b",
+  "parts": 6,
+  "written_bars": 32,
+  "reference_scope": "24 ölçülük tam ezgi her kanon sesinde bir kez, 2 ölçü aralıklı dört giriş; iki adet 4 ölçülük pes sekiz kez. 32 ölçülük sonlu çalgısal çalışma; yeni bir ezgi veya yeni kadans eklenmez.",
+  "historical_fidelity_verified": false,
+  "source_collation_complete": false,
+  "technical_export_qa_passed": true,
+  "limitations": [
+    "Sonlu giriş/çıkış ve 32 ölçüde bitiş editoryaldir; kaynak kanonu gerektiği kadar döndürme imkânı verir.",
+    "Gouin basımındaki C çalışma registri korunur; özgün yazmanın mutlak perde düzeyi olarak onaylanmadı.",
+    "İki ölçü aralıklı girişler basımdaki X işaretleriyle kontrol edildi; mensural ritmin bağımsız kaynak denetimi açık.",
+    "Hece altlaması ve bağlı artikülasyon kodlanmadı; özgün sözler arşivde ayrı durur, modern İngilizce basım sözleri kopyalanmadı.",
+    "Yalnız kaynak ezgisi ve iki pes kullanıldı; altı sesten biri yapay olarak yeni bestelenmedi."
   ]
 }

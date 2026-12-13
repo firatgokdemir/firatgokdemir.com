@@ -2,7 +2,7 @@
   "title": "Deo gracias Anglia",
   "album": "ALBION",
   "production_route": "manuscript_score_reference_required",
-  "status": "blocked_pending_manuscript_transcription",
+  "status": "blocked_pending_source_collation",
   "automatic_generation_allowed": false,
   "required_inputs": [
     "original_manuscript_image",
@@ -14,7 +14,22 @@
   "reference_audio_supplied": false,
   "reference_midi_supplied": false,
   "historical_melody_fidelity_verified": false,
-  "notation_status": "pending_independent_transcription",
+  "notation_status": "provisional_complete_music_source_reading",
   "legacy_trials_file": "legacy-new-melody-package.json",
-  "main_album_candidates": []
+  "main_album_candidates": [],
+  "local_reference_available": true,
+  "local_reference_midi": "source-cycle.mid",
+  "local_reference_audio": "source-cycle.wav",
+  "local_reference_musicxml": "source-cycle.musicxml",
+  "source_score_sha256": "b2d4d0e874d735315880543c1f6ce843c759b7643114c4872ff3faffd5cb76b4",
+  "reference_scope": "39 modern ölçü: ilk iki sesli nakarat, ilk kıtanın iki sesli müziği ve üç sesli son nakarat. Diğer dört kıta bu ses dosyasında tekrarlanmaz.",
+  "review_file": "QA.json",
+  "blocking_issues": [
+    "39 ölçünün tamamı aktarıldı; perde/ritim okumalarının bağımsız kritik denetimi henüz tamamlanmadı.",
+    "Modern baskının C#, F# ve Bb uygulamaları bu geçici okumada korunur; hepsinin yazmada açık alterasyon olduğu iddia edilmez.",
+    "Kaynakta alt ses anahtar değişimi bulunur; modern çalışma registri esas alındı ve ayrıca denetlenmeli.",
+    "Bağlar ve hece altlaması henüz kodlanmadı; çalgısal rehberdir.",
+    "İlk kıta kapsamındadır; beş kıtanın tamamını seslendirdiği iddia edilmez. Tempo ve eşit aralıklı akort editoryaldir."
+  ],
+  "style_prompt": "Preserve every melody, rhythm, voice entry and musical section of the supplied source reference. Historically informed small vocal ensemble; no new melody, no piano or synthesizer accompaniment. This package is blocked until source collation is complete."
 }

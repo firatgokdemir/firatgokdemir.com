@@ -1,0 +1,48 @@
+{
+  "id": "sumer-is-icumen-in",
+  "source_score_sha256": "e5e095b7cdaa44e07c2339bfc547809924fa234fab80f8752eb7de66f0deca1b",
+  "parts": 6,
+  "written_bars": 32,
+  "historical_fidelity_verified": false,
+  "eligible_for_suno": false,
+  "technical_qa_file": "QA.json",
+  "renders": {
+    "source-cycle": {
+      "form": [
+        "finite-canon"
+      ],
+      "bars": 32,
+      "duration_seconds": 53.58331065759637,
+      "files": {
+        "mid": {
+          "path": "source-cycle.mid",
+          "sha256": "cbfb5fd82be5557aa047f03bfee8b7245118fe4e7ae7ff35377bc9b08f276082",
+          "bytes": 4106
+        },
+        "musicxml": {
+          "path": "source-cycle.musicxml",
+          "sha256": "346b48e3dcd76b1ce8c2f87c195d2bd0adabade7dd06ea48df3a652687ae1c03",
+          "bytes": 99706
+        },
+        "wav": {
+          "path": "source-cycle.wav",
+          "sha256": "c33c5ed67dfdaf2653fe44abe32a3a49600ff259e8751313e9970f1acbe4ce47",
+          "bytes": 2363068
+        },
+        "mp3": {
+          "path": "source-cycle.mp3",
+          "sha256": "05c9c0275105f3cb1791e3d776c960d541f5c0fc92c3c0b516855d7f239124d2",
+          "bytes": 644224
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Sonlu giriş/çıkış ve 32 ölçüde bitiş editoryaldir; kaynak kanonu gerektiği kadar döndürme imkânı verir.",
+    "Gouin basımındaki C çalışma registri korunur; özgün yazmanın mutlak perde düzeyi olarak onaylanmadı.",
+    "İki ölçü aralıklı girişler basımdaki X işaretleriyle kontrol edildi; mensural ritmin bağımsız kaynak denetimi açık.",
+    "Hece altlaması ve bağlı artikülasyon kodlanmadı; özgün sözler arşivde ayrı durur, modern İngilizce basım sözleri kopyalanmadı.",
+    "Yalnız kaynak ezgisi ve iki pes kullanıldı; altı sesten biri yapay olarak yeni bestelenmedi."
+  ],
+  "suno_calls": 0
+}

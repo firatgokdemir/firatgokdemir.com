@@ -1,0 +1,47 @@
+{
+  "id": "deo-gracias-anglia",
+  "passed": true,
+  "technical_verification_only": true,
+  "historical_fidelity_verified": false,
+  "eligible_for_suno": false,
+  "renders": {
+    "source-cycle": {
+      "parts": 3,
+      "bars": 39,
+      "pitched_events": [
+        117,
+        28,
+        90
+      ],
+      "duration_seconds": 83.82140589569161,
+      "midi_matches_score": true,
+      "musicxml_matches_score": true,
+      "end_of_track_preserves_full_form": true,
+      "clipping": false
+    }
+  },
+  "solo_first_pitch_checks": [
+    {
+      "part": "upper",
+      "first_note_midi": 62,
+      "measured_hz": 293.73,
+      "target_hz": 293.66,
+      "error_cents": 0.36
+    },
+    {
+      "part": "middle",
+      "first_note_midi": 57,
+      "measured_hz": 220.04,
+      "target_hz": 220.0,
+      "error_cents": 0.33
+    },
+    {
+      "part": "lower",
+      "first_note_midi": 62,
+      "measured_hz": 293.73,
+      "target_hz": 293.66,
+      "error_cents": 0.36
+    }
+  ],
+  "new_suno_calls": 0
+}

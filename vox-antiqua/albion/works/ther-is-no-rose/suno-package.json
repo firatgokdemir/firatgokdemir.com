@@ -2,7 +2,7 @@
   "title": "Ther is no rose",
   "album": "ALBION",
   "production_route": "manuscript_score_reference_required",
-  "status": "blocked_pending_manuscript_transcription",
+  "status": "blocked_pending_source_collation",
   "automatic_generation_allowed": false,
   "required_inputs": [
     "original_manuscript_image",
@@ -14,7 +14,22 @@
   "reference_audio_supplied": false,
   "reference_midi_supplied": false,
   "historical_melody_fidelity_verified": false,
-  "notation_status": "pending_independent_transcription",
+  "notation_status": "provisional_complete_music_source_reading",
   "legacy_trials_file": "legacy-new-melody-package.json",
-  "main_album_candidates": []
+  "main_album_candidates": [],
+  "local_reference_available": true,
+  "local_reference_midi": "source-cycle.mid",
+  "local_reference_audio": "source-cycle.wav",
+  "local_reference_musicxml": "source-cycle.musicxml",
+  "source_score_sha256": "4a0e870af34c47e46b67b455a6bc85ba6e671d62382c738d24b67747fc207a39",
+  "reference_scope": "27 modern ölçü: iki sesli başlangıç (10), farklı kıta müziği (10), Alleluya (7). source-cycle yazılı müziği bir kez, strophic beş kıtayı ve nakarat dönüşlerini çalgısal olarak okur. Sözler sese söylenmez.",
+  "review_file": "QA.json",
+  "blocking_issues": [
+    "Kaynakta hasar vardır; 1891 diplomatik basımındaki eksik-kuyruk okumaları ayrıca uzman kontrolü bekler.",
+    "4. ölçü F/F# farkı açıktır; bu okuma F natural tutar. 1891 modern baskısındaki iki F# kaynakta doğrulanmış sayılmaz.",
+    "Mutlak akort, çalışma registri, 3/2 ölçüleme ve dörtlük=144 editoryaldir.",
+    "Hece altlaması ve melisma/slur artikülasyonu henüz kodlanmadı; sentezde notalar ayrı ataklarla duyulur.",
+    "Beş kıtaya uygulanan B–C–A tekrarı editoryal çalgısal açılımdır; kaynakta her kıta ayrı notalanmış değildir."
+  ],
+  "style_prompt": "Preserve every melody, rhythm, voice entry and musical section of the supplied source reference. Historically informed small vocal ensemble; no new melody, no piano or synthesizer accompaniment. This package is blocked until source collation is complete."
 }

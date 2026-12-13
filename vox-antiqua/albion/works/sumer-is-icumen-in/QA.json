@@ -1,0 +1,71 @@
+{
+  "id": "sumer-is-icumen-in",
+  "passed": true,
+  "technical_verification_only": true,
+  "historical_fidelity_verified": false,
+  "eligible_for_suno": false,
+  "renders": {
+    "source-cycle": {
+      "parts": 6,
+      "bars": 32,
+      "pitched_events": [
+        73,
+        73,
+        73,
+        73,
+        64,
+        64
+      ],
+      "duration_seconds": 53.58331065759637,
+      "midi_matches_score": true,
+      "musicxml_matches_score": true,
+      "end_of_track_preserves_full_form": true,
+      "clipping": false
+    }
+  },
+  "solo_first_pitch_checks": [
+    {
+      "part": "canon-1",
+      "first_note_midi": 60,
+      "measured_hz": 261.76,
+      "target_hz": 261.63,
+      "error_cents": 0.91
+    },
+    {
+      "part": "canon-2",
+      "first_note_midi": 60,
+      "measured_hz": 261.76,
+      "target_hz": 261.63,
+      "error_cents": 0.91
+    },
+    {
+      "part": "canon-3",
+      "first_note_midi": 60,
+      "measured_hz": 261.76,
+      "target_hz": 261.63,
+      "error_cents": 0.91
+    },
+    {
+      "part": "canon-4",
+      "first_note_midi": 60,
+      "measured_hz": 261.76,
+      "target_hz": 261.63,
+      "error_cents": 0.91
+    },
+    {
+      "part": "pes-1",
+      "first_note_midi": 55,
+      "measured_hz": 196.15,
+      "target_hz": 196.0,
+      "error_cents": 1.38
+    },
+    {
+      "part": "pes-2",
+      "first_note_midi": 48,
+      "measured_hz": 130.88,
+      "target_hz": 130.81,
+      "error_cents": 0.91
+    }
+  ],
+  "new_suno_calls": 0
+}

@@ -4298,7 +4298,7 @@
       "title": "ALBION",
       "region": "İngiltere",
       "caption": "Özgün yazmalardan besteye · 10 eserlik çalışma",
-      "description": "Ana hedef, özgün yazmadaki ezgi, ritim ve çok sesli yapıyı korumaktır. Nota aktarımı henüz tamamlanmadı. Aşağıdaki 14 yeni ezgili Suno kaydı önceki denemelerdir; ana albüm icraları değildir.",
+      "description": "Üç eser için notadan çok sesli sentetik referans hazırlandı; yedi eserin aktarımı sürüyor. Kaynak okumaları geçicidir, tarihsel sadakat onayı değildir. Aşağıdaki 14 yeni ezgili Suno kaydı önceki denemelerdir; ana albüm icraları değildir.",
       "pilot": "ther-is-no-rose",
       "suno": "14 önceki yeni ezgili deneme korunuyor; yazma temelli onaylanmış ana icra henüz yok",
       "works": [
@@ -4307,10 +4307,15 @@
           "title": "Sumer is icumen in",
           "order": 1,
           "collection": "albion",
-          "kind": "Özgün yazmadan nota aktarımı bekleniyor",
-          "scope": "Orta İngilizce metin ve pes; üretimde metin tekrarı editoryaldir.",
+          "kind": "Notadan sentetik referans · geçici kaynak okuması",
+          "scope": "24 ölçülük tam ezgi her kanon sesinde bir kez, 2 ölçü aralıklı dört giriş; iki adet 4 ölçülük pes sekiz kez. 32 ölçülük sonlu çalgısal çalışma; yeni bir ezgi veya yeni kadans eklenmez.",
           "review_status": "provisional",
-          "audio": [],
+          "audio": [
+            {
+              "label": "Notadan sentetik referans · 6 ses · kritik denetim bekliyor",
+              "path": "albion/works/sumer-is-icumen-in/source-cycle.mp3"
+            }
+          ],
           "downloads": [
             {
               "label": "Suno üretim paketi",
@@ -4319,12 +4324,64 @@
             {
               "label": "Kaynak ve kapsam",
               "path": "albion/works/sumer-is-icumen-in/source-audit.json"
+            },
+            {
+              "label": "Çalışma notası",
+              "path": "albion/works/sumer-is-icumen-in/score.json"
+            },
+            {
+              "label": "Sentez ve form kaydı",
+              "path": "albion/works/sumer-is-icumen-in/render.json"
+            },
+            {
+              "label": "Teknik denetim",
+              "path": "albion/works/sumer-is-icumen-in/QA.json"
+            },
+            {
+              "label": "Okuma kapsamı",
+              "path": "albion/works/sumer-is-icumen-in/OKU.md"
+            },
+            {
+              "label": "Bütün sesler MIDI",
+              "path": "albion/works/sumer-is-icumen-in/source-cycle.mid"
+            },
+            {
+              "label": "Bütün sesler MusicXML",
+              "path": "albion/works/sumer-is-icumen-in/source-cycle.musicxml"
+            },
+            {
+              "label": "Notadan referans WAV",
+              "path": "albion/works/sumer-is-icumen-in/source-cycle.wav"
+            },
+            {
+              "label": "Kanon 1 — giriş 1. ölçü · tek ses MP3",
+              "path": "albion/works/sumer-is-icumen-in/voice-canon-1.mp3"
+            },
+            {
+              "label": "Kanon 2 — giriş 3. ölçü · tek ses MP3",
+              "path": "albion/works/sumer-is-icumen-in/voice-canon-2.mp3"
+            },
+            {
+              "label": "Kanon 3 — giriş 5. ölçü · tek ses MP3",
+              "path": "albion/works/sumer-is-icumen-in/voice-canon-3.mp3"
+            },
+            {
+              "label": "Kanon 4 — giriş 7. ölçü · tek ses MP3",
+              "path": "albion/works/sumer-is-icumen-in/voice-canon-4.mp3"
+            },
+            {
+              "label": "Pes 1 · tek ses MP3",
+              "path": "albion/works/sumer-is-icumen-in/voice-pes-1.mp3"
+            },
+            {
+              "label": "Pes 2 · tek ses MP3",
+              "path": "albion/works/sumer-is-icumen-in/voice-pes-2.mp3"
             }
           ],
           "suno_candidates": [],
           "suno_note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı.",
-          "source_score_sha256": null,
-          "notation_status": "pending_independent_transcription",
+          "source_score_sha256": "e5e095b7cdaa44e07c2339bfc547809924fa234fab80f8752eb7de66f0deca1b",
+          "notation_status": "provisional_complete_music_source_reading",
           "context": {
             "id": "sumer-is-icumen-in",
             "collection": "albion",
@@ -4341,6 +4398,11 @@
             "manuscript_reference": "London, British Library, Harley MS 978, f. 11v",
             "source_links": [
               {
+                "kind": "facsimile",
+                "label": "Özgün yazma fotoğrafı · Toronto kurumsal yayını",
+                "url": "https://spatial-humanities.library.utoronto.ca/files/original/bff348ac3c86adee532533561a7d8235.jpg"
+              },
+              {
                 "kind": "catalog",
                 "label": "British Library · Harley MS 978",
                 "url": "https://searcharchives.bl.uk/catalog/040-002046807"
@@ -4356,9 +4418,12 @@
                 "url": "https://spatial-humanities.library.utoronto.ca/exhibits/show/sumerisicumenin/11v"
               }
             ],
-            "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi.",
+            "editorial_note": "Orta İngilizce metin ve iki sesli pes. Bucke uerteþ ifadesi için burada doğrudan bedensel anlam tercih edildi; alternatif yorumlar vardır. Özgün yapı dört kanon sesi ve iki pes sesidir; bu üretim turunda o altı sesin kaynak notası Suno’ya verilmedi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı. Yeni yerel referans: 24 ölçülük tam ezgi her kanon sesinde bir kez, 2 ölçü aralıklı dört giriş; iki adet 4 ölçülük pes sekiz kez. 32 ölçülük sonlu çalgısal çalışma; yeni bir ezgi veya yeni kadans eklenmez. Harley 978 özgün sayfa fotoğrafı edinildi ve incelendi. Nota aktarımında Gouin 2006 tek-satır karşılaştırma basımının C çalışma registri / 6/8 ölçülemesi kullanıldı; bu basım özgün yazma yerine etiketlenmez. Dört kanon girişi ve iki pes ayrı seslerdir. Mutlak kaynak perde yüksekliği ile ritmik ayrıntıların kritik kollasyonu açık. Sonlu giriş/çıkış ve 32 ölçüde bitiş editoryaldir; kaynak kanonu gerektiği kadar döndürme imkânı verir. Gouin basımındaki C çalışma registri korunur; özgün yazmanın mutlak perde düzeyi olarak onaylanmadı. İki ölçü aralıklı girişler basımdaki X işaretleriyle kontrol edildi; mensural ritmin bağımsız kaynak denetimi açık. Hece altlaması ve bağlı artikülasyon kodlanmadı; özgün sözler arşivde ayrı durur, modern İngilizce basım sözleri kopyalanmadı. Yalnız kaynak ezgisi ve iki pes kullanıldı; altı sesten biri yapay olarak yeni bestelenmedi.",
             "original_sha256": "66c4aa48efd6d2d2ffda3372134bbd044439518496466322dddda51cda15b658"
-          }
+          },
+          "reference_parts": 6,
+          "reference_bars": 32,
+          "historical_fidelity_verified": false
         },
         {
           "id": "hail-mary-ful-of-grace",
@@ -4499,10 +4564,15 @@
           "title": "Ther is no rose",
           "order": 4,
           "collection": "albion",
-          "kind": "Özgün yazmadan nota aktarımı bekleniyor",
-          "scope": "1891 edisyonunda verilen beş bölümün tamamı; yeni bir altıncı kıta eklenmez.",
+          "kind": "Notadan sentetik referans · geçici kaynak okuması",
+          "scope": "27 modern ölçü: iki sesli başlangıç (10), farklı kıta müziği (10), Alleluya (7). source-cycle yazılı müziği bir kez, strophic beş kıtayı ve nakarat dönüşlerini çalgısal olarak okur. Sözler sese söylenmez.",
           "review_status": "provisional",
-          "audio": [],
+          "audio": [
+            {
+              "label": "Notadan sentetik referans · 2 ses · kritik denetim bekliyor",
+              "path": "albion/works/ther-is-no-rose/source-cycle.mp3"
+            }
+          ],
           "downloads": [
             {
               "label": "Suno üretim paketi",
@@ -4511,12 +4581,64 @@
             {
               "label": "Kaynak ve kapsam",
               "path": "albion/works/ther-is-no-rose/source-audit.json"
+            },
+            {
+              "label": "Çalışma notası",
+              "path": "albion/works/ther-is-no-rose/score.json"
+            },
+            {
+              "label": "Sentez ve form kaydı",
+              "path": "albion/works/ther-is-no-rose/render.json"
+            },
+            {
+              "label": "Teknik denetim",
+              "path": "albion/works/ther-is-no-rose/QA.json"
+            },
+            {
+              "label": "Okuma kapsamı",
+              "path": "albion/works/ther-is-no-rose/OKU.md"
+            },
+            {
+              "label": "Bütün sesler MIDI",
+              "path": "albion/works/ther-is-no-rose/source-cycle.mid"
+            },
+            {
+              "label": "Bütün sesler MusicXML",
+              "path": "albion/works/ther-is-no-rose/source-cycle.musicxml"
+            },
+            {
+              "label": "Notadan referans WAV",
+              "path": "albion/works/ther-is-no-rose/source-cycle.wav"
+            },
+            {
+              "label": "Kaynak üst ses (1891: Alto) · tek ses MP3",
+              "path": "albion/works/ther-is-no-rose/voice-upper.mp3"
+            },
+            {
+              "label": "Kaynak alt ses (1891: Tenor II, C.F.) · tek ses MP3",
+              "path": "albion/works/ther-is-no-rose/voice-lower.mp3"
+            },
+            {
+              "label": "Beş kıtalık açılım MIDI",
+              "path": "albion/works/ther-is-no-rose/strophic.mid"
+            },
+            {
+              "label": "Beş kıtalık açılım MusicXML",
+              "path": "albion/works/ther-is-no-rose/strophic.musicxml"
+            },
+            {
+              "label": "Beş kıtalık açılım WAV",
+              "path": "albion/works/ther-is-no-rose/strophic.wav"
+            },
+            {
+              "label": "Beş kıtalık çalgısal MP3",
+              "path": "albion/works/ther-is-no-rose/strophic.mp3"
             }
           ],
           "suno_candidates": [],
           "suno_note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı.",
-          "source_score_sha256": null,
-          "notation_status": "pending_independent_transcription",
+          "source_score_sha256": "4a0e870af34c47e46b67b455a6bc85ba6e671d62382c738d24b67747fc207a39",
+          "notation_status": "provisional_complete_music_source_reading",
           "context": {
             "id": "ther-is-no-rose",
             "collection": "albion",
@@ -4553,9 +4675,12 @@
                 "url": "https://archive.org/details/englishcarolsoff00full_0/page/26/mode/2up"
               }
             ],
-            "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+            "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı. Yeni yerel referans: 27 modern ölçü: iki sesli başlangıç (10), farklı kıta müziği (10), Alleluya (7). source-cycle yazılı müziği bir kez, strophic beş kıtayı ve nakarat dönüşlerini çalgısal olarak okur. Sözler sese söylenmez. Trinity özgün fotoğrafı ile 1891 diplomatik/modern karşılaştırması. Modern Alto ve Tenor II kaynak sesleridir; ek Tenor I ve Bass alınmadı. Hasarlı notalar, ficta ve ligatür kararları inceleme bekler; kesin tarihsel icra onayı değildir. Kaynakta hasar vardır; 1891 diplomatik basımındaki eksik-kuyruk okumaları ayrıca uzman kontrolü bekler. 4. ölçü F/F# farkı açıktır; bu okuma F natural tutar. 1891 modern baskısındaki iki F# kaynakta doğrulanmış sayılmaz. Mutlak akort, çalışma registri, 3/2 ölçüleme ve dörtlük=144 editoryaldir. Hece altlaması ve melisma/slur artikülasyonu henüz kodlanmadı; sentezde notalar ayrı ataklarla duyulur. Beş kıtaya uygulanan B–C–A tekrarı editoryal çalgısal açılımdır; kaynakta her kıta ayrı notalanmış değildir.",
             "original_sha256": "2370307eb30c3b43c1b27ad127d0135129c44a7faac45800cb19f565f55ba33f"
-          }
+          },
+          "reference_parts": 2,
+          "reference_bars": 27,
+          "historical_fidelity_verified": false
         },
         {
           "id": "now-may-we-syngyn",
@@ -4902,10 +5027,15 @@
           "title": "Deo gracias Anglia",
           "order": 10,
           "collection": "albion",
-          "kind": "Özgün yazmadan nota aktarımı bekleniyor",
-          "scope": "Nakarat ve ilk kıta; beş kıtanın tamamı değildir. 1415 zafer anlatısının tarihsel metnidir.",
+          "kind": "Notadan sentetik referans · geçici kaynak okuması",
+          "scope": "39 modern ölçü: ilk iki sesli nakarat, ilk kıtanın iki sesli müziği ve üç sesli son nakarat. Diğer dört kıta bu ses dosyasında tekrarlanmaz.",
           "review_status": "provisional",
-          "audio": [],
+          "audio": [
+            {
+              "label": "Notadan sentetik referans · 3 ses · kritik denetim bekliyor",
+              "path": "albion/works/deo-gracias-anglia/source-cycle.mp3"
+            }
+          ],
           "downloads": [
             {
               "label": "Suno üretim paketi",
@@ -4914,12 +5044,52 @@
             {
               "label": "Kaynak ve kapsam",
               "path": "albion/works/deo-gracias-anglia/source-audit.json"
+            },
+            {
+              "label": "Çalışma notası",
+              "path": "albion/works/deo-gracias-anglia/score.json"
+            },
+            {
+              "label": "Sentez ve form kaydı",
+              "path": "albion/works/deo-gracias-anglia/render.json"
+            },
+            {
+              "label": "Teknik denetim",
+              "path": "albion/works/deo-gracias-anglia/QA.json"
+            },
+            {
+              "label": "Okuma kapsamı",
+              "path": "albion/works/deo-gracias-anglia/OKU.md"
+            },
+            {
+              "label": "Bütün sesler MIDI",
+              "path": "albion/works/deo-gracias-anglia/source-cycle.mid"
+            },
+            {
+              "label": "Bütün sesler MusicXML",
+              "path": "albion/works/deo-gracias-anglia/source-cycle.musicxml"
+            },
+            {
+              "label": "Notadan referans WAV",
+              "path": "albion/works/deo-gracias-anglia/source-cycle.wav"
+            },
+            {
+              "label": "Kaynak üst ses · tek ses MP3",
+              "path": "albion/works/deo-gracias-anglia/voice-upper.mp3"
+            },
+            {
+              "label": "Kaynak orta ses — yalnız son nakarat · tek ses MP3",
+              "path": "albion/works/deo-gracias-anglia/voice-middle.mp3"
+            },
+            {
+              "label": "Kaynak alt ses · tek ses MP3",
+              "path": "albion/works/deo-gracias-anglia/voice-lower.mp3"
             }
           ],
           "suno_candidates": [],
           "suno_note": "Önceki hedef dışı deneme: kaynak sözlerine yeni ezgili Suno yorumu. Ana albüm icrası değildir; tarihsel besteyi veya çok sesli kaynak notasını yeniden icra ettiği doğrulanmadı.",
-          "source_score_sha256": null,
-          "notation_status": "pending_independent_transcription",
+          "source_score_sha256": "b2d4d0e874d735315880543c1f6ce843c759b7643114c4872ff3faffd5cb76b4",
+          "notation_status": "provisional_complete_music_source_reading",
           "context": {
             "id": "deo-gracias-anglia",
             "collection": "albion",
@@ -4956,9 +5126,12 @@
                 "url": "https://archive.org/details/englishcarolsoff00full_0/page/14/mode/2up"
               }
             ],
-            "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı.",
+            "editorial_note": "Metin 1891 edisyonunun özgün yazımlı bölümünden elle aktarıldı; noktalama ve satır düzeni editoryaldir. Bağımsız filolojik kontrol açık. Bu bağlantı 19. yüzyıl edisyonudur; yazmanın doğrudan dijital fotoğrafı değildir. Trinity sunucusunun katalog/IIIF erişiminde zaman aşımı kaydedildi. Özgün fotoğraf yerel araştırma klasörüne indirildi; notaların fotoğraf üzerinden aktarımı ve metin kollasyonu henüz tamamlanmadı. Yeni yerel referans: 39 modern ölçü: ilk iki sesli nakarat, ilk kıtanın iki sesli müziği ve üç sesli son nakarat. Diğer dört kıta bu ses dosyasında tekrarlanmaz. Özgün Agincourt fotoğrafı ve 1891 diplomatik s.14 / modern s.42–43 karşılaştırıldı. Başta iki, sonda üç kaynak sesi vardır. Modern ek bas ve ilk bölümlerdeki ek alto çıkarıldı; son nakaratın özgün orta sesi korundu. Ayrıntılı kritik kollasyon açıktır. 39 ölçünün tamamı aktarıldı; perde/ritim okumalarının bağımsız kritik denetimi henüz tamamlanmadı. Modern baskının C#, F# ve Bb uygulamaları bu geçici okumada korunur; hepsinin yazmada açık alterasyon olduğu iddia edilmez. Kaynakta alt ses anahtar değişimi bulunur; modern çalışma registri esas alındı ve ayrıca denetlenmeli. Bağlar ve hece altlaması henüz kodlanmadı; çalgısal rehberdir. İlk kıta kapsamındadır; beş kıtanın tamamını seslendirdiği iddia edilmez. Tempo ve eşit aralıklı akort editoryaldir.",
             "original_sha256": "d17f68f04a2760ece85d6a98b73c6f9b9968c4a2c6ddf582d762b19b77194941"
-          }
+          },
+          "reference_parts": 3,
+          "reference_bars": 39,
+          "historical_fidelity_verified": false
         }
       ],
       "cover_path": "assets/albion-lorenzetti.png",
@@ -4966,11 +5139,18 @@
       "cover_theme": "lorenzetti-dark-vivid",
       "cover_alt": "Gece İngiliz Gotik manastırında koro, arp ve viyel; canlı kızıl, lapis ve zümrüt giysiler.",
       "manuscript_first": true,
-      "source_report_sha256": "9f115d04267e2d203e305880c2062330759bd02700290194cedb98e2911dda9f"
+      "notation_summary": {
+        "reference_works": 3,
+        "pending_works": 7,
+        "verified_performances": 0,
+        "new_suno_calls": 0
+      },
+      "source_report_sha256": "5012b3f7b1b789e2fb9040847381e6af6c2ad03dbb8975a81b8dc381612d7581"
     }
   ],
   "catalog_count": 60,
-  "local_audio_files": 60,
+  "local_audio_files": 75,
+  "local_audio_players": 63,
   "new_suno_calls": 0,
   "new_credits_spent": 0,
   "live_publish_verified": false,

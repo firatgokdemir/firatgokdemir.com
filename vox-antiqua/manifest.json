@@ -4,20 +4,20 @@
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "albion/RIGHTS.md": {
-    "bytes": 1444,
-    "sha256": "818b65f52eb78e806384a8293059018f205fb4788305c917b844e17933f1923b"
+    "bytes": 1891,
+    "sha256": "139fddcf9cfcd641bb0ccf157c31310da97c1b95f1dd51311b033cc8fcf65a7c"
   },
   "albion/catalog.json": {
-    "bytes": 39064,
-    "sha256": "46b68a9c67e610986096750a328b390f126fbba7f37291917d34204ccacbcc05"
+    "bytes": 49017,
+    "sha256": "38f0de4a6429325ba608077d351ee083b3bc36d2bafad60ea46757089c78af0f"
   },
   "albion/index.html": {
-    "bytes": 51814,
-    "sha256": "b4261e1d05f5b2bf5588e5ded3e6c5d950fa007decc75c5bbcb43d30163acc9d"
+    "bytes": 60702,
+    "sha256": "a4b34ee537e66956e8bcde9e579b6fa27c4fd31e42fd7a28e41c870e05c661d6"
   },
   "albion/sources.json": {
-    "bytes": 13198,
-    "sha256": "4795d3753da8c25dfc1d1c098be4bc8352b4faf9420c20ce6f7161d6d3ecef91"
+    "bytes": 16973,
+    "sha256": "b1b350a02d4b4de2b0e75c64d53135e08c85d307f4708dbbd1d33d540594cdce"
   },
   "albion/suno-state.json": {
     "bytes": 5924,
@@ -95,6 +95,14 @@
     "bytes": 2243,
     "sha256": "5f69bebb1712e19527dc5ed4cc2e9a04899542dd79c8e37bc4ee760c8603c995"
   },
+  "albion/works/deo-gracias-anglia/OKU.md": {
+    "bytes": 1475,
+    "sha256": "c0d2c06b785f284a192d3df4990490d683beb0c5f8868f27621bb9ae9195f7c4"
+  },
+  "albion/works/deo-gracias-anglia/QA.json": {
+    "bytes": 1004,
+    "sha256": "d6f6b068eb5e67d15fdbffa481b1f5c85dc70030e344905b63dd7bb25f5b8a44"
+  },
   "albion/works/deo-gracias-anglia/legacy-new-melody-package.json": {
     "bytes": 1110,
     "sha256": "2d5ef12a459a2acc8795591f64016ffb60f95d428fd889cda80850c12c397526"
@@ -103,21 +111,57 @@
     "bytes": 211,
     "sha256": "15648927175865ccd4f58204a763b3cc7caf3144a707f3ce9f6405add31f5adf"
   },
+  "albion/works/deo-gracias-anglia/render.json": {
+    "bytes": 1872,
+    "sha256": "f892c892167eb7a432887394009dc2e7bd2fcae6fdbe5b11c57d8112c91c081f"
+  },
+  "albion/works/deo-gracias-anglia/score.json": {
+    "bytes": 5584,
+    "sha256": "b2d4d0e874d735315880543c1f6ce843c759b7643114c4872ff3faffd5cb76b4"
+  },
   "albion/works/deo-gracias-anglia/source-audit.json": {
-    "bytes": 1355,
-    "sha256": "9ec7adc36d3b82bf6e9776049f5794fcc000a8f3dd980c6f9436b8d2ec62d917"
+    "bytes": 2416,
+    "sha256": "20630c3c1b3ffc5a68ac0c396df6c0dd950d0b64b945158ee49c723aa0da439e"
+  },
+  "albion/works/deo-gracias-anglia/source-cycle.mid": {
+    "bytes": 2303,
+    "sha256": "00df6ce03587feb3c90f19e6250c1cd6a9456662fe084241011b3dd685f95747"
+  },
+  "albion/works/deo-gracias-anglia/source-cycle.mp3": {
+    "bytes": 1006908,
+    "sha256": "2ed58b273c25df76288c4581217366ac4e15bf1d7c392cc35c140b680a8f1d43"
+  },
+  "albion/works/deo-gracias-anglia/source-cycle.musicxml": {
+    "bytes": 57193,
+    "sha256": "d8d966f85c7727607ca8ce5165cc7597794778f7dade92dd14e94305d7800578"
+  },
+  "albion/works/deo-gracias-anglia/source-cycle.wav": {
+    "bytes": 3696568,
+    "sha256": "df74a67844f9890b06595c3795ca987cfe7ff8e24a68ab2a7b282a71f86c68b3"
   },
   "albion/works/deo-gracias-anglia/suno-package.json": {
-    "bytes": 673,
-    "sha256": "eb3e08c628fa54829960f5d99bc2893fe3a29461d49acd958912c9160a60bdf6"
+    "bytes": 2049,
+    "sha256": "f729105121c07ffba3c0eaf1c794d58cb038fa001420cc4e485d1155ede36db9"
   },
   "albion/works/deo-gracias-anglia/translation-tr.txt": {
     "bytes": 278,
     "sha256": "22151b1e3bbce626f683917d41c51da0790b6bc22624e32bfcacebb0b0a6dcb8"
   },
+  "albion/works/deo-gracias-anglia/voice-lower.mp3": {
+    "bytes": 1006908,
+    "sha256": "20db3ee479fa54a1afa3add36b24d3e3fc99fbc9490952fdc9bab1640daf8154"
+  },
+  "albion/works/deo-gracias-anglia/voice-middle.mp3": {
+    "bytes": 1006908,
+    "sha256": "312a771d822cc5f454e0c17bc3a8b519c76747e072c884256127664697d0c537"
+  },
+  "albion/works/deo-gracias-anglia/voice-upper.mp3": {
+    "bytes": 1006908,
+    "sha256": "6cf75c0ddafef1d0d9fc8628b86d33736abcd37cabc26d1ff05a3a5efd656b10"
+  },
   "albion/works/deo-gracias-anglia/work-context.json": {
-    "bytes": 2550,
-    "sha256": "f74b1ccacda20ad4cf8051053325dda63a3bf6506afc1cfc734536d3e11fab89"
+    "bytes": 3562,
+    "sha256": "8c4bd67946ae8ec882d858b5cbc5d94c4c70992d55839f2453d9e24bb9f94896"
   },
   "albion/works/hail-mary-ful-of-grace/legacy-new-melody-package.json": {
     "bytes": 1679,
@@ -215,6 +259,14 @@
     "bytes": 2862,
     "sha256": "5d8c478d785d473b5ccf6b504edca6b4a0518d3a7c761b6ed05bcdf5e911619b"
   },
+  "albion/works/sumer-is-icumen-in/OKU.md": {
+    "bytes": 1661,
+    "sha256": "4180fb3fe6bb954fba3b4b15d8bb7ced22129df74550eda1836f78c71fcee0e1"
+  },
+  "albion/works/sumer-is-icumen-in/QA.json": {
+    "bytes": 1487,
+    "sha256": "21b1cf7e41e22ca0e0777d58856a10ee83f2def0ef0dfdf23100a3d9367277ad"
+  },
   "albion/works/sumer-is-icumen-in/legacy-new-melody-package.json": {
     "bytes": 1148,
     "sha256": "6a5497087879fbac2ab5366fe4a847aaf0131b372184afb4768e25f6d30a2a65"
@@ -223,21 +275,77 @@
     "bytes": 298,
     "sha256": "2226b1ed0fc543a332d9058559bc061d9b85112f933e15f4921789c548f94074"
   },
+  "albion/works/sumer-is-icumen-in/render.json": {
+    "bytes": 1852,
+    "sha256": "63be9eb0830d3c85143502050ca374093795bfe65dcb3fa15b30c889a19e5b5d"
+  },
+  "albion/works/sumer-is-icumen-in/score.json": {
+    "bytes": 8573,
+    "sha256": "e5e095b7cdaa44e07c2339bfc547809924fa234fab80f8752eb7de66f0deca1b"
+  },
   "albion/works/sumer-is-icumen-in/source-audit.json": {
-    "bytes": 1027,
-    "sha256": "3794a594556c20128a93f251ad565fbe2c5ea31a5edfcc50f9293a13cc87c68b"
+    "bytes": 2413,
+    "sha256": "fa18457555a7664b456b773efa7ff92a5e3555dc7ab92cff777b69d18d4817fa"
+  },
+  "albion/works/sumer-is-icumen-in/source-cycle.mid": {
+    "bytes": 4106,
+    "sha256": "cbfb5fd82be5557aa047f03bfee8b7245118fe4e7ae7ff35377bc9b08f276082"
+  },
+  "albion/works/sumer-is-icumen-in/source-cycle.mp3": {
+    "bytes": 644224,
+    "sha256": "05c9c0275105f3cb1791e3d776c960d541f5c0fc92c3c0b516855d7f239124d2"
+  },
+  "albion/works/sumer-is-icumen-in/source-cycle.musicxml": {
+    "bytes": 99706,
+    "sha256": "346b48e3dcd76b1ce8c2f87c195d2bd0adabade7dd06ea48df3a652687ae1c03"
+  },
+  "albion/works/sumer-is-icumen-in/source-cycle.wav": {
+    "bytes": 2363068,
+    "sha256": "c33c5ed67dfdaf2653fe44abe32a3a49600ff259e8751313e9970f1acbe4ce47"
   },
   "albion/works/sumer-is-icumen-in/suno-package.json": {
-    "bytes": 673,
-    "sha256": "08956e500ab33ce81de41163e4659cdf8c1bebfea436b587498bc68490a27e07"
+    "bytes": 2147,
+    "sha256": "fa5840d151c6e3aa85ca54c07a201740c8dcf30970976eb5759ae9be345362fc"
   },
   "albion/works/sumer-is-icumen-in/translation-tr.txt": {
     "bytes": 357,
     "sha256": "ca275abd8de44a5f67c1bc52825e0a2a2b82ebe73cd49626694fb85291e1fa68"
   },
+  "albion/works/sumer-is-icumen-in/voice-canon-1.mp3": {
+    "bytes": 644224,
+    "sha256": "da0379313cb66a2c77ba3446188f1b8fa510cfcccfd263ce6e10ea7df32c04dd"
+  },
+  "albion/works/sumer-is-icumen-in/voice-canon-2.mp3": {
+    "bytes": 644224,
+    "sha256": "5b6488d209b4f720ac7e840ba5935b40eab8f9a1c9c3321f4b635c822e5ee6b9"
+  },
+  "albion/works/sumer-is-icumen-in/voice-canon-3.mp3": {
+    "bytes": 644224,
+    "sha256": "a9dbf2b135040e8b44cb3303a8192642191263950927e727e04ca6b8bb3c1b94"
+  },
+  "albion/works/sumer-is-icumen-in/voice-canon-4.mp3": {
+    "bytes": 644224,
+    "sha256": "3074deec200fc826a67742aa469f755d5fbb0689f833f4539ea60eaaad6baeea"
+  },
+  "albion/works/sumer-is-icumen-in/voice-pes-1.mp3": {
+    "bytes": 644224,
+    "sha256": "4776034b1eb00e48aa2972430ce37e4ee3501ff93bfb378e15af30ead9ab5594"
+  },
+  "albion/works/sumer-is-icumen-in/voice-pes-2.mp3": {
+    "bytes": 644224,
+    "sha256": "7fcdfad5e9cd39900867b7c9833d0111607fdf75fef433922ecfcce7bb5087e2"
+  },
   "albion/works/sumer-is-icumen-in/work-context.json": {
-    "bytes": 2263,
-    "sha256": "4045cd4a055335ade2fff9a33b5b967dca9d75afb1bc8d32c12e6d24a2a9081d"
+    "bytes": 3828,
+    "sha256": "288c25398b06c59585dbf404d1fa1b445bf9c1f49e0202666eff85647b81f38a"
+  },
+  "albion/works/ther-is-no-rose/OKU.md": {
+    "bytes": 1528,
+    "sha256": "20653a77e3da122407b09e17d0c7018a457645cb85838407230cfaf8dea3af2c"
+  },
+  "albion/works/ther-is-no-rose/QA.json": {
+    "bytes": 1153,
+    "sha256": "871757ba46eeadc18693ee5c24ff8f1f1bd166cb771ac331cb9987a09f926e7d"
   },
   "albion/works/ther-is-no-rose/legacy-new-melody-package.json": {
     "bytes": 1238,
@@ -247,21 +355,69 @@
     "bytes": 364,
     "sha256": "3b80290718660f9c979839912aee79f20b605d319e15b6f5ad53d5b0ad675ea0"
   },
+  "albion/works/ther-is-no-rose/render.json": {
+    "bytes": 3025,
+    "sha256": "cf0855b65b4b23e6add35e239076e7fc6460dd733db83fa4f40556ad4004d95c"
+  },
+  "albion/works/ther-is-no-rose/score.json": {
+    "bytes": 5238,
+    "sha256": "4a0e870af34c47e46b67b455a6bc85ba6e671d62382c738d24b67747fc207a39"
+  },
   "albion/works/ther-is-no-rose/source-audit.json": {
-    "bytes": 1344,
-    "sha256": "e304091c3b53adbfc8da327d2d1985eb46a809015513e7143d73f25c94814577"
+    "bytes": 2484,
+    "sha256": "45b73af13b79de2313ccfb236a53368bdebc07be49801bf0af7abdb29c9231a0"
+  },
+  "albion/works/ther-is-no-rose/source-cycle.mid": {
+    "bytes": 1315,
+    "sha256": "f7318bdbe68d8c8f9247bea987b7e18ce673eb9825bd54a40105f2e03e632513"
+  },
+  "albion/works/ther-is-no-rose/source-cycle.mp3": {
+    "bytes": 814125,
+    "sha256": "b87039719f5c062301299ffb428d310873cf79b76bfd0e04566208bf9398134c"
+  },
+  "albion/works/ther-is-no-rose/source-cycle.musicxml": {
+    "bytes": 28923,
+    "sha256": "b051a9bc8fb23c160d22b4daf6d69c7e42d3c1382803b85d7835551e93f8fa0a"
+  },
+  "albion/works/ther-is-no-rose/source-cycle.wav": {
+    "bytes": 2987820,
+    "sha256": "19c5a94bc27933b01c2f9acd54c7f5aceb8386081a8a446061bba84b58b16a65"
+  },
+  "albion/works/ther-is-no-rose/strophic.mid": {
+    "bytes": 6364,
+    "sha256": "68bbd026de9a416d1210c13aeaaa9e095e6a789287d7302e68a99a433ea9e923"
+  },
+  "albion/works/ther-is-no-rose/strophic.mp3": {
+    "bytes": 4354134,
+    "sha256": "87dcf35b910f92d79ebb68a6585ae720457013179d43f459c9d69d89eccf0380"
+  },
+  "albion/works/ther-is-no-rose/strophic.musicxml": {
+    "bytes": 142812,
+    "sha256": "7a5e4cd2a31678e9696a1fc1dc12a2b75ea38cbcdf4096cfdbcbb538a072e496"
+  },
+  "albion/works/ther-is-no-rose/strophic.wav": {
+    "bytes": 15997320,
+    "sha256": "309b56585c1dcc496fe4463f7cdcd8dcefdadd6fbee142d0dd9a7e27aaea694f"
   },
   "albion/works/ther-is-no-rose/suno-package.json": {
-    "bytes": 670,
-    "sha256": "2e5f28b102a54bfee9a49b915b32157eb22972c45dc6328c92f8ebfcd99c1618"
+    "bytes": 2125,
+    "sha256": "6696fdbe61ddefd23ff883b42af0176f33bf86a70bbee03357982d98af1c1e42"
   },
   "albion/works/ther-is-no-rose/translation-tr.txt": {
     "bytes": 464,
     "sha256": "5ad4f4968e326d661d920faad06b9a15e29d57360db93ffc58e84321051ba760"
   },
+  "albion/works/ther-is-no-rose/voice-lower.mp3": {
+    "bytes": 814125,
+    "sha256": "44a9e714a8f8e8c742da20100fca0ec0a573e747082f130778222a2ac4b4891a"
+  },
+  "albion/works/ther-is-no-rose/voice-upper.mp3": {
+    "bytes": 814125,
+    "sha256": "f74d921e911416781533c0c8d1f3aada1016cba89603c7bf3ad21d91018e7ae4"
+  },
   "albion/works/ther-is-no-rose/work-context.json": {
-    "bytes": 2889,
-    "sha256": "58eaf755b7cc22dbc0267e8241dec0aefd57a42ffad0225377d1dd3d71b0433d"
+    "bytes": 3950,
+    "sha256": "d94b21eb2d26e91165a45491ebb905d25c634e07a867e283749a27be4c240db9"
   },
   "assets/albion-lorenzetti.png": {
     "bytes": 3622949,
@@ -292,8 +448,8 @@
     "sha256": "a2a19b396d821de45c12fd5d702fc77f7b6023bf1eb9dd63681ec07e0ce31e8b"
   },
   "catalog.json": {
-    "bytes": 251006,
-    "sha256": "19a8915f73985459a6e8134b276f46ad4e863f4ded42d5c88096c99ab7aad6f8"
+    "bytes": 261890,
+    "sha256": "8cc2ce3c423513c878d76e384a32f7af6c5f477a3ec26c6d42bd526d8c422e0d"
   },
   "cover-provenance.json": {
     "bytes": 2150,
@@ -2100,7 +2256,7 @@
     "sha256": "edc202005d3e2a2e0f4bbb67947801d403b774da6abf818e815c6ba054247e07"
   },
   "work-context.json": {
-    "bytes": 129697,
-    "sha256": "c345b99f800b460397070b51a0082656f95064b098b2e43ce2ae7901e4ca662a"
+    "bytes": 133355,
+    "sha256": "3c30ffb92b2840440ac25ea3934fc8f649ae6fcb0314df3c2c6d966a2733c5eb"
   }
 }
